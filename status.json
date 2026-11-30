@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T12:30:19",
+ "generated_at": "2026-11-29T18:30:18",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -848,14 +848,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 34,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 820.9,
+  "disk_free_gb": 822.5,
   "topics_pending_short": 192,
   "topics_pending_long": 214,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-11-29T12:30:19",
+  "last_heartbeat": "2026-11-29T18:30:18",
   "last_success": "2026-11-29T05:04:47",
   "last_error": {
    "when": "2026-11-14T09:02:58",
@@ -867,14 +867,14 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 21,
-  "views": 5846,
+  "views": 5865,
   "video_count": 36,
   "videos": [
    {
     "id": "-_qgHcX_yRE",
     "title": "The Alley of the Kiss - The Love Legend Hidden in Guanajuato",
     "published": "2026-11-29T11:06:41Z",
-    "views": 11,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M12S"
@@ -883,7 +883,7 @@
     "id": "HdIL7dPNFXo",
     "title": "La Tunda - The Mangrove Spirit Who Wears Your Mother's Face",
     "published": "2026-11-28T11:13:11Z",
-    "views": 31,
+    "views": 33,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M10S"
@@ -901,7 +901,7 @@
     "id": "lkCbXBV0lG8",
     "title": "The Chupacabra - The 1990s Panic That Spread From Puerto Rico",
     "published": "2026-11-27T11:04:29Z",
-    "views": 40,
+    "views": 41,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M12S"
@@ -928,7 +928,7 @@
     "id": "8hNzLRO4xJw",
     "title": "The Puca - Ireland's Golden-Eyed Horse That Never Brings You Back the Same",
     "published": "2026-11-24T12:46:18Z",
-    "views": 33,
+    "views": 35,
     "likes": 1,
     "comments": 0,
     "duration": "PT10M59S"
@@ -982,7 +982,7 @@
     "id": "cehiEWM3mZE",
     "title": "The Toyol - The Jar Spirit of Malaysia That Steals Money",
     "published": "2026-11-20T11:13:53Z",
-    "views": 80,
+    "views": 82,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M6S"
@@ -1045,7 +1045,7 @@
     "id": "2sbwQrXv2YA",
     "title": "The Tuatha De Danann - Irish Gods Who Became the Fairies",
     "published": "2026-11-16T11:05:01Z",
-    "views": 211,
+    "views": 212,
     "likes": 11,
     "comments": 0,
     "duration": "PT1M13S"
@@ -1081,7 +1081,7 @@
     "id": "6MC0MmMtOSY",
     "title": "Taniwha - The Water Guardians That Changed a New Zealand Highway",
     "published": "2026-11-13T11:05:20Z",
-    "views": 850,
+    "views": 851,
     "likes": 30,
     "comments": 6,
     "duration": "PT1M15S"
@@ -1096,15 +1096,21 @@
     "duration": "PT1M13S"
    }
   ],
-  "fetched": "2026-11-29T12:30:19"
+  "fetched": "2026-11-29T18:30:18"
  },
  "parts": {
-  "pending": 17,
-  "published_total": 25,
-  "published_today": 1,
+  "pending": 16,
+  "published_total": 26,
+  "published_today": 2,
   "per_day": 2,
-  "next": "Tengu · parte 2/6",
+  "next": "Tengu · parte 3/6",
   "recent": [
+   {
+    "title": "Tengu · parte 2/6",
+    "when": "2026-11-29T18:30:01",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "Tengu · parte 1/6",
     "when": "2026-11-29T12:30:02",
@@ -1132,12 +1138,6 @@
    {
     "title": "The Antikythera Mechanism · parte 3/6",
     "when": "2026-11-27T12:31:53",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Antikythera Mechanism · parte 2/6",
-    "when": "2026-11-26T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1199,6 +1199,11 @@
   "12:30:07 INFO    Video alojado en Zernio.",
   "12:30:13 INFO    TikTok: publicado (post 6b0c6f2d4720c90e266b2221).",
   "12:30:17 INFO    Instagram: publicado (post 6b0c6f320152fe314725026b).",
-  "12:30:17 INFO    Parte publicada: Tengu | Part 1/6: The Monk Who Vanished (tiktok=ok, instagram=ok)"
+  "12:30:17 INFO    Parte publicada: Tengu | Part 1/6: The Monk Who Vanished (tiktok=ok, instagram=ok)",
+  "12:30:23 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:06 INFO    Video alojado en Zernio.",
+  "18:30:12 INFO    TikTok: publicado (post 6b0cc38b6cd4f2799ced0a0f).",
+  "18:30:17 INFO    Instagram: publicado (post 6b0cc38f284fd62fde80496e).",
+  "18:30:17 INFO    Parte publicada: Tengu | Part 2/6: A Dog Falls From Heaven (tiktok=ok, instagram=ok)"
  ]
 }

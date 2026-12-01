@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T06:30:40",
+ "generated_at": "2026-12-01T12:32:03",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -863,14 +863,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 2,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 825.0,
+  "disk_free_gb": 820.5,
   "topics_pending_short": 190,
   "topics_pending_long": 213,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-01T06:30:40",
+  "last_heartbeat": "2026-12-01T12:32:03",
   "last_success": "2026-12-01T06:30:39",
   "last_error": {
    "when": "2026-11-14T09:02:58",
@@ -882,14 +882,23 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 21,
-  "views": 5948,
-  "video_count": 38,
+  "views": 5979,
+  "video_count": 39,
   "videos": [
+   {
+    "id": "OLwA0V4J9FY",
+    "title": "The Roc - The Giant Bird That Carried Elephants Over the Sea",
+    "published": "2026-12-01T12:39:09Z",
+    "views": 41,
+    "likes": 0,
+    "comments": 0,
+    "duration": "PT11M20S"
+   },
    {
     "id": "tYXG5GUpSj8",
     "title": "The Kelpie - The Beautiful Scottish Horse That Drags You Under",
     "published": "2026-12-01T11:07:27Z",
-    "views": 0,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M7S"
@@ -898,7 +907,7 @@
     "id": "zgxpK-2jmos",
     "title": "The Lambton Worm - The Dragon That Grew in an English Well",
     "published": "2026-11-30T11:06:44Z",
-    "views": 7,
+    "views": 8,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M19S"
@@ -907,7 +916,7 @@
     "id": "-_qgHcX_yRE",
     "title": "The Alley of the Kiss - The Love Legend Hidden in Guanajuato",
     "published": "2026-11-29T11:06:41Z",
-    "views": 26,
+    "views": 27,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M12S"
@@ -916,7 +925,7 @@
     "id": "HdIL7dPNFXo",
     "title": "La Tunda - The Mangrove Spirit Who Wears Your Mother's Face",
     "published": "2026-11-28T11:13:11Z",
-    "views": 41,
+    "views": 42,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M10S"
@@ -925,7 +934,7 @@
     "id": "9FT7t58SexI",
     "title": "The Bell Witch - The Spirit That Spoke to a Tennessee Family",
     "published": "2026-11-27T12:45:02Z",
-    "views": 14,
+    "views": 16,
     "likes": 1,
     "comments": 0,
     "duration": "PT11M53S"
@@ -934,7 +943,7 @@
     "id": "lkCbXBV0lG8",
     "title": "The Chupacabra - The 1990s Panic That Spread From Puerto Rico",
     "published": "2026-11-27T11:04:29Z",
-    "views": 46,
+    "views": 47,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M12S"
@@ -952,7 +961,7 @@
     "id": "jVVZLSVs8UM",
     "title": "Mictecacihuatl - The Aztec Queen Behind the Day of the Dead",
     "published": "2026-11-25T11:07:32Z",
-    "views": 456,
+    "views": 457,
     "likes": 16,
     "comments": 0,
     "duration": "PT1M15S"
@@ -979,7 +988,7 @@
     "id": "e2mTvfgIexw",
     "title": "Urashima Taro - The Fisherman Who Lost 300 Years Under the Sea",
     "published": "2026-11-23T11:08:58Z",
-    "views": 37,
+    "views": 38,
     "likes": 3,
     "comments": 0,
     "duration": "PT1M14S"
@@ -1024,7 +1033,7 @@
     "id": "iDfNhuYxbcI",
     "title": "Why Tourists Mail Lava Rocks Back to Hawaii - The Curse of Pele",
     "published": "2026-11-19T11:10:12Z",
-    "views": 41,
+    "views": 42,
     "likes": 1,
     "comments": 1,
     "duration": "PT1M10S"
@@ -1033,7 +1042,7 @@
     "id": "0ykF36sbyKs",
     "title": "The Man in the Iron Mask - The Prisoner France Kept Faceless",
     "published": "2026-11-18T11:05:33Z",
-    "views": 827,
+    "views": 828,
     "likes": 14,
     "comments": 0,
     "duration": "PT1M19S"
@@ -1100,26 +1109,23 @@
     "likes": 18,
     "comments": 0,
     "duration": "PT1M7S"
-   },
-   {
-    "id": "JTBTsHuVXTc",
-    "title": "Lemuria and Mu - How a Theory About Lemurs Became a Lost World",
-    "published": "2026-11-13T12:33:40Z",
-    "views": 8,
-    "likes": 0,
-    "comments": 0,
-    "duration": "PT11M47S"
    }
   ],
-  "fetched": "2026-12-01T06:30:40"
+  "fetched": "2026-12-01T12:32:03"
  },
  "parts": {
-  "pending": 14,
-  "published_total": 28,
-  "published_today": 0,
+  "pending": 19,
+  "published_total": 29,
+  "published_today": 1,
   "per_day": 2,
-  "next": "Tengu · parte 5/6",
+  "next": "Tengu · parte 6/6",
   "recent": [
+   {
+    "title": "Tengu · parte 5/6",
+    "when": "2026-12-01T12:31:47",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "Tengu · parte 4/6",
     "when": "2026-11-30T18:30:02",
@@ -1149,31 +1155,37 @@
     "when": "2026-11-28T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
-   },
-   {
-    "title": "The Antikythera Mechanism · parte 5/6",
-    "when": "2026-11-28T12:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
    }
   ],
   "errors": []
  },
+ "promos": [
+  {
+   "id": "cristalenda-general",
+   "date": "2026-12-02",
+   "status": {},
+   "post_ids": {},
+   "links": {},
+   "error": null
+  },
+  {
+   "id": "cristalenda-niveles",
+   "date": "2026-12-04",
+   "status": {},
+   "post_ids": {},
+   "links": {},
+   "error": null
+  },
+  {
+   "id": "cristalenda-duelos",
+   "date": "2026-12-06",
+   "status": {},
+   "post_ids": {},
+   "links": {},
+   "error": null
+  }
+ ],
  "log_tail": [
-  "06:21:46 INFO    Voz 18/43 (12.3s)",
-  "06:21:49 INFO    Voz 19/43 (15.7s)",
-  "06:21:51 INFO    Voz 20/43 (12.8s)",
-  "06:21:54 INFO    Voz 21/43 (14.6s)",
-  "06:21:57 INFO    Voz 22/43 (14.6s)",
-  "06:22:00 INFO    Voz 23/43 (17.0s)",
-  "06:22:03 INFO    Voz 24/43 (14.4s)",
-  "06:22:06 INFO    Voz 25/43 (16.6s)",
-  "06:22:10 INFO    Voz 26/43 (16.3s)",
-  "06:22:13 INFO    Voz 27/43 (17.2s)",
-  "06:22:15 INFO    Voz 28/43 (13.3s)",
-  "06:22:19 INFO    Voz 29/43 (17.3s)",
-  "06:22:22 INFO    Voz 30/43 (17.4s)",
-  "06:22:25 INFO    Voz 31/43 (18.5s)",
   "06:22:29 INFO    Voz 32/43 (18.5s)",
   "06:22:32 INFO    Voz 33/43 (16.1s)",
   "06:22:36 INFO    Voz 34/43 (18.1s)",
@@ -1279,6 +1291,20 @@
   "06:30:30 INFO    Video armado: output.mp4 (52.1 MB)",
   "06:30:30 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\The Roc - The Giant Bird That Carried Elephants Over the Sea",
   "06:30:39 INFO    Facebook: publicado (1703951577998447).",
-  "06:30:39 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Roc - The Giant Bird That Carried Elephants Over the Sea' (long, 678.9s). G:\\Mi unidad\\MythForge\\publicar\\The Roc - The Giant Bird That Carried Elephants Over the Sea"
+  "06:30:39 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Roc - The Giant Bird That Carried Elephants Over the Sea' (long, 678.9s). G:\\Mi unidad\\MythForge\\publicar\\The Roc - The Giant Bird That Carried Elephants Over the Sea",
+  "06:30:44 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "09:00:02 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
+  "10:00:01 INFO    Hoy ya hay un video 'long' exitoso; la corrida de respaldo no hace nada.",
+  "12:30:02 INFO    Parte vertical 1/6 de 'The Roc - The Giant Bird That Carried Elephants Over the Sea' (0-113 s)",
+  "12:30:20 INFO    Parte vertical 2/6 de 'The Roc - The Giant Bird That Carried Elephants Over the Sea' (113-231 s)",
+  "12:30:39 INFO    Parte vertical 3/6 de 'The Roc - The Giant Bird That Carried Elephants Over the Sea' (231-349 s)",
+  "12:30:57 INFO    Parte vertical 4/6 de 'The Roc - The Giant Bird That Carried Elephants Over the Sea' (349-464 s)",
+  "12:31:15 INFO    Parte vertical 5/6 de 'The Roc - The Giant Bird That Carried Elephants Over the Sea' (464-586 s)",
+  "12:31:33 INFO    Parte vertical 6/6 de 'The Roc - The Giant Bird That Carried Elephants Over the Sea' (586-679 s)",
+  "12:31:46 INFO    Partes listas: 6 de 'The Roc - The Giant Bird That Carried Elephants Over the Sea'",
+  "12:31:52 INFO    Video alojado en Zernio.",
+  "12:31:57 INFO    TikTok: publicado (post 6b0f129641e26c679be5783f).",
+  "12:32:02 INFO    Instagram: publicado (post 6b0f129a99bc78b79e57ef8e).",
+  "12:32:02 INFO    Parte publicada: Tengu | Part 5/6: Hermits, Hawks and Falling Stars (tiktok=ok, instagram=ok)"
  ]
 }

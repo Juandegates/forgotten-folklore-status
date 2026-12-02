@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T12:32:03",
+ "generated_at": "2026-12-01T18:30:17",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -863,14 +863,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 2,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 820.5,
+  "disk_free_gb": 823.8,
   "topics_pending_short": 190,
   "topics_pending_long": 213,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-01T12:32:03",
+  "last_heartbeat": "2026-12-01T18:30:17",
   "last_success": "2026-12-01T06:30:39",
   "last_error": {
    "when": "2026-11-14T09:02:58",
@@ -889,7 +889,7 @@
     "id": "OLwA0V4J9FY",
     "title": "The Roc - The Giant Bird That Carried Elephants Over the Sea",
     "published": "2026-12-01T12:39:09Z",
-    "views": 41,
+    "views": 71,
     "likes": 0,
     "comments": 0,
     "duration": "PT11M20S"
@@ -898,7 +898,7 @@
     "id": "tYXG5GUpSj8",
     "title": "The Kelpie - The Beautiful Scottish Horse That Drags You Under",
     "published": "2026-12-01T11:07:27Z",
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M7S"
@@ -907,7 +907,7 @@
     "id": "zgxpK-2jmos",
     "title": "The Lambton Worm - The Dragon That Grew in an English Well",
     "published": "2026-11-30T11:06:44Z",
-    "views": 8,
+    "views": 10,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M19S"
@@ -943,7 +943,7 @@
     "id": "lkCbXBV0lG8",
     "title": "The Chupacabra - The 1990s Panic That Spread From Puerto Rico",
     "published": "2026-11-27T11:04:29Z",
-    "views": 47,
+    "views": 48,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M12S"
@@ -1015,7 +1015,7 @@
     "id": "DFUC0kr9R9g",
     "title": "Tengu - The Crow-Men Who Trained Samurai and Stole Monks",
     "published": "2026-11-20T12:38:34Z",
-    "views": 8,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "duration": "PT11M54S"
@@ -1111,15 +1111,21 @@
     "duration": "PT1M7S"
    }
   ],
-  "fetched": "2026-12-01T12:32:03"
+  "fetched": "2026-12-01T18:30:17"
  },
  "parts": {
-  "pending": 19,
-  "published_total": 29,
-  "published_today": 1,
+  "pending": 18,
+  "published_total": 30,
+  "published_today": 2,
   "per_day": 2,
-  "next": "Tengu · parte 6/6",
+  "next": "The Puca · parte 1/6",
   "recent": [
+   {
+    "title": "Tengu · parte 6/6",
+    "when": "2026-12-01T18:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "Tengu · parte 5/6",
     "when": "2026-12-01T12:31:47",
@@ -1147,12 +1153,6 @@
    {
     "title": "Tengu · parte 1/6",
     "when": "2026-11-29T12:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Antikythera Mechanism · parte 6/6",
-    "when": "2026-11-28T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1186,11 +1186,6 @@
   }
  ],
  "log_tail": [
-  "06:22:29 INFO    Voz 32/43 (18.5s)",
-  "06:22:32 INFO    Voz 33/43 (16.1s)",
-  "06:22:36 INFO    Voz 34/43 (18.1s)",
-  "06:22:39 INFO    Voz 35/43 (16.3s)",
-  "06:22:42 INFO    Voz 36/43 (18.5s)",
   "06:22:45 INFO    Voz 37/43 (13.9s)",
   "06:22:48 INFO    Voz 38/43 (14.0s)",
   "06:22:50 INFO    Voz 39/43 (13.8s)",
@@ -1305,6 +1300,11 @@
   "12:31:52 INFO    Video alojado en Zernio.",
   "12:31:57 INFO    TikTok: publicado (post 6b0f129641e26c679be5783f).",
   "12:32:02 INFO    Instagram: publicado (post 6b0f129a99bc78b79e57ef8e).",
-  "12:32:02 INFO    Parte publicada: Tengu | Part 5/6: Hermits, Hawks and Falling Stars (tiktok=ok, instagram=ok)"
+  "12:32:02 INFO    Parte publicada: Tengu | Part 5/6: Hermits, Hawks and Falling Stars (tiktok=ok, instagram=ok)",
+  "12:32:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:07 INFO    Video alojado en Zernio.",
+  "18:30:12 INFO    TikTok: publicado (post 6b0f668bf33d189a3c719ade).",
+  "18:30:16 INFO    Instagram: publicado (post 6b0f668ff33d189a3c719b09).",
+  "18:30:16 INFO    Parte publicada: Tengu | Part 6/6: Guardians of the High Places (tiktok=ok, instagram=ok)"
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-03T00:30:04",
+ "generated_at": "2026-12-03T05:04:53",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -13,17 +13,33 @@
  },
  "today": {
   "date": "2026-12-03",
-  "status": "pending",
+  "status": "ok",
   "is_long_day": false,
-  "short": null,
+  "short": {
+   "status": "ok",
+   "title": "Maui - The Trickster Who Fished Up Islands and Tried to Beat Death",
+   "topic": "Maui, the trickster who fished up islands",
+   "format": "short",
+   "duration": 72.7,
+   "elapsed_minutes": 4.8,
+   "images": 9,
+   "created": "2026-12-03T05:04:52",
+   "work": "C:\\Mythforge\\output\\work\\20261203_maui-the-trickster-who-fished-up-islands_short",
+   "ready_mp4": "C:\\Mythforge\\output\\ready\\Maui - The Trickster Who Fished Up Islands and Tried to Beat Death.mp4",
+   "meta": "C:\\Mythforge\\output\\ready\\Maui - The Trickster Who Fished Up Islands and Tried to Beat Death.json",
+   "published": "G:\\Mi unidad\\MythForge\\publicar\\Maui - The Trickster Who Fished Up Islands and Tried to Beat Death",
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok"
+  },
   "long": null
  },
  "next": [
   {
    "date": "2026-12-04",
    "format": "short",
-   "title": "Maui, the trickster who fished up islands",
-   "region": "Polynesia"
+   "title": "Rusalka, the drowned maidens",
+   "region": "Slavic"
   },
   {
    "date": "2026-12-04",
@@ -34,26 +50,26 @@
   {
    "date": "2026-12-05",
    "format": "short",
-   "title": "Rusalka, the drowned maidens",
-   "region": "Slavic"
-  },
-  {
-   "date": "2026-12-06",
-   "format": "short",
    "title": "Ogopogo",
    "region": "Canada"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-06",
    "format": "short",
    "title": "Mokele-mbembe",
    "region": "Congo"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-07",
    "format": "short",
    "title": "The Mummies of Guanajuato",
    "region": "Mexico"
+  },
+  {
+   "date": "2026-12-08",
+   "format": "short",
+   "title": "Mazu, the goddess of the sea",
+   "region": "China / Taiwan"
   },
   {
    "date": "2026-12-08",
@@ -64,35 +80,17 @@
   {
    "date": "2026-12-09",
    "format": "short",
-   "title": "Mazu, the goddess of the sea",
-   "region": "China / Taiwan"
+   "title": "Jorogumo, the spider woman",
+   "region": "Japan"
   },
   {
    "date": "2026-12-10",
    "format": "short",
-   "title": "Jorogumo, the spider woman",
-   "region": "Japan"
+   "title": "The Lobizon, the seventh son",
+   "region": "Argentina / Uruguay"
   }
  ],
  "history": [
-  {
-   "created": "2026-11-05T05:05:27",
-   "format": "short",
-   "title": "Tengu - The Crow-Men Who Trained a Legend and Stole Monks",
-   "topic": "Tengu",
-   "status": "ok",
-   "duration": 71.3,
-   "elapsed_minutes": 5.4,
-   "published": true,
-   "images": 10,
-   "error": null,
-   "tiktok": "ok",
-   "tiktok_error": null,
-   "instagram": "ok",
-   "instagram_error": null,
-   "facebook": "ok",
-   "facebook_error": null
-  },
   {
    "created": "2026-11-06T05:04:42",
    "format": "short",
@@ -794,6 +792,24 @@
    "instagram_error": null,
    "facebook": "ok",
    "facebook_error": null
+  },
+  {
+   "created": "2026-12-03T05:04:52",
+   "format": "short",
+   "title": "Maui - The Trickster Who Fished Up Islands and Tried to Beat Death",
+   "topic": "Maui, the trickster who fished up islands",
+   "status": "ok",
+   "duration": 72.7,
+   "elapsed_minutes": 4.8,
+   "published": true,
+   "images": 9,
+   "error": null,
+   "tiktok": "ok",
+   "tiktok_error": null,
+   "instagram": "ok",
+   "instagram_error": null,
+   "facebook": "ok",
+   "facebook_error": null
   }
  ],
  "errors": [
@@ -827,20 +843,20 @@
   }
  ],
  "quotas": {
-  "images_today": 0,
-  "cloudflare_neurons_estimate": 0,
+  "images_today": 9,
+  "cloudflare_neurons_estimate": 2700,
   "cloudflare_neurons_limit": 10000,
-  "zapier_tasks_month_estimate": 3,
+  "zapier_tasks_month_estimate": 4,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 821.4,
-  "topics_pending_short": 189,
+  "disk_free_gb": 821.1,
+  "topics_pending_short": 188,
   "topics_pending_long": 213,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-03T00:30:04",
-  "last_success": "2026-12-02T05:04:20",
+  "last_heartbeat": "2026-12-03T05:04:53",
+  "last_success": "2026-12-03T05:04:52",
   "last_error": {
    "when": "2026-11-14T09:02:58",
    "error": "Claude Code devolvió error: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)",
@@ -1065,7 +1081,7 @@
     "id": "2sbwQrXv2YA",
     "title": "The Tuatha De Danann - Irish Gods Who Became the Fairies",
     "published": "2026-11-16T11:05:01Z",
-    "views": 222,
+    "views": 223,
     "likes": 11,
     "comments": 0,
     "duration": "PT1M13S"
@@ -1080,7 +1096,7 @@
     "duration": "PT1M22S"
    }
   ],
-  "fetched": "2026-12-03T00:30:04"
+  "fetched": "2026-12-03T05:04:53"
  },
  "parts": {
   "pending": 17,
@@ -1166,5 +1182,52 @@
    "error": null
   }
  ],
- "log_tail": []
+ "log_tail": [
+  "00:30:09 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "05:00:02 INFO    === MythForge run: formato=short proveedores=config ===",
+  "05:00:02 INFO    Tema: Maui, the trickster who fished up islands (Polynesia) [short]",
+  "05:00:02 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
+  "05:00:50 WARNING Guion: Total words 156 slightly outside 125-155.",
+  "05:00:50 INFO    Cerebro (claude_code): generando revisión de calidad...",
+  "05:01:17 INFO    QA encontró 6 punto(s): Text-to-speech: the narration writes the goddess's name with hyphens as Hine-nui-te-po. Changed it to 'Hine nui te Po' so the voice reads it smoothly.; Narrative clarity: in scene two, 'Left behind' doesn't say who left Maui or why. Rewrote it so his brothers refuse to take him fishing.; Image prompt in scene seven: 'obsidian dark skin' is vague and could read badly. Replaced it with details from the Maori tradition: greenstone eyes and kelp-like hair, kept non-scary for ages 13+.; Image consistency: scenes one and eight show Maui, or his hand, without his standard description. Added it to bot",
+  "05:01:17 INFO    QA aplicó correcciones al guion.",
+  "05:01:17 INFO    Guion listo: 'Maui - The Trickster Who Fished Up Islands and Tried to Beat Death' — 9 escenas, 175 palabras.",
+  "05:01:41 INFO    Cargando Kokoro (la primera vez descarga el modelo, ~330 MB)...",
+  "05:01:47 INFO    Voz 1/9 (6.5s)",
+  "05:01:49 INFO    Voz 2/9 (9.9s)",
+  "05:01:50 INFO    Voz 3/9 (6.5s)",
+  "05:01:52 INFO    Voz 4/9 (9.1s)",
+  "05:01:54 INFO    Voz 5/9 (5.6s)",
+  "05:01:55 INFO    Voz 6/9 (5.6s)",
+  "05:01:57 INFO    Voz 7/9 (8.2s)",
+  "05:01:58 INFO    Voz 8/9 (8.0s)",
+  "05:02:00 INFO    Voz 9/9 (10.1s)",
+  "05:02:00 INFO    Audio total: 72.7s",
+  "05:02:11 INFO    Imagen 1/9 lista",
+  "05:02:22 INFO    Imagen 2/9 lista",
+  "05:02:30 INFO    Imagen 3/9 lista",
+  "05:02:39 INFO    Imagen 4/9 lista",
+  "05:02:52 INFO    Imagen 5/9 lista",
+  "05:03:00 INFO    Imagen 6/9 lista",
+  "05:03:10 INFO    Imagen 7/9 lista",
+  "05:03:18 INFO    Imagen 8/9 lista",
+  "05:03:28 INFO    Imagen 9/9 lista",
+  "05:03:28 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
+  "05:03:29 INFO    Render escena 1/9 (6.9s)",
+  "05:03:30 INFO    Render escena 2/9 (10.3s)",
+  "05:03:32 INFO    Render escena 3/9 (6.9s)",
+  "05:03:33 INFO    Render escena 4/9 (9.4s)",
+  "05:03:34 INFO    Render escena 5/9 (5.9s)",
+  "05:03:35 INFO    Render escena 6/9 (6.0s)",
+  "05:03:36 INFO    Render escena 7/9 (8.6s)",
+  "05:03:37 INFO    Render escena 8/9 (8.3s)",
+  "05:03:38 INFO    Render escena 9/9 (10.4s)",
+  "05:03:47 INFO    Video armado: output.mp4 (10.9 MB)",
+  "05:03:48 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\Maui - The Trickster Who Fished Up Islands and Tried to Beat Death",
+  "05:03:51 INFO    Video alojado en Zernio.",
+  "05:03:57 INFO    TikTok: publicado (post 6b114c995a4d325680085fb2).",
+  "05:04:02 INFO    Instagram: publicado (post 6b114c9c9898fb9171b85087).",
+  "05:04:52 INFO    Facebook: publicado (1794411254977911).",
+  "05:04:52 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Maui - The Trickster Who Fished Up Islands and Tried to Beat Death' (short, 72.7s). G:\\Mi unidad\\MythForge\\publicar\\Maui - The Trickster Who Fished Up Islands and Tried to Beat Death"
+ ]
 }

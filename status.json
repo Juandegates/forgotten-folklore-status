@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-02T12:31:08",
+ "generated_at": "2026-12-02T18:30:18",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -848,14 +848,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 3,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 824.4,
+  "disk_free_gb": 821.9,
   "topics_pending_short": 189,
   "topics_pending_long": 213,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-02T12:31:08",
+  "last_heartbeat": "2026-12-02T18:30:18",
   "last_success": "2026-12-02T05:04:20",
   "last_error": {
    "when": "2026-11-14T09:02:58",
@@ -874,8 +874,8 @@
     "id": "pN_Pmsfg92c",
     "title": "La Planchada - The Ghost Nurse Said to Walk Mexico City Hospitals",
     "published": "2026-12-02T11:18:48Z",
-    "views": 2,
-    "likes": 0,
+    "views": 3,
+    "likes": 1,
     "comments": 0,
     "duration": "PT1M8S"
    },
@@ -893,7 +893,7 @@
     "title": "The Kelpie - The Beautiful Scottish Horse That Drags You Under",
     "published": "2026-12-01T11:07:27Z",
     "views": 51,
-    "likes": 4,
+    "likes": 5,
     "comments": 0,
     "duration": "PT1M7S"
    },
@@ -1081,7 +1081,7 @@
     "id": "2sbwQrXv2YA",
     "title": "The Tuatha De Danann - Irish Gods Who Became the Fairies",
     "published": "2026-11-16T11:05:01Z",
-    "views": 219,
+    "views": 221,
     "likes": 11,
     "comments": 0,
     "duration": "PT1M13S"
@@ -1096,15 +1096,21 @@
     "duration": "PT1M22S"
    }
   ],
-  "fetched": "2026-12-02T12:31:08"
+  "fetched": "2026-12-02T18:30:18"
  },
  "parts": {
-  "pending": 18,
-  "published_total": 30,
-  "published_today": 0,
+  "pending": 17,
+  "published_total": 31,
+  "published_today": 1,
   "per_day": 2,
-  "next": "The Puca · parte 1/6",
+  "next": "The Puca · parte 2/6",
   "recent": [
+   {
+    "title": "The Puca · parte 1/6",
+    "when": "2026-12-02T18:30:03",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "Tengu · parte 6/6",
     "when": "2026-12-01T18:30:02",
@@ -1134,12 +1140,6 @@
     "when": "2026-11-29T18:30:01",
     "tiktok": "ok",
     "instagram": "ok"
-   },
-   {
-    "title": "Tengu · parte 1/6",
-    "when": "2026-11-29T12:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
    }
   ],
   "errors": []
@@ -1160,7 +1160,8 @@
    },
    "links": {
     "instagram": "https://www.instagram.com/reel/DgdM8PIhMoG/",
-    "facebook": "https://www.facebook.com/reel/1626015738734886"
+    "facebook": "https://www.facebook.com/reel/1626015738734886",
+    "tiktok": "https://www.tiktok.com/@forgottenfolkloredaily/video/7714776004924886292"
    },
    "error": null
   },
@@ -1233,6 +1234,11 @@
   "12:30:18 INFO    Video alojado en Zernio.",
   "12:30:23 INFO    Promo cristalenda-general publicada en instagram (6b1063b7615eb6e94de031e8).",
   "12:30:59 INFO    Promo cristalenda-general publicada en facebook (1626015738734886).",
-  "12:31:06 INFO    Promo cristalenda-general publicada en tiktok (6b1063df0ca235e0d892dd68)."
+  "12:31:06 INFO    Promo cristalenda-general publicada en tiktok (6b1063df0ca235e0d892dd68).",
+  "12:31:13 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:07 INFO    Video alojado en Zernio.",
+  "18:30:12 INFO    TikTok: publicado (post 6b10b80b7493840d9b79c3ea).",
+  "18:30:16 INFO    Instagram: publicado (post 6b10b80f2af48c306ef42332).",
+  "18:30:16 INFO    Parte publicada: The Puca | Part 1/6: The Horse at the Hedge (tiktok=ok, instagram=ok)"
  ]
 }

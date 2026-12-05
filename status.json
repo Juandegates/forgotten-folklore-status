@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-04T12:32:52",
+ "generated_at": "2026-12-04T18:30:21",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -863,14 +863,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 6,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 819.9,
+  "disk_free_gb": 817.1,
   "topics_pending_short": 187,
   "topics_pending_long": 212,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-04T12:32:52",
+  "last_heartbeat": "2026-12-04T18:30:21",
   "last_success": "2026-12-04T06:30:44",
   "last_error": {
    "when": "2026-11-14T09:02:58",
@@ -882,7 +882,7 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 21,
-  "views": 6198,
+  "views": 6248,
   "video_count": 43,
   "videos": [
    {
@@ -898,7 +898,7 @@
     "id": "Zwr2Y2X9T2o",
     "title": "Rusalka - The Drowned Maidens Who Haunt Slavic Rivers",
     "published": "2026-12-04T11:13:19Z",
-    "views": 29,
+    "views": 35,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M9S"
@@ -907,7 +907,7 @@
     "id": "gj0YRwTJoeU",
     "title": "Maui - The Trickster Who Fished Up Islands and Tried to Beat Death",
     "published": "2026-12-03T11:05:00Z",
-    "views": 72,
+    "views": 75,
     "likes": 3,
     "comments": 0,
     "duration": "PT1M13S"
@@ -925,7 +925,7 @@
     "id": "OLwA0V4J9FY",
     "title": "The Roc - The Giant Bird That Carried Elephants Over the Sea",
     "published": "2026-12-01T12:39:09Z",
-    "views": 87,
+    "views": 92,
     "likes": 1,
     "comments": 0,
     "duration": "PT11M20S"
@@ -934,7 +934,7 @@
     "id": "tYXG5GUpSj8",
     "title": "The Kelpie - The Beautiful Scottish Horse That Drags You Under",
     "published": "2026-12-01T11:07:27Z",
-    "views": 56,
+    "views": 59,
     "likes": 5,
     "comments": 0,
     "duration": "PT1M7S"
@@ -1051,7 +1051,7 @@
     "id": "DFUC0kr9R9g",
     "title": "Tengu - The Crow-Men Who Trained Samurai and Stole Monks",
     "published": "2026-11-20T12:38:34Z",
-    "views": 11,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "duration": "PT11M54S"
@@ -1060,7 +1060,7 @@
     "id": "cehiEWM3mZE",
     "title": "The Toyol - The Jar Spirit of Malaysia That Steals Money",
     "published": "2026-11-20T11:13:53Z",
-    "views": 93,
+    "views": 94,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M6S"
@@ -1096,7 +1096,7 @@
     "id": "bd2gdwEFmq0",
     "title": "Mami Wata - The Water Spirit Who Crossed the Atlantic",
     "published": "2026-11-17T11:05:07Z",
-    "views": 98,
+    "views": 101,
     "likes": 4,
     "comments": 0,
     "duration": "PT1M12S"
@@ -1111,15 +1111,21 @@
     "duration": "PT1M6S"
    }
   ],
-  "fetched": "2026-12-04T12:32:52"
+  "fetched": "2026-12-04T18:30:21"
  },
  "parts": {
-  "pending": 21,
-  "published_total": 33,
-  "published_today": 0,
+  "pending": 20,
+  "published_total": 34,
+  "published_today": 1,
   "per_day": 2,
-  "next": "The Puca · parte 4/6",
+  "next": "The Puca · parte 5/6",
   "recent": [
+   {
+    "title": "The Puca · parte 4/6",
+    "when": "2026-12-04T18:30:05",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Puca · parte 3/6",
     "when": "2026-12-03T18:30:02",
@@ -1147,12 +1153,6 @@
    {
     "title": "Tengu · parte 5/6",
     "when": "2026-12-01T12:31:47",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "Tengu · parte 4/6",
-    "when": "2026-11-30T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1194,7 +1194,9 @@
     "tiktok": "6b1307493283b08508930562"
    },
    "links": {
-    "facebook": "https://www.facebook.com/reel/1803861934001971"
+    "facebook": "https://www.facebook.com/reel/1803861934001971",
+    "instagram": "https://www.instagram.com/reel/DgiWy6TB8e4/",
+    "tiktok": "https://www.tiktok.com/@forgottenfolkloredaily/video/7715518609656646918"
    },
    "error": null
   },
@@ -1208,11 +1210,6 @@
   }
  ],
  "log_tail": [
-  "06:21:54 INFO    Voz 41/46 (14.8s)",
-  "06:21:56 INFO    Voz 42/46 (14.2s)",
-  "06:21:59 INFO    Voz 43/46 (15.4s)",
-  "06:22:02 INFO    Voz 44/46 (14.6s)",
-  "06:22:05 INFO    Voz 45/46 (12.9s)",
   "06:22:07 INFO    Voz 46/46 (13.5s)",
   "06:22:07 INFO    Audio total: 684.2s",
   "06:22:17 INFO    Imagen 1/46 lista",
@@ -1327,6 +1324,11 @@
   "12:32:02 INFO    Video alojado en Zernio.",
   "12:32:08 INFO    Promo cristalenda-niveles publicada en instagram (6b13071f68585358f73ba914).",
   "12:32:45 INFO    Promo cristalenda-niveles publicada en facebook (1803861934001971).",
-  "12:32:50 INFO    Promo cristalenda-niveles publicada en tiktok (6b1307493283b08508930562)."
+  "12:32:50 INFO    Promo cristalenda-niveles publicada en tiktok (6b1307493283b08508930562).",
+  "12:32:56 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:10 INFO    Video alojado en Zernio.",
+  "18:30:15 INFO    TikTok: publicado (post 6b135b0e4b8eaeb977d384b4).",
+  "18:30:20 INFO    Instagram: publicado (post 6b135b1232a97b696ba48516).",
+  "18:30:20 INFO    Parte publicada: The Puca | Part 4/6: Many Shapes, Many Counties (tiktok=ok, instagram=ok)"
  ]
 }

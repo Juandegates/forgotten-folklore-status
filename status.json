@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-05T18:30:20",
+ "generated_at": "2026-12-06T00:30:03",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -12,46 +12,24 @@
   "long": "martes y viernes 06:15 (respaldo 10:00)"
  },
  "today": {
-  "date": "2026-12-05",
-  "status": "ok",
+  "date": "2026-12-06",
+  "status": "pending",
   "is_long_day": false,
-  "short": {
-   "status": "ok",
-   "title": "Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It",
-   "topic": "Ogopogo",
-   "format": "short",
-   "duration": 74.1,
-   "elapsed_minutes": 5.7,
-   "images": 10,
-   "created": "2026-12-05T05:05:44",
-   "work": "C:\\Mythforge\\output\\work\\20261205_ogopogo_short",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It.json",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It",
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok"
-  },
+  "short": null,
   "long": null
  },
  "next": [
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "format": "short",
    "title": "Mokele-mbembe",
    "region": "Congo"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "format": "short",
    "title": "The Mummies of Guanajuato",
    "region": "Mexico"
-  },
-  {
-   "date": "2026-12-08",
-   "format": "short",
-   "title": "Mazu, the goddess of the sea",
-   "region": "China / Taiwan"
   },
   {
    "date": "2026-12-08",
@@ -62,20 +40,20 @@
   {
    "date": "2026-12-09",
    "format": "short",
-   "title": "Jorogumo, the spider woman",
-   "region": "Japan"
+   "title": "Mazu, the goddess of the sea",
+   "region": "China / Taiwan"
   },
   {
    "date": "2026-12-10",
    "format": "short",
-   "title": "The Lobizon, the seventh son",
-   "region": "Argentina / Uruguay"
+   "title": "Jorogumo, the spider woman",
+   "region": "Japan"
   },
   {
    "date": "2026-12-11",
    "format": "short",
-   "title": "La Tatuana, the witch who escaped",
-   "region": "Guatemala"
+   "title": "The Lobizon, the seventh son",
+   "region": "Argentina / Uruguay"
   },
   {
    "date": "2026-12-11",
@@ -85,6 +63,12 @@
   },
   {
    "date": "2026-12-12",
+   "format": "short",
+   "title": "La Tatuana, the witch who escaped",
+   "region": "Guatemala"
+  },
+  {
+   "date": "2026-12-13",
    "format": "short",
    "title": "The Domovoi, the house spirit",
    "region": "Slavic"
@@ -843,19 +827,19 @@
   }
  ],
  "quotas": {
-  "images_today": 10,
-  "cloudflare_neurons_estimate": 3000,
+  "images_today": 0,
+  "cloudflare_neurons_estimate": 0,
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 7,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 822.0,
+  "disk_free_gb": 824.0,
   "topics_pending_short": 186,
   "topics_pending_long": 212,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-05T18:30:20",
+  "last_heartbeat": "2026-12-06T00:30:03",
   "last_success": "2026-12-05T05:05:44",
   "last_error": {
    "when": "2026-11-14T09:02:58",
@@ -867,14 +851,14 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 21,
-  "views": 6407,
+  "views": 6508,
   "video_count": 44,
   "videos": [
    {
     "id": "0UQXjrU0lRw",
     "title": "Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It",
     "published": "2026-12-05T11:07:41Z",
-    "views": 12,
+    "views": 15,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M15S"
@@ -892,8 +876,8 @@
     "id": "Zwr2Y2X9T2o",
     "title": "Rusalka - The Drowned Maidens Who Haunt Slavic Rivers",
     "published": "2026-12-04T11:13:19Z",
-    "views": 177,
-    "likes": 6,
+    "views": 207,
+    "likes": 9,
     "comments": 0,
     "duration": "PT1M9S"
    },
@@ -919,7 +903,7 @@
     "id": "OLwA0V4J9FY",
     "title": "The Roc - The Giant Bird That Carried Elephants Over the Sea",
     "published": "2026-12-01T12:39:09Z",
-    "views": 95,
+    "views": 97,
     "likes": 1,
     "comments": 0,
     "duration": "PT11M20S"
@@ -991,8 +975,8 @@
     "id": "jVVZLSVs8UM",
     "title": "Mictecacihuatl - The Aztec Queen Behind the Day of the Dead",
     "published": "2026-11-25T11:07:32Z",
-    "views": 460,
-    "likes": 17,
+    "views": 464,
+    "likes": 18,
     "comments": 0,
     "duration": "PT1M15S"
    },
@@ -1018,7 +1002,7 @@
     "id": "e2mTvfgIexw",
     "title": "Urashima Taro - The Fisherman Who Lost 300 Years Under the Sea",
     "published": "2026-11-23T11:08:58Z",
-    "views": 38,
+    "views": 42,
     "likes": 3,
     "comments": 0,
     "duration": "PT1M14S"
@@ -1027,7 +1011,7 @@
     "id": "TkK_ozvXAfU",
     "title": "The Ghoul - The Desert Shapeshifter That Haunted Arabian Graves",
     "published": "2026-11-22T11:07:49Z",
-    "views": 160,
+    "views": 161,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M7S"
@@ -1063,7 +1047,7 @@
     "id": "iDfNhuYxbcI",
     "title": "Why Tourists Mail Lava Rocks Back to Hawaii - The Curse of Pele",
     "published": "2026-11-19T11:10:12Z",
-    "views": 43,
+    "views": 44,
     "likes": 1,
     "comments": 1,
     "duration": "PT1M10S"
@@ -1096,12 +1080,12 @@
     "duration": "PT1M12S"
    }
   ],
-  "fetched": "2026-12-05T18:30:20"
+  "fetched": "2026-12-06T00:30:03"
  },
  "parts": {
   "pending": 18,
   "published_total": 36,
-  "published_today": 2,
+  "published_today": 0,
   "per_day": 2,
   "next": "The Bell Witch · parte 1/6",
   "recent": [
@@ -1194,66 +1178,5 @@
    "error": null
   }
  ],
- "log_tail": [
-  "00:30:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "05:00:02 INFO    === MythForge run: formato=short proveedores=config ===",
-  "05:00:02 INFO    Tema: Ogopogo (Canada) [short]",
-  "05:00:02 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
-  "05:00:53 INFO    Cerebro (claude_code): generando revisión de calidad...",
-  "05:01:23 INFO    QA encontró 7 punto(s): Honesty: the title says Ogopogo is 'Older Than Nessie' as a flat fact. A Scottish account of a beast in the River Ness goes back to the sixth century, so the claim is shaky. Only the modern Loch Ness Monster story, from the nineteen thirties, is clearly younger than Syilx oral tradition. The title and scene nine are reworded to say this.; Honesty: scene one presents the offerings as plain history. It is reframed as Syilx tradition so the opening line is clearly folklore.; Cultural respect: in Syilx tradition the being is sacred, not just a monster. The usual Syilx spelling is n'ha-a-itk, and N",
-  "05:01:23 INFO    QA aplicó correcciones al guion.",
-  "05:01:23 INFO    Guion listo: 'Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It' — 10 escenas, 163 palabras.",
-  "05:01:46 INFO    Cargando Kokoro (la primera vez descarga el modelo, ~330 MB)...",
-  "05:01:52 INFO    Voz 1/10 (8.7s)",
-  "05:01:53 INFO    Voz 2/10 (5.8s)",
-  "05:01:55 INFO    Voz 3/10 (9.4s)",
-  "05:01:56 INFO    Voz 4/10 (7.0s)",
-  "05:01:57 INFO    Voz 5/10 (6.1s)",
-  "05:01:59 INFO    Voz 6/10 (5.7s)",
-  "05:02:00 INFO    Voz 7/10 (6.5s)",
-  "05:02:01 INFO    Voz 8/10 (6.2s)",
-  "05:02:03 INFO    Voz 9/10 (8.5s)",
-  "05:02:04 INFO    Voz 10/10 (6.7s)",
-  "05:02:04 INFO    Audio total: 74.1s",
-  "05:02:14 INFO    Imagen 1/10 lista",
-  "05:02:24 INFO    Imagen 2/10 lista",
-  "05:02:33 INFO    Imagen 3/10 lista",
-  "05:02:43 INFO    Imagen 4/10 lista",
-  "05:02:51 INFO    Imagen 5/10 lista",
-  "05:03:01 INFO    Imagen 6/10 lista",
-  "05:03:10 INFO    Imagen 7/10 lista",
-  "05:03:20 INFO    Imagen 8/10 lista",
-  "05:03:27 INFO    Imagen 9/10 lista",
-  "05:03:35 INFO    Imagen 10/10 lista",
-  "05:03:35 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
-  "05:03:36 INFO    Render escena 1/10 (9.0s)",
-  "05:03:38 INFO    Render escena 2/10 (6.2s)",
-  "05:03:38 INFO    Render escena 3/10 (9.8s)",
-  "05:03:40 INFO    Render escena 4/10 (7.3s)",
-  "05:03:41 INFO    Render escena 5/10 (6.5s)",
-  "05:03:42 INFO    Render escena 6/10 (6.0s)",
-  "05:03:42 INFO    Render escena 7/10 (6.8s)",
-  "05:03:43 INFO    Render escena 8/10 (6.5s)",
-  "05:03:44 INFO    Render escena 9/10 (8.9s)",
-  "05:03:45 INFO    Render escena 10/10 (7.0s)",
-  "05:03:54 INFO    Video armado: output.mp4 (10.2 MB)",
-  "05:03:54 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It",
-  "05:03:58 INFO    Video alojado en Zernio.",
-  "05:04:04 INFO    TikTok: publicado (post 6b13efa0e47da0b40ec0fec2).",
-  "05:04:09 INFO    Instagram: publicado (post 6b13efa3da45574dafd2708a).",
-  "05:05:44 INFO    Facebook: publicado (1826786718593202).",
-  "05:05:44 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It' (short, 74.1s). G:\\Mi unidad\\MythForge\\publicar\\Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It",
-  "05:05:50 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "06:30:06 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "09:00:03 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
-  "12:30:06 INFO    Video alojado en Zernio.",
-  "12:30:13 INFO    TikTok: publicado (post 6b14582dc21dabfa8718aac5).",
-  "12:30:17 INFO    Instagram: publicado (post 6b1458310e4e1474e72216db).",
-  "12:30:18 INFO    Parte publicada: The Puca | Part 5/6: Fear, Drink and Dark Roads (tiktok=ok, instagram=ok)",
-  "12:30:23 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "18:30:07 INFO    Video alojado en Zernio.",
-  "18:30:14 INFO    TikTok: publicado (post 6b14ac8cb4d8e515777b0761).",
-  "18:30:19 INFO    Instagram: publicado (post 6b14ac910b5fcd24cf1851e6).",
-  "18:30:19 INFO    Parte publicada: The Puca | Part 6/6: The Puca's Share (tiktok=ok, instagram=ok)"
- ]
+ "log_tail": []
 }

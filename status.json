@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-06T18:30:19",
+ "generated_at": "2026-12-07T00:30:03",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -12,40 +12,18 @@
   "long": "martes y viernes 06:15 (respaldo 10:00)"
  },
  "today": {
-  "date": "2026-12-06",
-  "status": "ok",
+  "date": "2026-12-07",
+  "status": "pending",
   "is_long_day": false,
-  "short": {
-   "status": "ok",
-   "title": "Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
-   "topic": "Mokele-mbembe",
-   "format": "short",
-   "duration": 70.8,
-   "elapsed_minutes": 4.9,
-   "images": 10,
-   "created": "2026-12-06T05:04:57",
-   "work": "C:\\Mythforge\\output\\work\\20261206_mokele-mbembe_short",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\Mokele-mbembe - The Congo River Legend Explorers Still Hunt.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\Mokele-mbembe - The Congo River Legend Explorers Still Hunt.json",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok"
-  },
+  "short": null,
   "long": null
  },
  "next": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "format": "short",
    "title": "The Mummies of Guanajuato",
    "region": "Mexico"
-  },
-  {
-   "date": "2026-12-08",
-   "format": "short",
-   "title": "Mazu, the goddess of the sea",
-   "region": "China / Taiwan"
   },
   {
    "date": "2026-12-08",
@@ -56,20 +34,20 @@
   {
    "date": "2026-12-09",
    "format": "short",
-   "title": "Jorogumo, the spider woman",
-   "region": "Japan"
+   "title": "Mazu, the goddess of the sea",
+   "region": "China / Taiwan"
   },
   {
    "date": "2026-12-10",
    "format": "short",
-   "title": "The Lobizon, the seventh son",
-   "region": "Argentina / Uruguay"
+   "title": "Jorogumo, the spider woman",
+   "region": "Japan"
   },
   {
    "date": "2026-12-11",
    "format": "short",
-   "title": "La Tatuana, the witch who escaped",
-   "region": "Guatemala"
+   "title": "The Lobizon, the seventh son",
+   "region": "Argentina / Uruguay"
   },
   {
    "date": "2026-12-11",
@@ -80,11 +58,17 @@
   {
    "date": "2026-12-12",
    "format": "short",
+   "title": "La Tatuana, the witch who escaped",
+   "region": "Guatemala"
+  },
+  {
+   "date": "2026-12-13",
+   "format": "short",
    "title": "The Domovoi, the house spirit",
    "region": "Slavic"
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "format": "short",
    "title": "The Peuchen, the flying serpent of the Mapuche",
    "region": "Chile"
@@ -843,19 +827,19 @@
   }
  ],
  "quotas": {
-  "images_today": 10,
-  "cloudflare_neurons_estimate": 3000,
+  "images_today": 0,
+  "cloudflare_neurons_estimate": 0,
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 8,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 825.8,
+  "disk_free_gb": 825.3,
   "topics_pending_short": 185,
   "topics_pending_long": 212,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-06T18:30:19",
+  "last_heartbeat": "2026-12-07T00:30:03",
   "last_success": "2026-12-06T05:04:57",
   "last_error": {
    "when": "2026-11-14T09:02:58",
@@ -874,7 +858,7 @@
     "id": "kqE8bsabtkM",
     "title": "Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
     "published": "2026-12-06T11:08:17Z",
-    "views": 16,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -883,7 +867,7 @@
     "id": "0UQXjrU0lRw",
     "title": "Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It",
     "published": "2026-12-05T11:07:41Z",
-    "views": 24,
+    "views": 28,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M15S"
@@ -910,7 +894,7 @@
     "id": "gj0YRwTJoeU",
     "title": "Maui - The Trickster Who Fished Up Islands and Tried to Beat Death",
     "published": "2026-12-03T11:05:00Z",
-    "views": 77,
+    "views": 80,
     "likes": 3,
     "comments": 0,
     "duration": "PT1M13S"
@@ -937,7 +921,7 @@
     "id": "tYXG5GUpSj8",
     "title": "The Kelpie - The Beautiful Scottish Horse That Drags You Under",
     "published": "2026-12-01T11:07:27Z",
-    "views": 60,
+    "views": 62,
     "likes": 5,
     "comments": 0,
     "duration": "PT1M7S"
@@ -1054,7 +1038,7 @@
     "id": "DFUC0kr9R9g",
     "title": "Tengu - The Crow-Men Who Trained Samurai and Stole Monks",
     "published": "2026-11-20T12:38:34Z",
-    "views": 13,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "duration": "PT11M54S"
@@ -1096,12 +1080,12 @@
     "duration": "PT11M47S"
    }
   ],
-  "fetched": "2026-12-06T18:30:19"
+  "fetched": "2026-12-07T00:30:03"
  },
  "parts": {
   "pending": 17,
   "published_total": 37,
-  "published_today": 1,
+  "published_today": 0,
   "per_day": 2,
   "next": "The Bell Witch · parte 2/6",
   "recent": [
@@ -1206,66 +1190,5 @@
    "error": null
   }
  ],
- "log_tail": [
-  "00:30:06 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "05:00:03 INFO    === MythForge run: formato=short proveedores=config ===",
-  "05:00:03 INFO    Tema: Mokele-mbembe (Congo) [short]",
-  "05:00:03 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
-  "05:00:46 INFO    Cerebro (claude_code): generando revisión de calidad...",
-  "05:01:17 INFO    QA encontró 7 punto(s): The narration never says the name Mokele-mbembe, so viewers who only hear the Short never learn what the creature is called. Scene one now says the name and frames the translation as 'often translated as' rather than stating it as fact.; The title 'The Congo River Dinosaur' presents the creature as a dinosaur. Changed it to 'The Congo River Legend' so it does not suggest a real animal.; Scene six says 'German explorers', plural. The best-known early report came from one German colonial officer, so it now says 'a German colonial officer'.; Scene six's image prompt asks for an open notebook, whi",
-  "05:01:17 INFO    QA aplicó correcciones al guion.",
-  "05:01:17 INFO    Guion listo: 'Mokele-mbembe - The Congo River Legend Explorers Still Hunt' — 10 escenas, 156 palabras.",
-  "05:01:39 INFO    Cargando Kokoro (la primera vez descarga el modelo, ~330 MB)...",
-  "05:01:45 INFO    Voz 1/10 (6.3s)",
-  "05:01:46 INFO    Voz 2/10 (5.3s)",
-  "05:01:48 INFO    Voz 3/10 (7.0s)",
-  "05:01:49 INFO    Voz 4/10 (6.7s)",
-  "05:01:50 INFO    Voz 5/10 (6.4s)",
-  "05:01:52 INFO    Voz 6/10 (7.8s)",
-  "05:01:53 INFO    Voz 7/10 (6.5s)",
-  "05:01:54 INFO    Voz 8/10 (6.5s)",
-  "05:01:56 INFO    Voz 9/10 (9.4s)",
-  "05:01:57 INFO    Voz 10/10 (5.4s)",
-  "05:01:57 INFO    Audio total: 70.8s",
-  "05:02:06 INFO    Imagen 1/10 lista",
-  "05:02:17 INFO    Imagen 2/10 lista",
-  "05:02:26 INFO    Imagen 3/10 lista",
-  "05:02:37 INFO    Imagen 4/10 lista",
-  "05:02:44 INFO    Imagen 5/10 lista",
-  "05:02:55 INFO    Imagen 6/10 lista",
-  "05:03:04 INFO    Imagen 7/10 lista",
-  "05:03:11 INFO    Imagen 8/10 lista",
-  "05:03:20 INFO    Imagen 9/10 lista",
-  "05:03:31 INFO    Imagen 10/10 lista",
-  "05:03:31 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
-  "05:03:32 INFO    Render escena 1/10 (6.6s)",
-  "05:03:33 INFO    Render escena 2/10 (5.7s)",
-  "05:03:34 INFO    Render escena 3/10 (7.3s)",
-  "05:03:35 INFO    Render escena 4/10 (7.0s)",
-  "05:03:36 INFO    Render escena 5/10 (6.8s)",
-  "05:03:37 INFO    Render escena 6/10 (8.1s)",
-  "05:03:38 INFO    Render escena 7/10 (6.9s)",
-  "05:03:39 INFO    Render escena 8/10 (6.8s)",
-  "05:03:40 INFO    Render escena 9/10 (9.8s)",
-  "05:03:41 INFO    Render escena 10/10 (5.8s)",
-  "05:03:50 INFO    Video armado: output.mp4 (12.9 MB)",
-  "05:03:51 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
-  "05:03:55 INFO    Video alojado en Zernio.",
-  "05:04:00 INFO    TikTok: publicado (post 6b15411b2b77f625c9aefeac).",
-  "05:04:04 INFO    Instagram: publicado (post 6b15411f2b77f625c9aefebd).",
-  "05:04:57 INFO    Facebook: publicado (1414070600648699).",
-  "05:04:57 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Mokele-mbembe - The Congo River Legend Explorers Still Hunt' (short, 70.8s). G:\\Mi unidad\\MythForge\\publicar\\Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
-  "05:05:01 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "06:30:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "09:00:03 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
-  "12:30:12 INFO    Video alojado en Zernio.",
-  "12:30:17 INFO    Promo cristalenda-duelos publicada en instagram (6b15a9b14ca78fd7263f34f8).",
-  "12:30:51 INFO    Promo cristalenda-duelos publicada en facebook (1625900105507472).",
-  "12:30:56 INFO    Promo cristalenda-duelos publicada en tiktok (6b15a9d74ff7eff3713c06ae).",
-  "12:31:02 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "18:30:08 INFO    Video alojado en Zernio.",
-  "18:30:13 INFO    TikTok: publicado (post 6b15fe0cd8b9c50a9151af15).",
-  "18:30:17 INFO    Instagram: publicado (post 6b15fe0f123e69dd4172e2f9).",
-  "18:30:17 INFO    Parte publicada: The Bell Witch | Part 1/6: The Voice in the Dark (tiktok=ok, instagram=ok)"
- ]
+ "log_tail": []
 }

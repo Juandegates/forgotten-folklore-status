@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-06T12:30:58",
+ "generated_at": "2026-12-06T18:30:19",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -848,14 +848,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 8,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 826.1,
+  "disk_free_gb": 825.8,
   "topics_pending_short": 185,
   "topics_pending_long": 212,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-06T12:30:58",
+  "last_heartbeat": "2026-12-06T18:30:19",
   "last_success": "2026-12-06T05:04:57",
   "last_error": {
    "when": "2026-11-14T09:02:58",
@@ -874,7 +874,7 @@
     "id": "kqE8bsabtkM",
     "title": "Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
     "published": "2026-12-06T11:08:17Z",
-    "views": 13,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -883,7 +883,7 @@
     "id": "0UQXjrU0lRw",
     "title": "Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It",
     "published": "2026-12-05T11:07:41Z",
-    "views": 17,
+    "views": 24,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M15S"
@@ -982,7 +982,7 @@
     "id": "lkCbXBV0lG8",
     "title": "The Chupacabra - The 1990s Panic That Spread From Puerto Rico",
     "published": "2026-11-27T11:04:29Z",
-    "views": 49,
+    "views": 50,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M12S"
@@ -1096,15 +1096,21 @@
     "duration": "PT11M47S"
    }
   ],
-  "fetched": "2026-12-06T12:30:58"
+  "fetched": "2026-12-06T18:30:19"
  },
  "parts": {
-  "pending": 18,
-  "published_total": 36,
-  "published_today": 0,
+  "pending": 17,
+  "published_total": 37,
+  "published_today": 1,
   "per_day": 2,
-  "next": "The Bell Witch · parte 1/6",
+  "next": "The Bell Witch · parte 2/6",
   "recent": [
+   {
+    "title": "The Bell Witch · parte 1/6",
+    "when": "2026-12-06T18:30:04",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Puca · parte 6/6",
     "when": "2026-12-05T18:30:03",
@@ -1132,12 +1138,6 @@
    {
     "title": "The Puca · parte 2/6",
     "when": "2026-12-03T12:30:04",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Puca · parte 1/6",
-    "when": "2026-12-02T18:30:03",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1200,7 +1200,8 @@
    },
    "links": {
     "instagram": "https://www.instagram.com/reel/DgngHDSh850/",
-    "facebook": "https://www.facebook.com/reel/1625900105507472"
+    "facebook": "https://www.facebook.com/reel/1625900105507472",
+    "tiktok": "https://www.tiktok.com/@forgottenfolkloredaily/video/7716260230501371142"
    },
    "error": null
   }
@@ -1260,6 +1261,11 @@
   "12:30:12 INFO    Video alojado en Zernio.",
   "12:30:17 INFO    Promo cristalenda-duelos publicada en instagram (6b15a9b14ca78fd7263f34f8).",
   "12:30:51 INFO    Promo cristalenda-duelos publicada en facebook (1625900105507472).",
-  "12:30:56 INFO    Promo cristalenda-duelos publicada en tiktok (6b15a9d74ff7eff3713c06ae)."
+  "12:30:56 INFO    Promo cristalenda-duelos publicada en tiktok (6b15a9d74ff7eff3713c06ae).",
+  "12:31:02 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:08 INFO    Video alojado en Zernio.",
+  "18:30:13 INFO    TikTok: publicado (post 6b15fe0cd8b9c50a9151af15).",
+  "18:30:17 INFO    Instagram: publicado (post 6b15fe0f123e69dd4172e2f9).",
+  "18:30:17 INFO    Parte publicada: The Bell Witch | Part 1/6: The Voice in the Dark (tiktok=ok, instagram=ok)"
  ]
 }

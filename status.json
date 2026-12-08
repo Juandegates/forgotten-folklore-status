@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-07T12:30:19",
+ "generated_at": "2026-12-07T18:30:19",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -848,14 +848,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 9,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 823.3,
+  "disk_free_gb": 822.9,
   "topics_pending_short": 184,
   "topics_pending_long": 212,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-07T12:30:19",
+  "last_heartbeat": "2026-12-07T18:30:19",
   "last_success": "2026-12-07T05:04:54",
   "last_error": {
    "when": "2026-11-14T09:02:58",
@@ -874,7 +874,7 @@
     "id": "-QNo1QRuVNw",
     "title": "The Mummies of Guanajuato - The Tax That Unburied the Dead",
     "published": "2026-12-07T11:18:06Z",
-    "views": 17,
+    "views": 18,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M10S"
@@ -1027,7 +1027,7 @@
     "id": "Llbsz2L3YCU",
     "title": "The Huldra - The Forest Woman With a Cow's Tail and a Hollow Back",
     "published": "2026-11-24T11:14:50Z",
-    "views": 48,
+    "views": 49,
     "likes": 3,
     "comments": 0,
     "duration": "PT1M7S"
@@ -1096,15 +1096,21 @@
     "duration": "PT1M19S"
    }
   ],
-  "fetched": "2026-12-07T12:30:19"
+  "fetched": "2026-12-07T18:30:19"
  },
  "parts": {
-  "pending": 16,
-  "published_total": 38,
-  "published_today": 1,
+  "pending": 15,
+  "published_total": 39,
+  "published_today": 2,
   "per_day": 2,
-  "next": "The Bell Witch · parte 3/6",
+  "next": "The Bell Witch · parte 4/6",
   "recent": [
+   {
+    "title": "The Bell Witch · parte 3/6",
+    "when": "2026-12-07T18:30:03",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Bell Witch · parte 2/6",
     "when": "2026-12-07T12:30:02",
@@ -1132,12 +1138,6 @@
    {
     "title": "The Puca · parte 4/6",
     "when": "2026-12-04T18:30:05",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Puca · parte 3/6",
-    "when": "2026-12-03T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1258,6 +1258,11 @@
   "12:30:08 INFO    Video alojado en Zernio.",
   "12:30:14 INFO    TikTok: publicado (post 6b16fb2e42b47fc3a6705c24).",
   "12:30:18 INFO    Instagram: publicado (post 6b16fb32bdd5a97473e764f6).",
-  "12:30:18 INFO    Parte publicada: The Bell Witch | Part 2/6: Frontier Farm on the Red River (tiktok=ok, instagram=ok)"
+  "12:30:18 INFO    Parte publicada: The Bell Witch | Part 2/6: Frontier Farm on the Red River (tiktok=ok, instagram=ok)",
+  "12:30:23 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:08 INFO    Video alojado en Zernio.",
+  "18:30:13 INFO    TikTok: publicado (post 6b174f8cdf367d47f5fe35bf).",
+  "18:30:18 INFO    Instagram: publicado (post 6b174f9087a1849885fc3d4a).",
+  "18:30:18 INFO    Parte publicada: The Bell Witch | Part 3/6: The Spirit Called Kate (tiktok=ok, instagram=ok)"
  ]
 }

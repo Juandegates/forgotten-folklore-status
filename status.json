@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T06:30:04",
+ "generated_at": "2026-12-08T06:30:09",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -869,14 +869,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 9,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 821.2,
+  "disk_free_gb": 821.1,
   "topics_pending_short": 184,
   "topics_pending_long": 212,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-08T06:30:04",
+  "last_heartbeat": "2026-12-08T06:30:09",
   "last_success": "2026-12-07T05:04:54",
   "last_error": {
    "when": "2026-12-08T06:30:03",
@@ -1117,7 +1117,7 @@
     "duration": "PT1M19S"
    }
   ],
-  "fetched": "2026-12-08T06:30:04"
+  "fetched": "2026-12-08T06:30:09"
  },
  "parts": {
   "pending": 15,
@@ -1245,6 +1245,8 @@
   "06:30:02 INFO    === MythForge run: formato=short proveedores=config ===",
   "06:30:02 INFO    Tema: Mazu, the goddess of the sea (China / Taiwan) [short]",
   "06:30:02 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
-  "06:30:03 INFO    AVISO: ❌ Forgotten Folklore Daily: falló la producción de 'Mazu, the goddess of the sea' (short): Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+  "06:30:03 INFO    AVISO: ❌ Forgotten Folklore Daily: falló la producción de 'Mazu, the goddess of the sea' (short): Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+  "06:30:08 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "06:30:08 ERROR   La producción falló: Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
  ]
 }

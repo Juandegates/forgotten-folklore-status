@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T00:30:03",
+ "generated_at": "2026-12-08T05:00:06",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -13,9 +13,17 @@
  },
  "today": {
   "date": "2026-12-08",
-  "status": "pending",
+  "status": "error",
   "is_long_day": true,
-  "short": null,
+  "short": {
+   "status": "error",
+   "format": "short",
+   "topic": "Mazu, the goddess of the sea",
+   "title": "Mazu, the goddess of the sea",
+   "error": "Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+   "created": "2026-12-08T05:00:05",
+   "elapsed_minutes": 0.0
+  },
   "long": null
  },
  "next": [
@@ -75,24 +83,6 @@
   }
  ],
  "history": [
-  {
-   "created": "2026-11-10T05:00:04",
-   "format": "short",
-   "title": "The Pied Piper of Hamelin",
-   "topic": "The Pied Piper of Hamelin",
-   "status": "error",
-   "duration": null,
-   "elapsed_minutes": 0.0,
-   "published": false,
-   "images": null,
-   "error": "C:\\Users\\Juan De\\.local\\bin\\claude.EXE terminó con código 1: ",
-   "tiktok": null,
-   "tiktok_error": null,
-   "instagram": null,
-   "instagram_error": null,
-   "facebook": null,
-   "facebook_error": null
-  },
   {
    "created": "2026-11-10T06:15:02",
    "format": "long",
@@ -794,6 +784,24 @@
    "instagram_error": null,
    "facebook": "ok",
    "facebook_error": null
+  },
+  {
+   "created": "2026-12-08T05:00:05",
+   "format": "short",
+   "title": "Mazu, the goddess of the sea",
+   "topic": "Mazu, the goddess of the sea",
+   "status": "error",
+   "duration": null,
+   "elapsed_minutes": 0.0,
+   "published": false,
+   "images": null,
+   "error": "Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_O",
+   "tiktok": null,
+   "tiktok_error": null,
+   "instagram": null,
+   "instagram_error": null,
+   "facebook": null,
+   "facebook_error": null
   }
  ],
  "errors": [
@@ -824,6 +832,13 @@
    "topic": "The Wild Hunt",
    "message": "Claude Code devolvió error: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)",
    "explanation": "Claude Code no respondió. Abre una terminal, escribe `claude` y revisa que la sesión siga iniciada."
+  },
+  {
+   "when": "2026-12-08T05:00:05",
+   "format": "short",
+   "topic": "Mazu, the goddess of the sea",
+   "message": "Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+   "explanation": "Se cerró la sesión de Claude Code en la PC (pasa al cambiar la contraseña de tu cuenta de Google o de Claude). Abre una terminal, escribe `claude`, luego `/login`, e inicia sesión con tu cuenta Max. El respaldo de las 9:00/10:00 hace el video que faltó."
   }
  ],
  "quotas": {
@@ -832,19 +847,19 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 9,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 823.3,
+  "disk_free_gb": 823.0,
   "topics_pending_short": 184,
   "topics_pending_long": 212,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-08T00:30:03",
+  "last_heartbeat": "2026-12-08T05:00:06",
   "last_success": "2026-12-07T05:04:54",
   "last_error": {
-   "when": "2026-11-14T09:02:58",
-   "error": "Claude Code devolvió error: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)",
-   "topic": "The Wild Hunt"
+   "when": "2026-12-08T05:00:05",
+   "error": "Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
+   "topic": "Mazu, the goddess of the sea"
   }
  },
  "youtube": {
@@ -858,7 +873,7 @@
     "id": "-QNo1QRuVNw",
     "title": "The Mummies of Guanajuato - The Tax That Unburied the Dead",
     "published": "2026-12-07T11:18:06Z",
-    "views": 21,
+    "views": 24,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M10S"
@@ -1056,7 +1071,7 @@
     "id": "cehiEWM3mZE",
     "title": "The Toyol - The Jar Spirit of Malaysia That Steals Money",
     "published": "2026-11-20T11:13:53Z",
-    "views": 97,
+    "views": 98,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M6S"
@@ -1080,7 +1095,7 @@
     "duration": "PT1M19S"
    }
   ],
-  "fetched": "2026-12-08T00:30:03"
+  "fetched": "2026-12-08T05:00:06"
  },
  "parts": {
   "pending": 15,
@@ -1190,5 +1205,11 @@
    "error": null
   }
  ],
- "log_tail": []
+ "log_tail": [
+  "00:30:08 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "05:00:03 INFO    === MythForge run: formato=short proveedores=config ===",
+  "05:00:03 INFO    Tema: Mazu, the goddess of the sea (China / Taiwan) [short]",
+  "05:00:03 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
+  "05:00:05 INFO    AVISO: ❌ Forgotten Folklore Daily: falló la producción de 'Mazu, the goddess of the sea' (short): Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs"
+ ]
 }

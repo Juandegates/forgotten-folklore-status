@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T12:52:53",
+ "generated_at": "2026-12-08T12:55:09",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -905,7 +905,7 @@
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-08T12:52:53",
+  "last_heartbeat": "2026-12-08T12:55:09",
   "last_success": "2026-12-08T12:52:52",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -1146,15 +1146,21 @@
     "duration": "PT1M10S"
    }
   ],
-  "fetched": "2026-12-08T12:52:53"
+  "fetched": "2026-12-08T12:55:09"
  },
  "parts": {
-  "pending": 15,
-  "published_total": 39,
-  "published_today": 0,
+  "pending": 20,
+  "published_total": 40,
+  "published_today": 1,
   "per_day": 2,
-  "next": "The Bell Witch · parte 4/6",
+  "next": "The Bell Witch · parte 5/6",
   "recent": [
+   {
+    "title": "The Bell Witch · parte 4/6",
+    "when": "2026-12-08T12:54:55",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Bell Witch · parte 3/6",
     "when": "2026-12-07T18:30:03",
@@ -1182,12 +1188,6 @@
    {
     "title": "The Puca · parte 5/6",
     "when": "2026-12-05T12:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Puca · parte 4/6",
-    "when": "2026-12-04T18:30:05",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1257,18 +1257,6 @@
   }
  ],
  "log_tail": [
-  "12:42:54 INFO    Voz 31/48 (16.6s)",
-  "12:42:57 INFO    Voz 32/48 (15.2s)",
-  "12:43:00 INFO    Voz 33/48 (12.7s)",
-  "12:43:03 INFO    Voz 34/48 (17.6s)",
-  "12:43:06 INFO    Voz 35/48 (15.9s)",
-  "12:43:09 INFO    Voz 36/48 (14.0s)",
-  "12:43:12 INFO    Voz 37/48 (15.5s)",
-  "12:43:15 INFO    Voz 38/48 (15.2s)",
-  "12:43:18 INFO    Voz 39/48 (15.1s)",
-  "12:43:21 INFO    Voz 40/48 (13.2s)",
-  "12:43:24 INFO    Voz 41/48 (15.8s)",
-  "12:43:27 INFO    Voz 42/48 (12.9s)",
   "12:43:30 INFO    Voz 43/48 (15.5s)",
   "12:43:33 INFO    Voz 44/48 (12.4s)",
   "12:43:35 INFO    Voz 45/48 (14.3s)",
@@ -1376,6 +1364,18 @@
   "12:52:42 INFO    Video armado: output.mp4 (54.7 MB)",
   "12:52:43 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\The Real Pied Piper - What Happened to Hamelin's 130 Lost Children",
   "12:52:52 INFO    Facebook: publicado (1180352381159593).",
-  "12:52:52 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (long, 726.6s). G:\\Mi unidad\\MythForge\\publicar\\The Real Pied Piper - What Happened to Hamelin's 130 Lost Children"
+  "12:52:52 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (long, 726.6s). G:\\Mi unidad\\MythForge\\publicar\\The Real Pied Piper - What Happened to Hamelin's 130 Lost Children",
+  "12:52:57 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "12:52:57 INFO    Parte vertical 1/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (0-119 s)",
+  "12:53:16 INFO    Parte vertical 2/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (119-244 s)",
+  "12:53:36 INFO    Parte vertical 3/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (244-355 s)",
+  "12:53:54 INFO    Parte vertical 4/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (355-485 s)",
+  "12:54:15 INFO    Parte vertical 5/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (485-608 s)",
+  "12:54:35 INFO    Parte vertical 6/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (608-727 s)",
+  "12:54:55 INFO    Partes listas: 6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?'",
+  "12:54:59 INFO    Video alojado en Zernio.",
+  "12:55:04 INFO    TikTok: publicado (post 6b185281aa646f4f65e2ad7a).",
+  "12:55:08 INFO    Instagram: publicado (post 6b18528553da986cde769446).",
+  "12:55:08 INFO    Parte publicada: The Bell Witch | Part 4/6: The Cave and the Retellings (tiktok=ok, instagram=ok)"
  ]
 }

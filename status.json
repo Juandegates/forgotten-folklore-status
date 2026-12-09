@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T18:30:19",
+ "generated_at": "2026-12-09T00:40:03",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -12,61 +12,24 @@
   "long": "martes y viernes 06:15 (respaldo 10:00)"
  },
  "today": {
-  "date": "2026-12-08",
-  "status": "ok",
-  "is_long_day": true,
-  "short": {
-   "status": "ok",
-   "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
-   "topic": "Mazu, the goddess of the sea",
-   "format": "short",
-   "duration": 67.4,
-   "elapsed_minutes": 4.7,
-   "images": 9,
-   "created": "2026-12-08T12:34:44",
-   "work": "C:\\Mythforge\\output\\work\\20261208_mazu-the-goddess-of-the-sea_short",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\Mazu - The Silent Girl Who Became Goddess of the Sea.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\Mazu - The Silent Girl Who Became Goddess of the Sea.json",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\Mazu - The Silent Girl Who Became Goddess of the Sea",
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok"
-  },
-  "long": {
-   "status": "ok",
-   "title": "The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?",
-   "topic": "The Pied Piper of Hamelin",
-   "format": "long",
-   "duration": 726.6,
-   "elapsed_minutes": 18.0,
-   "images": 48,
-   "created": "2026-12-08T12:52:52",
-   "work": "C:\\Mythforge\\output\\work\\20261208_the-pied-piper-of-hamelin_long",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\The Real Pied Piper - What Happened to Hamelin's 130 Lost Children.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\The Real Pied Piper - What Happened to Hamelin's 130 Lost Children.json",
-   "thumbnail": "C:\\Mythforge\\output\\ready\\The Real Pied Piper - What Happened to Hamelin's 130 Lost Children.jpg",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\The Real Pied Piper - What Happened to Hamelin's 130 Lost Children",
-   "facebook": "ok"
-  }
+  "date": "2026-12-09",
+  "status": "pending",
+  "is_long_day": false,
+  "short": null,
+  "long": null
  },
  "next": [
   {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "format": "short",
    "title": "Jorogumo, the spider woman",
    "region": "Japan"
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "format": "short",
    "title": "The Lobizon, the seventh son",
    "region": "Argentina / Uruguay"
-  },
-  {
-   "date": "2026-12-11",
-   "format": "short",
-   "title": "La Tatuana, the witch who escaped",
-   "region": "Guatemala"
   },
   {
    "date": "2026-12-11",
@@ -77,32 +40,38 @@
   {
    "date": "2026-12-12",
    "format": "short",
+   "title": "La Tatuana, the witch who escaped",
+   "region": "Guatemala"
+  },
+  {
+   "date": "2026-12-13",
+   "format": "short",
    "title": "The Domovoi, the house spirit",
    "region": "Slavic"
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "format": "short",
    "title": "The Peuchen, the flying serpent of the Mapuche",
    "region": "Chile"
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "format": "short",
    "title": "The Island of the Dolls (Xochimilco)",
    "region": "Mexico"
   },
   {
    "date": "2026-12-15",
-   "format": "short",
-   "title": "The Caleuche, the ghost ship of Chiloe",
-   "region": "Chile"
-  },
-  {
-   "date": "2026-12-15",
    "format": "long",
    "title": "Resurrection Mary",
    "region": "USA"
+  },
+  {
+   "date": "2026-12-16",
+   "format": "short",
+   "title": "The Caleuche, the ghost ship of Chiloe",
+   "region": "Chile"
   }
  ],
  "history": [
@@ -893,19 +862,19 @@
   }
  ],
  "quotas": {
-  "images_today": 57,
-  "cloudflare_neurons_estimate": 10380,
+  "images_today": 0,
+  "cloudflare_neurons_estimate": 0,
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 11,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 811.4,
+  "disk_free_gb": 815.0,
   "topics_pending_short": 183,
   "topics_pending_long": 211,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-08T18:30:20",
+  "last_heartbeat": "2026-12-09T00:40:03",
   "last_success": "2026-12-08T12:52:52",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -916,8 +885,8 @@
  "youtube": {
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
-  "subscribers": 22,
-  "views": 6708,
+  "subscribers": 23,
+  "views": 6733,
   "video_count": 48,
   "videos": [
    {
@@ -933,8 +902,8 @@
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 5,
-    "likes": 0,
+    "views": 9,
+    "likes": 1,
     "comments": 0,
     "duration": "PT1M8S"
    },
@@ -942,7 +911,7 @@
     "id": "-QNo1QRuVNw",
     "title": "The Mummies of Guanajuato - The Tax That Unburied the Dead",
     "published": "2026-12-07T11:18:06Z",
-    "views": 27,
+    "views": 28,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M10S"
@@ -951,7 +920,7 @@
     "id": "kqE8bsabtkM",
     "title": "Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
     "published": "2026-12-06T11:08:17Z",
-    "views": 23,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -1014,7 +983,7 @@
     "id": "tYXG5GUpSj8",
     "title": "The Kelpie - The Beautiful Scottish Horse That Drags You Under",
     "published": "2026-12-01T11:07:27Z",
-    "views": 62,
+    "views": 63,
     "likes": 5,
     "comments": 0,
     "duration": "PT1M7S"
@@ -1146,12 +1115,12 @@
     "duration": "PT1M6S"
    }
   ],
-  "fetched": "2026-12-08T18:30:19"
+  "fetched": "2026-12-09T00:40:03"
  },
  "parts": {
   "pending": 19,
   "published_total": 41,
-  "published_today": 2,
+  "published_today": 0,
   "per_day": 2,
   "next": "The Bell Witch · parte 6/6",
   "recent": [
@@ -1256,126 +1225,5 @@
    "error": null
   }
  ],
- "log_tail": [
-  "12:43:44 INFO    Voz 48/48 (13.7s)",
-  "12:43:44 INFO    Audio total: 726.6s",
-  "12:43:53 INFO    Imagen 1/48 lista",
-  "12:44:01 INFO    Imagen 2/48 lista",
-  "12:44:10 INFO    Imagen 3/48 lista",
-  "12:44:18 INFO    Imagen 4/48 lista",
-  "12:44:25 INFO    Imagen 5/48 lista",
-  "12:44:33 INFO    Imagen 6/48 lista",
-  "12:44:40 INFO    Imagen 7/48 lista",
-  "12:44:50 INFO    Imagen 8/48 lista",
-  "12:45:00 INFO    Imagen 9/48 lista",
-  "12:45:11 INFO    Imagen 10/48 lista",
-  "12:45:20 INFO    Imagen 11/48 lista",
-  "12:45:29 INFO    Imagen 12/48 lista",
-  "12:45:38 INFO    Imagen 13/48 lista",
-  "12:45:47 INFO    Imagen 14/48 lista",
-  "12:45:57 INFO    Imagen 15/48 lista",
-  "12:46:06 INFO    Imagen 16/48 lista",
-  "12:46:16 INFO    Imagen 17/48 lista",
-  "12:46:26 INFO    Imagen 18/48 lista",
-  "12:46:36 INFO    Imagen 19/48 lista",
-  "12:46:43 INFO    Imagen 20/48 lista",
-  "12:46:53 INFO    Imagen 21/48 lista",
-  "12:47:02 INFO    Imagen 22/48 lista",
-  "12:47:11 INFO    Imagen 23/48 lista",
-  "12:47:18 INFO    Imagen 24/48 lista",
-  "12:47:24 INFO    Imagen 25/48 lista",
-  "12:47:34 INFO    Imagen 26/48 lista",
-  "12:47:42 INFO    Imagen 27/48 lista",
-  "12:47:57 INFO    Imagen 28/48 lista",
-  "12:48:05 INFO    Imagen 29/48 lista",
-  "12:48:14 INFO    Imagen 30/48 lista",
-  "12:48:24 INFO    Imagen 31/48 lista",
-  "12:48:34 INFO    Imagen 32/48 lista",
-  "12:48:45 INFO    Imagen 33/48 lista",
-  "12:48:52 INFO    Imagen 34/48 lista",
-  "12:49:04 INFO    Imagen 35/48 lista",
-  "12:49:12 INFO    Imagen 36/48 lista",
-  "12:49:18 INFO    Imagen 37/48 lista",
-  "12:49:26 INFO    Imagen 38/48 lista",
-  "12:49:33 INFO    Imagen 39/48 lista",
-  "12:49:43 INFO    Imagen 40/48 lista",
-  "12:49:51 INFO    Imagen 41/48 lista",
-  "12:49:59 INFO    Imagen 42/48 lista",
-  "12:50:08 INFO    Imagen 43/48 lista",
-  "12:50:18 INFO    Imagen 44/48 lista",
-  "12:50:24 INFO    Imagen 45/48 lista",
-  "12:50:34 INFO    Imagen 46/48 lista",
-  "12:50:40 INFO    Imagen 47/48 lista",
-  "12:50:49 INFO    Imagen 48/48 lista",
-  "12:50:49 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
-  "12:50:55 INFO    Render escena 1/48 (14.9s)",
-  "12:50:58 INFO    Render escena 2/48 (12.0s)",
-  "12:50:59 INFO    Render escena 3/48 (15.5s)",
-  "12:51:01 INFO    Render escena 4/48 (15.0s)",
-  "12:51:03 INFO    Render escena 5/48 (17.4s)",
-  "12:51:05 INFO    Render escena 6/48 (16.4s)",
-  "12:51:07 INFO    Render escena 7/48 (15.0s)",
-  "12:51:09 INFO    Render escena 8/48 (13.2s)",
-  "12:51:10 INFO    Render escena 9/48 (16.7s)",
-  "12:51:12 INFO    Render escena 10/48 (14.4s)",
-  "12:51:14 INFO    Render escena 11/48 (16.4s)",
-  "12:51:16 INFO    Render escena 12/48 (15.8s)",
-  "12:51:18 INFO    Render escena 13/48 (14.0s)",
-  "12:51:20 INFO    Render escena 14/48 (16.4s)",
-  "12:51:22 INFO    Render escena 15/48 (16.5s)",
-  "12:51:24 INFO    Render escena 16/48 (14.8s)",
-  "12:51:25 INFO    Render escena 17/48 (14.2s)",
-  "12:51:27 INFO    Render escena 18/48 (13.7s)",
-  "12:51:29 INFO    Render escena 19/48 (14.5s)",
-  "12:51:31 INFO    Render escena 20/48 (12.8s)",
-  "12:51:32 INFO    Render escena 21/48 (12.5s)",
-  "12:51:34 INFO    Render escena 22/48 (13.9s)",
-  "12:51:35 INFO    Render escena 23/48 (14.8s)",
-  "12:51:37 INFO    Render escena 24/48 (14.4s)",
-  "12:51:39 INFO    Render escena 25/48 (13.0s)",
-  "12:51:41 INFO    Render escena 26/48 (19.0s)",
-  "12:51:43 INFO    Render escena 27/48 (14.4s)",
-  "12:51:45 INFO    Render escena 28/48 (17.6s)",
-  "12:51:47 INFO    Render escena 29/48 (15.4s)",
-  "12:51:48 INFO    Render escena 30/48 (18.8s)",
-  "12:51:51 INFO    Render escena 31/48 (17.0s)",
-  "12:51:53 INFO    Render escena 32/48 (15.6s)",
-  "12:51:55 INFO    Render escena 33/48 (13.0s)",
-  "12:51:56 INFO    Render escena 34/48 (18.0s)",
-  "12:51:58 INFO    Render escena 35/48 (16.3s)",
-  "12:52:00 INFO    Render escena 36/48 (14.4s)",
-  "12:52:02 INFO    Render escena 37/48 (15.8s)",
-  "12:52:04 INFO    Render escena 38/48 (15.6s)",
-  "12:52:06 INFO    Render escena 39/48 (15.5s)",
-  "12:52:08 INFO    Render escena 40/48 (13.5s)",
-  "12:52:10 INFO    Render escena 41/48 (16.2s)",
-  "12:52:12 INFO    Render escena 42/48 (13.2s)",
-  "12:52:13 INFO    Render escena 43/48 (15.9s)",
-  "12:52:15 INFO    Render escena 44/48 (12.7s)",
-  "12:52:17 INFO    Render escena 45/48 (14.7s)",
-  "12:52:18 INFO    Render escena 46/48 (15.5s)",
-  "12:52:20 INFO    Render escena 47/48 (16.2s)",
-  "12:52:22 INFO    Render escena 48/48 (14.0s)",
-  "12:52:42 INFO    Video armado: output.mp4 (54.7 MB)",
-  "12:52:43 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\The Real Pied Piper - What Happened to Hamelin's 130 Lost Children",
-  "12:52:52 INFO    Facebook: publicado (1180352381159593).",
-  "12:52:52 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (long, 726.6s). G:\\Mi unidad\\MythForge\\publicar\\The Real Pied Piper - What Happened to Hamelin's 130 Lost Children",
-  "12:52:57 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "12:52:57 INFO    Parte vertical 1/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (0-119 s)",
-  "12:53:16 INFO    Parte vertical 2/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (119-244 s)",
-  "12:53:36 INFO    Parte vertical 3/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (244-355 s)",
-  "12:53:54 INFO    Parte vertical 4/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (355-485 s)",
-  "12:54:15 INFO    Parte vertical 5/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (485-608 s)",
-  "12:54:35 INFO    Parte vertical 6/6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?' (608-727 s)",
-  "12:54:55 INFO    Partes listas: 6 de 'The Real Pied Piper - What Happened to Hamelin's 130 Lost Children?'",
-  "12:54:59 INFO    Video alojado en Zernio.",
-  "12:55:04 INFO    TikTok: publicado (post 6b185281aa646f4f65e2ad7a).",
-  "12:55:08 INFO    Instagram: publicado (post 6b18528553da986cde769446).",
-  "12:55:08 INFO    Parte publicada: The Bell Witch | Part 4/6: The Cave and the Retellings (tiktok=ok, instagram=ok)",
-  "12:55:12 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "18:30:08 INFO    Video alojado en Zernio.",
-  "18:30:14 INFO    TikTok: publicado (post 6b18a10ce3356457441468b5).",
-  "18:30:18 INFO    Instagram: publicado (post 6b18a110e3356457441468d4).",
-  "18:30:18 INFO    Parte publicada: The Bell Witch | Part 5/6: Haunting, Hoax or Hysteria (tiktok=ok, instagram=ok)"
- ]
+ "log_tail": []
 }

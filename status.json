@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-08T12:55:09",
+ "generated_at": "2026-12-08T18:30:19",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -898,14 +898,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 11,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 820.8,
+  "disk_free_gb": 811.4,
   "topics_pending_short": 183,
   "topics_pending_long": 211,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-08T12:55:09",
+  "last_heartbeat": "2026-12-08T18:30:20",
   "last_success": "2026-12-08T12:52:52",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -917,14 +917,23 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 22,
-  "views": 6689,
-  "video_count": 47,
+  "views": 6708,
+  "video_count": 48,
   "videos": [
+   {
+    "id": "QIZexERt_Sw",
+    "title": "The Real Pied Piper - What Happened to Hamelin's 130 Lost Children",
+    "published": "2026-12-08T18:58:27Z",
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "duration": "PT12M7S"
+   },
    {
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1135,26 +1144,23 @@
     "likes": 2,
     "comments": 0,
     "duration": "PT1M6S"
-   },
-   {
-    "id": "iDfNhuYxbcI",
-    "title": "Why Tourists Mail Lava Rocks Back to Hawaii - The Curse of Pele",
-    "published": "2026-11-19T11:10:12Z",
-    "views": 46,
-    "likes": 1,
-    "comments": 1,
-    "duration": "PT1M10S"
    }
   ],
-  "fetched": "2026-12-08T12:55:09"
+  "fetched": "2026-12-08T18:30:19"
  },
  "parts": {
-  "pending": 20,
-  "published_total": 40,
-  "published_today": 1,
+  "pending": 19,
+  "published_total": 41,
+  "published_today": 2,
   "per_day": 2,
-  "next": "The Bell Witch · parte 5/6",
+  "next": "The Bell Witch · parte 6/6",
   "recent": [
+   {
+    "title": "The Bell Witch · parte 5/6",
+    "when": "2026-12-08T18:30:03",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Bell Witch · parte 4/6",
     "when": "2026-12-08T12:54:55",
@@ -1182,12 +1188,6 @@
    {
     "title": "The Puca · parte 6/6",
     "when": "2026-12-05T18:30:03",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Puca · parte 5/6",
-    "when": "2026-12-05T12:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1257,11 +1257,6 @@
   }
  ],
  "log_tail": [
-  "12:43:30 INFO    Voz 43/48 (15.5s)",
-  "12:43:33 INFO    Voz 44/48 (12.4s)",
-  "12:43:35 INFO    Voz 45/48 (14.3s)",
-  "12:43:38 INFO    Voz 46/48 (15.2s)",
-  "12:43:42 INFO    Voz 47/48 (15.9s)",
   "12:43:44 INFO    Voz 48/48 (13.7s)",
   "12:43:44 INFO    Audio total: 726.6s",
   "12:43:53 INFO    Imagen 1/48 lista",
@@ -1376,6 +1371,11 @@
   "12:54:59 INFO    Video alojado en Zernio.",
   "12:55:04 INFO    TikTok: publicado (post 6b185281aa646f4f65e2ad7a).",
   "12:55:08 INFO    Instagram: publicado (post 6b18528553da986cde769446).",
-  "12:55:08 INFO    Parte publicada: The Bell Witch | Part 4/6: The Cave and the Retellings (tiktok=ok, instagram=ok)"
+  "12:55:08 INFO    Parte publicada: The Bell Witch | Part 4/6: The Cave and the Retellings (tiktok=ok, instagram=ok)",
+  "12:55:12 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:08 INFO    Video alojado en Zernio.",
+  "18:30:14 INFO    TikTok: publicado (post 6b18a10ce3356457441468b5).",
+  "18:30:18 INFO    Instagram: publicado (post 6b18a110e3356457441468d4).",
+  "18:30:18 INFO    Parte publicada: The Bell Witch | Part 5/6: Haunting, Hoax or Hysteria (tiktok=ok, instagram=ok)"
  ]
 }

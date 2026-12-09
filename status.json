@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-09T05:05:29",
+ "generated_at": "2026-12-09T06:30:04",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 12,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 823.5,
+  "disk_free_gb": 822.0,
   "topics_pending_short": 182,
   "topics_pending_long": 211,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-09T05:05:29",
+  "last_heartbeat": "2026-12-09T06:30:04",
   "last_success": "2026-12-09T05:05:28",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -905,6 +905,15 @@
   "views": 6733,
   "video_count": 48,
   "videos": [
+   {
+    "id": "hShD-owjV5A",
+    "title": "Jorogumo - The Japanese Spider That Becomes a Beautiful Woman",
+    "published": "2026-12-09T11:14:58Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "duration": "PT1M13S"
+   },
    {
     "id": "QIZexERt_Sw",
     "title": "The Real Pied Piper - What Happened to Hamelin's 130 Lost Children",
@@ -927,7 +936,7 @@
     "id": "-QNo1QRuVNw",
     "title": "The Mummies of Guanajuato - The Tax That Unburied the Dead",
     "published": "2026-12-07T11:18:06Z",
-    "views": 28,
+    "views": 30,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M10S"
@@ -1120,18 +1129,9 @@
     "likes": 0,
     "comments": 0,
     "duration": "PT11M54S"
-   },
-   {
-    "id": "cehiEWM3mZE",
-    "title": "The Toyol - The Jar Spirit of Malaysia That Steals Money",
-    "published": "2026-11-20T11:13:53Z",
-    "views": 99,
-    "likes": 2,
-    "comments": 0,
-    "duration": "PT1M6S"
    }
   ],
-  "fetched": "2026-12-09T05:05:29"
+  "fetched": "2026-12-09T06:30:04"
  },
  "parts": {
   "pending": 19,
@@ -1289,6 +1289,7 @@
   "05:04:31 INFO    TikTok: publicado (post 6b1935ba2a5402dd5a59e5f9).",
   "05:04:35 INFO    Instagram: publicado (post 6b1935bee78584e3677529ce).",
   "05:05:28 INFO    Facebook: publicado (1473144201677426).",
-  "05:05:28 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Jorogumo - The Japanese Spider That Becomes a Beautiful Woman' (short, 72.5s). G:\\Mi unidad\\MythForge\\publicar\\Jorogumo - The Japanese Spider That Becomes a Beautiful Woman"
+  "05:05:28 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Jorogumo - The Japanese Spider That Becomes a Beautiful Woman' (short, 72.5s). G:\\Mi unidad\\MythForge\\publicar\\Jorogumo - The Japanese Spider That Becomes a Beautiful Woman",
+  "05:05:34 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/"
  ]
 }

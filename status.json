@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-09T12:30:21",
+ "generated_at": "2026-12-09T18:30:19",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -890,7 +890,7 @@
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-09T12:30:21",
+  "last_heartbeat": "2026-12-09T18:30:19",
   "last_success": "2026-12-09T05:05:28",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -902,14 +902,14 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 23,
-  "views": 6733,
+  "views": 6766,
   "video_count": 49,
   "videos": [
    {
     "id": "hShD-owjV5A",
     "title": "Jorogumo - The Japanese Spider That Becomes a Beautiful Woman",
     "published": "2026-12-09T11:14:58Z",
-    "views": 24,
+    "views": 34,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M13S"
@@ -927,8 +927,8 @@
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 26,
-    "likes": 1,
+    "views": 32,
+    "likes": 2,
     "comments": 0,
     "duration": "PT1M8S"
    },
@@ -972,7 +972,7 @@
     "id": "Zwr2Y2X9T2o",
     "title": "Rusalka - The Drowned Maidens Who Haunt Slavic Rivers",
     "published": "2026-12-04T11:13:19Z",
-    "views": 250,
+    "views": 252,
     "likes": 12,
     "comments": 0,
     "duration": "PT1M9S"
@@ -1116,7 +1116,7 @@
     "id": "qUwbnb_Jn-c",
     "title": "The Golem of Prague - The Clay Giant Hidden in a Synagogue Attic",
     "published": "2026-11-21T11:20:38Z",
-    "views": 164,
+    "views": 165,
     "likes": 5,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1131,15 +1131,21 @@
     "duration": "PT11M54S"
    }
   ],
-  "fetched": "2026-12-09T12:30:21"
+  "fetched": "2026-12-09T18:30:19"
  },
  "parts": {
-  "pending": 18,
-  "published_total": 42,
-  "published_today": 1,
+  "pending": 17,
+  "published_total": 43,
+  "published_today": 2,
   "per_day": 2,
-  "next": "The Roc · parte 1/6",
+  "next": "The Roc · parte 2/6",
   "recent": [
+   {
+    "title": "The Roc · parte 1/6",
+    "when": "2026-12-09T18:30:03",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Bell Witch · parte 6/6",
     "when": "2026-12-09T12:30:02",
@@ -1167,12 +1173,6 @@
    {
     "title": "The Bell Witch · parte 2/6",
     "when": "2026-12-07T12:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Bell Witch · parte 1/6",
-    "when": "2026-12-06T18:30:04",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1296,6 +1296,11 @@
   "12:30:07 INFO    Video alojado en Zernio.",
   "12:30:16 INFO    TikTok: publicado (post 6b199e2e470e1f07484d60f5).",
   "12:30:20 INFO    Instagram: publicado (post 6b199e3593c235924507f211).",
-  "12:30:20 INFO    Parte publicada: The Bell Witch | Part 6/6: The Song That Will Not Fade (tiktok=ok, instagram=ok)"
+  "12:30:20 INFO    Parte publicada: The Bell Witch | Part 6/6: The Song That Will Not Fade (tiktok=ok, instagram=ok)",
+  "12:30:26 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:07 INFO    Video alojado en Zernio.",
+  "18:30:13 INFO    TikTok: publicado (post 6b19f28cca4e925bd7a58dec).",
+  "18:30:17 INFO    Instagram: publicado (post 6b19f29013cae7e18908542b).",
+  "18:30:17 INFO    Parte publicada: The Roc | Part 1/6: A Shadow Over the Ship (tiktok=ok, instagram=ok)"
  ]
 }

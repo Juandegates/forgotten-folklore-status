@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-10T12:30:22",
+ "generated_at": "2026-12-10T18:30:20",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 13,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 817.1,
+  "disk_free_gb": 815.0,
   "topics_pending_short": 181,
   "topics_pending_long": 211,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-10T12:30:22",
+  "last_heartbeat": "2026-12-10T18:30:20",
   "last_success": "2026-12-10T05:04:50",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -909,7 +909,7 @@
     "id": "LL1SwENlzDQ",
     "title": "Why Argentina's President Is Godfather to Seventh Sons - The Lobizon",
     "published": "2026-12-10T11:08:48Z",
-    "views": 11,
+    "views": 12,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M20S"
@@ -918,8 +918,8 @@
     "id": "hShD-owjV5A",
     "title": "Jorogumo - The Japanese Spider That Becomes a Beautiful Woman",
     "published": "2026-12-09T11:14:58Z",
-    "views": 272,
-    "likes": 17,
+    "views": 351,
+    "likes": 22,
     "comments": 0,
     "duration": "PT1M13S"
    },
@@ -927,7 +927,7 @@
     "id": "QIZexERt_Sw",
     "title": "The Real Pied Piper - What Happened to Hamelin's 130 Lost Children",
     "published": "2026-12-08T18:58:27Z",
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "duration": "PT12M7S"
@@ -936,7 +936,7 @@
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 53,
+    "views": 62,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1017,7 +1017,7 @@
     "id": "tYXG5GUpSj8",
     "title": "The Kelpie - The Beautiful Scottish Horse That Drags You Under",
     "published": "2026-12-01T11:07:27Z",
-    "views": 66,
+    "views": 67,
     "likes": 5,
     "comments": 0,
     "duration": "PT1M7S"
@@ -1125,21 +1125,27 @@
     "id": "qUwbnb_Jn-c",
     "title": "The Golem of Prague - The Clay Giant Hidden in a Synagogue Attic",
     "published": "2026-11-21T11:20:38Z",
-    "views": 165,
+    "views": 166,
     "likes": 5,
     "comments": 0,
     "duration": "PT1M8S"
    }
   ],
-  "fetched": "2026-12-10T12:30:22"
+  "fetched": "2026-12-10T18:30:20"
  },
  "parts": {
-  "pending": 16,
-  "published_total": 44,
-  "published_today": 1,
+  "pending": 15,
+  "published_total": 45,
+  "published_today": 2,
   "per_day": 2,
-  "next": "The Roc · parte 3/6",
+  "next": "The Roc · parte 4/6",
   "recent": [
+   {
+    "title": "The Roc · parte 3/6",
+    "when": "2026-12-10T18:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Roc · parte 2/6",
     "when": "2026-12-10T12:30:02",
@@ -1167,12 +1173,6 @@
    {
     "title": "The Bell Witch · parte 4/6",
     "when": "2026-12-08T12:54:55",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Bell Witch · parte 3/6",
-    "when": "2026-12-07T18:30:03",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1293,6 +1293,11 @@
   "12:30:08 INFO    Video alojado en Zernio.",
   "12:30:15 INFO    TikTok: publicado (post 6b1aefb0a5a1a1d4f45ee6a5).",
   "12:30:21 INFO    Instagram: publicado (post 6b1aefb4e4499ea0ac179bfb).",
-  "12:30:21 INFO    Parte publicada: The Roc | Part 2/6: Monsoon Winds and Merchant Tales (tiktok=ok, instagram=ok)"
+  "12:30:21 INFO    Parte publicada: The Roc | Part 2/6: Monsoon Winds and Merchant Tales (tiktok=ok, instagram=ok)",
+  "12:30:27 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:07 INFO    Video alojado en Zernio.",
+  "18:30:14 INFO    TikTok: publicado (post 6b1b440cf2fa1c6fbb012075).",
+  "18:30:19 INFO    Instagram: publicado (post 6b1b4411be50f919ab56a251).",
+  "18:30:19 INFO    Parte publicada: The Roc | Part 3/6: Sinbad and the White Dome (tiktok=ok, instagram=ok)"
  ]
 }

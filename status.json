@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-11T18:30:20",
+ "generated_at": "2026-12-12T00:30:03",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -12,67 +12,30 @@
   "long": "martes y viernes 06:15 (respaldo 10:00)"
  },
  "today": {
-  "date": "2026-12-11",
-  "status": "ok",
-  "is_long_day": true,
-  "short": {
-   "status": "ok",
-   "title": "La Tatuana - The Guatemalan Witch Who Sailed Out of Her Cell",
-   "topic": "La Tatuana, the witch who escaped",
-   "format": "short",
-   "duration": 75.2,
-   "elapsed_minutes": 5.3,
-   "images": 10,
-   "created": "2026-12-11T05:05:24",
-   "work": "C:\\Mythforge\\output\\work\\20261211_la-tatuana-the-witch-who-escaped_short",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\La Tatuana - The Guatemalan Witch Who Sailed Out of Her Cell.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\La Tatuana - The Guatemalan Witch Who Sailed Out of Her Cell.json",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\La Tatuana - The Guatemalan Witch Who Sailed Out of Her Cell",
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok"
-  },
-  "long": {
-   "status": "ok",
-   "title": "The Manananggal - The Philippine Legend That Splits in Two at Night",
-   "topic": "The Manananggal",
-   "format": "long",
-   "duration": 693.7,
-   "elapsed_minutes": 16.2,
-   "images": 44,
-   "created": "2026-12-11T06:31:16",
-   "work": "C:\\Mythforge\\output\\work\\20261211_the-manananggal_long",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\The Manananggal - The Philippine Legend That Splits in Two at Night.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\The Manananggal - The Philippine Legend That Splits in Two at Night.json",
-   "thumbnail": "C:\\Mythforge\\output\\ready\\The Manananggal - The Philippine Legend That Splits in Two at Night.jpg",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\The Manananggal - The Philippine Legend That Splits in Two at Night",
-   "facebook": "ok"
-  }
+  "date": "2026-12-12",
+  "status": "pending",
+  "is_long_day": false,
+  "short": null,
+  "long": null
  },
  "next": [
   {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "format": "short",
    "title": "The Domovoi, the house spirit",
    "region": "Slavic"
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "format": "short",
    "title": "The Peuchen, the flying serpent of the Mapuche",
    "region": "Chile"
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "format": "short",
    "title": "The Island of the Dolls (Xochimilco)",
    "region": "Mexico"
-  },
-  {
-   "date": "2026-12-15",
-   "format": "short",
-   "title": "The Caleuche, the ghost ship of Chiloe",
-   "region": "Chile"
   },
   {
    "date": "2026-12-15",
@@ -83,26 +46,32 @@
   {
    "date": "2026-12-16",
    "format": "short",
-   "title": "The Trauco of Chiloe",
+   "title": "The Caleuche, the ghost ship of Chiloe",
    "region": "Chile"
   },
   {
    "date": "2026-12-17",
+   "format": "short",
+   "title": "The Trauco of Chiloe",
+   "region": "Chile"
+  },
+  {
+   "date": "2026-12-18",
    "format": "short",
    "title": "The Jersey Devil",
    "region": "USA"
   },
   {
    "date": "2026-12-18",
-   "format": "short",
-   "title": "The Caiman Man of Plato",
-   "region": "Colombia"
-  },
-  {
-   "date": "2026-12-18",
    "format": "long",
    "title": "Taniwha, guardians of the waters",
    "region": "New Zealand (Maori)"
+  },
+  {
+   "date": "2026-12-19",
+   "format": "short",
+   "title": "The Caiman Man of Plato",
+   "region": "Colombia"
   }
  ],
  "history": [
@@ -893,19 +862,19 @@
   }
  ],
  "quotas": {
-  "images_today": 54,
-  "cloudflare_neurons_estimate": 10040,
+  "images_today": 0,
+  "cloudflare_neurons_estimate": 0,
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 15,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 821.2,
+  "disk_free_gb": 821.0,
   "topics_pending_short": 180,
   "topics_pending_long": 210,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-11T18:30:20",
+  "last_heartbeat": "2026-12-12T00:30:03",
   "last_success": "2026-12-11T06:31:16",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -917,7 +886,7 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 26,
-  "views": 7316,
+  "views": 7352,
   "video_count": 52,
   "videos": [
    {
@@ -934,7 +903,7 @@
     "title": "La Tatuana - The Guatemalan Witch Who Sailed Out of Her Cell",
     "published": "2026-12-11T11:19:05Z",
     "views": 1,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "duration": "PT1M16S"
    },
@@ -942,8 +911,8 @@
     "id": "LL1SwENlzDQ",
     "title": "Why Argentina's President Is Godfather to Seventh Sons - The Lobizon",
     "published": "2026-12-10T11:08:48Z",
-    "views": 38,
-    "likes": 5,
+    "views": 40,
+    "likes": 6,
     "comments": 0,
     "duration": "PT1M20S"
    },
@@ -987,7 +956,7 @@
     "id": "kqE8bsabtkM",
     "title": "Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
     "published": "2026-12-06T11:08:17Z",
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -1005,7 +974,7 @@
     "id": "sMOfs_DDku0",
     "title": "La Sayona - The Woman in White Who Hunts Unfaithful Men in Venezuela",
     "published": "2026-12-04T12:42:27Z",
-    "views": 2,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "duration": "PT11M25S"
@@ -1050,7 +1019,7 @@
     "id": "tYXG5GUpSj8",
     "title": "The Kelpie - The Beautiful Scottish Horse That Drags You Under",
     "published": "2026-12-01T11:07:27Z",
-    "views": 67,
+    "views": 68,
     "likes": 5,
     "comments": 0,
     "duration": "PT1M7S"
@@ -1095,7 +1064,7 @@
     "id": "lkCbXBV0lG8",
     "title": "The Chupacabra - The 1990s Panic That Spread From Puerto Rico",
     "published": "2026-11-27T11:04:29Z",
-    "views": 51,
+    "views": 53,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M12S"
@@ -1146,12 +1115,12 @@
     "duration": "PT1M14S"
    }
   ],
-  "fetched": "2026-12-11T18:30:20"
+  "fetched": "2026-12-12T00:30:03"
  },
  "parts": {
   "pending": 19,
   "published_total": 47,
-  "published_today": 2,
+  "published_today": 0,
   "per_day": 2,
   "next": "The Roc · parte 6/6",
   "recent": [
@@ -1256,126 +1225,5 @@
    "error": null
   }
  ],
- "log_tail": [
-  "06:23:05 INFO    Voz 40/44 (17.4s)",
-  "06:23:08 INFO    Voz 41/44 (14.2s)",
-  "06:23:11 INFO    Voz 42/44 (14.0s)",
-  "06:23:14 INFO    Voz 43/44 (13.7s)",
-  "06:23:18 INFO    Voz 44/44 (18.1s)",
-  "06:23:18 INFO    Audio total: 693.7s",
-  "06:23:28 INFO    Imagen 1/44 lista",
-  "06:23:36 INFO    Imagen 2/44 lista",
-  "06:23:45 INFO    Imagen 3/44 lista",
-  "06:23:51 INFO    Imagen 4/44 lista",
-  "06:23:59 INFO    Imagen 5/44 lista",
-  "06:24:05 INFO    Imagen 6/44 lista",
-  "06:24:11 INFO    Imagen 7/44 lista",
-  "06:24:20 INFO    Imagen 8/44 lista",
-  "06:24:28 INFO    Imagen 9/44 lista",
-  "06:24:37 INFO    Imagen 10/44 lista",
-  "06:24:47 INFO    Imagen 11/44 lista",
-  "06:24:55 INFO    Imagen 12/44 lista",
-  "06:25:02 INFO    Imagen 13/44 lista",
-  "06:25:09 INFO    Imagen 14/44 lista",
-  "06:25:19 INFO    Imagen 15/44 lista",
-  "06:25:26 INFO    Imagen 16/44 lista",
-  "06:25:34 INFO    Imagen 17/44 lista",
-  "06:25:43 INFO    Imagen 18/44 lista",
-  "06:25:51 INFO    Imagen 19/44 lista",
-  "06:25:59 INFO    Imagen 20/44 lista",
-  "06:26:07 INFO    Imagen 21/44 lista",
-  "06:26:15 INFO    Imagen 22/44 lista",
-  "06:26:25 INFO    Imagen 23/44 lista",
-  "06:26:33 INFO    Imagen 24/44 lista",
-  "06:26:41 INFO    Imagen 25/44 lista",
-  "06:26:49 INFO    Imagen 26/44 lista",
-  "06:26:57 INFO    Imagen 27/44 lista",
-  "06:27:05 INFO    Imagen 28/44 lista",
-  "06:27:13 INFO    Imagen 29/44 lista",
-  "06:27:23 INFO    Imagen 30/44 lista",
-  "06:27:30 INFO    Imagen 31/44 lista",
-  "06:27:37 INFO    Imagen 32/44 lista",
-  "06:27:44 INFO    Imagen 33/44 lista",
-  "06:27:53 INFO    Imagen 34/44 lista",
-  "06:28:01 INFO    Imagen 35/44 lista",
-  "06:28:09 INFO    Imagen 36/44 lista",
-  "06:28:19 INFO    Imagen 37/44 lista",
-  "06:28:29 INFO    Imagen 38/44 lista",
-  "06:28:35 INFO    Imagen 39/44 lista",
-  "06:28:43 INFO    Imagen 40/44 lista",
-  "06:28:52 INFO    Imagen 41/44 lista",
-  "06:28:59 INFO    Imagen 42/44 lista",
-  "06:29:06 INFO    Imagen 43/44 lista",
-  "06:29:17 INFO    Imagen 44/44 lista",
-  "06:29:17 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
-  "06:29:23 INFO    Render escena 1/44 (17.1s)",
-  "06:29:25 INFO    Render escena 2/44 (13.0s)",
-  "06:29:27 INFO    Render escena 3/44 (11.7s)",
-  "06:29:29 INFO    Render escena 4/44 (13.7s)",
-  "06:29:30 INFO    Render escena 5/44 (15.1s)",
-  "06:29:32 INFO    Render escena 6/44 (13.6s)",
-  "06:29:34 INFO    Render escena 7/44 (18.2s)",
-  "06:29:36 INFO    Render escena 8/44 (20.0s)",
-  "06:29:38 INFO    Render escena 9/44 (14.2s)",
-  "06:29:40 INFO    Render escena 10/44 (14.9s)",
-  "06:29:42 INFO    Render escena 11/44 (15.9s)",
-  "06:29:44 INFO    Render escena 12/44 (13.4s)",
-  "06:29:45 INFO    Render escena 13/44 (16.2s)",
-  "06:29:47 INFO    Render escena 14/44 (14.3s)",
-  "06:29:49 INFO    Render escena 15/44 (13.1s)",
-  "06:29:51 INFO    Render escena 16/44 (14.5s)",
-  "06:29:52 INFO    Render escena 17/44 (13.8s)",
-  "06:29:54 INFO    Render escena 18/44 (14.9s)",
-  "06:29:56 INFO    Render escena 19/44 (15.6s)",
-  "06:29:58 INFO    Render escena 20/44 (13.3s)",
-  "06:30:00 INFO    Render escena 21/44 (15.4s)",
-  "06:30:02 INFO    Render escena 22/44 (13.6s)",
-  "06:30:02 INFO    Latido: hay una producción en curso; no se lanza el respaldo.",
-  "06:30:03 INFO    Render escena 23/44 (12.6s)",
-  "06:30:05 INFO    Render escena 24/44 (16.8s)",
-  "06:30:07 INFO    Render escena 25/44 (16.8s)",
-  "06:30:09 INFO    Render escena 26/44 (18.1s)",
-  "06:30:11 INFO    Render escena 27/44 (15.3s)",
-  "06:30:13 INFO    Render escena 28/44 (17.1s)",
-  "06:30:15 INFO    Render escena 29/44 (19.0s)",
-  "06:30:15 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "06:30:18 INFO    Render escena 30/44 (18.9s)",
-  "06:30:20 INFO    Render escena 31/44 (13.8s)",
-  "06:30:22 INFO    Render escena 32/44 (17.8s)",
-  "06:30:23 INFO    Render escena 33/44 (19.8s)",
-  "06:30:26 INFO    Render escena 34/44 (18.6s)",
-  "06:30:28 INFO    Render escena 35/44 (19.0s)",
-  "06:30:30 INFO    Render escena 36/44 (15.7s)",
-  "06:30:32 INFO    Render escena 37/44 (17.1s)",
-  "06:30:34 INFO    Render escena 38/44 (14.7s)",
-  "06:30:36 INFO    Render escena 39/44 (17.9s)",
-  "06:30:38 INFO    Render escena 40/44 (17.7s)",
-  "06:30:40 INFO    Render escena 41/44 (14.5s)",
-  "06:30:42 INFO    Render escena 42/44 (14.3s)",
-  "06:30:43 INFO    Render escena 43/44 (14.0s)",
-  "06:30:45 INFO    Render escena 44/44 (18.4s)",
-  "06:31:04 INFO    Video armado: output.mp4 (53.3 MB)",
-  "06:31:05 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\The Manananggal - The Philippine Legend That Splits in Two at Night",
-  "06:31:16 INFO    Facebook: publicado (2692679674513484).",
-  "06:31:16 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Manananggal - The Philippine Legend That Splits in Two at Night' (long, 693.7s). G:\\Mi unidad\\MythForge\\publicar\\The Manananggal - The Philippine Legend That Splits in Two at Night",
-  "06:31:21 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "09:00:04 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
-  "10:00:01 INFO    Hoy ya hay un video 'long' exitoso; la corrida de respaldo no hace nada.",
-  "12:30:03 INFO    Parte vertical 1/6 de 'The Manananggal - The Philippine Legend That Splits in Two at Night' (0-102 s)",
-  "12:30:20 INFO    Parte vertical 2/6 de 'The Manananggal - The Philippine Legend That Splits in Two at Night' (102-224 s)",
-  "12:30:40 INFO    Parte vertical 3/6 de 'The Manananggal - The Philippine Legend That Splits in Two at Night' (224-338 s)",
-  "12:30:58 INFO    Parte vertical 4/6 de 'The Manananggal - The Philippine Legend That Splits in Two at Night' (338-460 s)",
-  "12:31:18 INFO    Parte vertical 5/6 de 'The Manananggal - The Philippine Legend That Splits in Two at Night' (460-582 s)",
-  "12:31:38 INFO    Parte vertical 6/6 de 'The Manananggal - The Philippine Legend That Splits in Two at Night' (582-694 s)",
-  "12:31:55 INFO    Partes listas: 6 de 'The Manananggal - The Philippine Legend That Splits in Two at Night'",
-  "12:32:00 INFO    Video alojado en Zernio.",
-  "12:32:08 INFO    TikTok: publicado (post 6b1c419f733d31bf69ea4e55).",
-  "12:32:12 INFO    Instagram: publicado (post 6b1c41a53f0a8ce250b7fa98).",
-  "12:32:12 INFO    Parte publicada: The Roc | Part 4/6: From Baghdad to Madagascar (tiktok=ok, instagram=ok)",
-  "12:32:17 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "18:30:07 INFO    Video alojado en Zernio.",
-  "18:30:13 INFO    TikTok: publicado (post 6b1c958b4d72b08755e11099).",
-  "18:30:19 INFO    Instagram: publicado (post 6b1c95904d72b08755e110b4).",
-  "18:30:19 INFO    Parte publicada: The Roc | Part 5/6: The Egg in the Sand (tiktok=ok, instagram=ok)"
- ]
+ "log_tail": []
 }

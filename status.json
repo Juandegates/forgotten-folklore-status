@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-12T12:31:02",
+ "generated_at": "2026-12-12T18:30:45",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 16,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 822.7,
+  "disk_free_gb": 822.3,
   "topics_pending_short": 179,
   "topics_pending_long": 210,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-12T12:31:02",
+  "last_heartbeat": "2026-12-12T18:30:45",
   "last_success": "2026-12-12T05:04:40",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -909,7 +909,7 @@
     "id": "n1NbBm7qZ90",
     "title": "The Domovoi - The Slavic House Spirit Who Punishes Messy Homes",
     "published": "2026-12-12T11:15:37Z",
-    "views": 8,
+    "views": 14,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M13S"
@@ -945,7 +945,7 @@
     "id": "hShD-owjV5A",
     "title": "Jorogumo - The Japanese Spider That Becomes a Beautiful Woman",
     "published": "2026-12-09T11:14:58Z",
-    "views": 425,
+    "views": 426,
     "likes": 26,
     "comments": 0,
     "duration": "PT1M13S"
@@ -1035,7 +1035,7 @@
     "id": "OLwA0V4J9FY",
     "title": "The Roc - The Giant Bird That Carried Elephants Over the Sea",
     "published": "2026-12-01T12:39:09Z",
-    "views": 103,
+    "views": 104,
     "likes": 1,
     "comments": 0,
     "duration": "PT11M20S"
@@ -1044,7 +1044,7 @@
     "id": "tYXG5GUpSj8",
     "title": "The Kelpie - The Beautiful Scottish Horse That Drags You Under",
     "published": "2026-12-01T11:07:27Z",
-    "views": 70,
+    "views": 71,
     "likes": 5,
     "comments": 0,
     "duration": "PT1M7S"
@@ -1131,15 +1131,21 @@
     "duration": "PT1M7S"
    }
   ],
-  "fetched": "2026-12-12T12:31:02"
+  "fetched": "2026-12-12T18:30:45"
  },
  "parts": {
-  "pending": 18,
-  "published_total": 48,
-  "published_today": 1,
+  "pending": 17,
+  "published_total": 49,
+  "published_today": 2,
   "per_day": 2,
-  "next": "La Sayona · parte 1/6",
+  "next": "La Sayona · parte 2/6",
   "recent": [
+   {
+    "title": "La Sayona · parte 1/6",
+    "when": "2026-12-12T18:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Roc · parte 6/6",
     "when": "2026-12-12T12:30:03",
@@ -1167,12 +1173,6 @@
    {
     "title": "The Roc · parte 2/6",
     "when": "2026-12-10T12:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Roc · parte 1/6",
-    "when": "2026-12-09T18:30:03",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1293,6 +1293,11 @@
   "12:30:47 INFO    Video alojado en Zernio.",
   "12:30:55 INFO    TikTok: publicado (post 6b1d92daaf2756f8637a9316).",
   "12:31:00 INFO    Instagram: publicado (post 6b1d92e012136363d4e8e7ec).",
-  "12:31:00 INFO    Parte publicada: The Roc | Part 6/6: Why We Still Look Up (tiktok=ok, instagram=ok)"
+  "12:31:00 INFO    Parte publicada: The Roc | Part 6/6: Why We Still Look Up (tiktok=ok, instagram=ok)",
+  "12:31:08 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:31 INFO    Video alojado en Zernio.",
+  "18:30:37 INFO    TikTok: publicado (post 6b1de727b448bb957fc1c966).",
+  "18:30:42 INFO    Instagram: publicado (post 6b1de72bc68cbc1bba091aa6).",
+  "18:30:42 INFO    Parte publicada: La Sayona | Part 1/6: A Stranger on the Night Road (tiktok=ok, instagram=ok)"
  ]
 }

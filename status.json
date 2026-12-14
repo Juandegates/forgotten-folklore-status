@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-13T18:30:21",
+ "generated_at": "2026-12-14T00:30:04",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -12,40 +12,18 @@
   "long": "martes y viernes 06:15 (respaldo 10:00)"
  },
  "today": {
-  "date": "2026-12-13",
-  "status": "ok",
+  "date": "2026-12-14",
+  "status": "pending",
   "is_long_day": false,
-  "short": {
-   "status": "ok",
-   "title": "The Peuchen - The Flying Serpent of Mapuche Legend",
-   "topic": "The Peuchen, the flying serpent of the Mapuche",
-   "format": "short",
-   "duration": 59.3,
-   "elapsed_minutes": 4.8,
-   "images": 10,
-   "created": "2026-12-13T05:04:51",
-   "work": "C:\\Mythforge\\output\\work\\20261213_the-peuchen-the-flying-serpent-of-the-mapuche_short",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\The Peuchen - The Flying Serpent of Mapuche Legend.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\The Peuchen - The Flying Serpent of Mapuche Legend.json",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\The Peuchen - The Flying Serpent of Mapuche Legend",
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok"
-  },
+  "short": null,
   "long": null
  },
  "next": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "format": "short",
    "title": "The Island of the Dolls (Xochimilco)",
    "region": "Mexico"
-  },
-  {
-   "date": "2026-12-15",
-   "format": "short",
-   "title": "The Caleuche, the ghost ship of Chiloe",
-   "region": "Chile"
   },
   {
    "date": "2026-12-15",
@@ -56,20 +34,20 @@
   {
    "date": "2026-12-16",
    "format": "short",
-   "title": "The Trauco of Chiloe",
+   "title": "The Caleuche, the ghost ship of Chiloe",
    "region": "Chile"
   },
   {
    "date": "2026-12-17",
    "format": "short",
-   "title": "The Jersey Devil",
-   "region": "USA"
+   "title": "The Trauco of Chiloe",
+   "region": "Chile"
   },
   {
    "date": "2026-12-18",
    "format": "short",
-   "title": "The Caiman Man of Plato",
-   "region": "Colombia"
+   "title": "The Jersey Devil",
+   "region": "USA"
   },
   {
    "date": "2026-12-18",
@@ -80,11 +58,17 @@
   {
    "date": "2026-12-19",
    "format": "short",
+   "title": "The Caiman Man of Plato",
+   "region": "Colombia"
+  },
+  {
+   "date": "2026-12-20",
+   "format": "short",
    "title": "Yggdrasil and the nine worlds",
    "region": "Norse"
   },
   {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "format": "short",
    "title": "The Min Min lights",
    "region": "Australia"
@@ -878,19 +862,19 @@
   }
  ],
  "quotas": {
-  "images_today": 10,
-  "cloudflare_neurons_estimate": 3000,
+  "images_today": 0,
+  "cloudflare_neurons_estimate": 0,
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 17,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 820.7,
+  "disk_free_gb": 820.6,
   "topics_pending_short": 178,
   "topics_pending_long": 210,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-13T18:30:21",
+  "last_heartbeat": "2026-12-14T00:30:04",
   "last_success": "2026-12-13T05:04:51",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -902,14 +886,14 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 27,
-  "views": 7422,
+  "views": 7484,
   "video_count": 54,
   "videos": [
    {
     "id": "2RtInO4Aqoo",
     "title": "The Peuchen - The Flying Serpent of Mapuche Legend",
     "published": "2026-12-13T11:11:18Z",
-    "views": 51,
+    "views": 72,
     "likes": 3,
     "comments": 0,
     "duration": "PT1M"
@@ -918,7 +902,7 @@
     "id": "n1NbBm7qZ90",
     "title": "The Domovoi - The Slavic House Spirit Who Punishes Messy Homes",
     "published": "2026-12-12T11:15:37Z",
-    "views": 20,
+    "views": 21,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M13S"
@@ -954,7 +938,7 @@
     "id": "hShD-owjV5A",
     "title": "Jorogumo - The Japanese Spider That Becomes a Beautiful Woman",
     "published": "2026-12-09T11:14:58Z",
-    "views": 428,
+    "views": 431,
     "likes": 27,
     "comments": 0,
     "duration": "PT1M13S"
@@ -972,7 +956,7 @@
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 64,
+    "views": 65,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1131,12 +1115,12 @@
     "duration": "PT10M59S"
    }
   ],
-  "fetched": "2026-12-13T18:30:21"
+  "fetched": "2026-12-14T00:30:04"
  },
  "parts": {
   "pending": 15,
   "published_total": 51,
-  "published_today": 2,
+  "published_today": 0,
   "per_day": 2,
   "next": "La Sayona · parte 4/6",
   "recent": [
@@ -1241,66 +1225,5 @@
    "error": null
   }
  ],
- "log_tail": [
-  "00:30:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "05:00:01 INFO    === MythForge run: formato=short proveedores=config ===",
-  "05:00:01 INFO    Tema: The Peuchen, the flying serpent of the Mapuche (Chile) [short]",
-  "05:00:01 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
-  "05:00:41 INFO    Cerebro (claude_code): generando revisión de calidad...",
-  "05:01:03 INFO    QA encontró 3 punto(s): Scene 2 says as fact that the Peuchen killed the goat ('have a name for what did this'). Reworded so it is clearly the legend speaking.; Scene 10 image prompt was worded so it read as 'branches of a serpent'. Rewritten so the eyes belong to the serpent, and 'bat-like' was added to match the other scenes.; Scene 7 image prompt described the serpent differently from the other scenes. Added 'dark-green' and 'black leathery bat-like wings' for consistency.",
-  "05:01:03 INFO    QA aplicó correcciones al guion.",
-  "05:01:03 INFO    Guion listo: 'The Peuchen - The Flying Serpent of Mapuche Legend' — 10 escenas, 144 palabras.",
-  "05:01:24 INFO    Cargando Kokoro (la primera vez descarga el modelo, ~330 MB)...",
-  "05:01:29 INFO    Voz 1/10 (6.2s)",
-  "05:01:30 INFO    Voz 2/10 (5.6s)",
-  "05:01:32 INFO    Voz 3/10 (6.1s)",
-  "05:01:33 INFO    Voz 4/10 (4.7s)",
-  "05:01:34 INFO    Voz 5/10 (4.0s)",
-  "05:01:35 INFO    Voz 6/10 (5.0s)",
-  "05:01:36 INFO    Voz 7/10 (5.3s)",
-  "05:01:37 INFO    Voz 8/10 (6.0s)",
-  "05:01:39 INFO    Voz 9/10 (8.0s)",
-  "05:01:40 INFO    Voz 10/10 (4.8s)",
-  "05:01:40 INFO    Audio total: 59.3s",
-  "05:01:51 INFO    Imagen 1/10 lista",
-  "05:02:00 INFO    Imagen 2/10 lista",
-  "05:02:11 INFO    Imagen 3/10 lista",
-  "05:02:22 INFO    Imagen 4/10 lista",
-  "05:02:30 INFO    Imagen 5/10 lista",
-  "05:02:39 INFO    Imagen 6/10 lista",
-  "05:02:47 INFO    Imagen 7/10 lista",
-  "05:02:57 INFO    Imagen 8/10 lista",
-  "05:03:06 INFO    Imagen 9/10 lista",
-  "05:03:12 INFO    Imagen 10/10 lista",
-  "05:03:13 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
-  "05:03:13 INFO    Render escena 1/10 (6.6s)",
-  "05:03:15 INFO    Render escena 2/10 (5.9s)",
-  "05:03:15 INFO    Render escena 3/10 (6.4s)",
-  "05:03:16 INFO    Render escena 4/10 (5.0s)",
-  "05:03:17 INFO    Render escena 5/10 (4.3s)",
-  "05:03:18 INFO    Render escena 6/10 (5.4s)",
-  "05:03:18 INFO    Render escena 7/10 (5.7s)",
-  "05:03:19 INFO    Render escena 8/10 (6.4s)",
-  "05:03:20 INFO    Render escena 9/10 (8.3s)",
-  "05:03:21 INFO    Render escena 10/10 (5.2s)",
-  "05:03:29 INFO    Video armado: output.mp4 (9.9 MB)",
-  "05:03:29 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\The Peuchen - The Flying Serpent of Mapuche Legend",
-  "05:03:34 INFO    Video alojado en Zernio.",
-  "05:03:39 INFO    TikTok: publicado (post 6b1e7b856288bf4792a687ca).",
-  "05:03:44 INFO    Instagram: publicado (post 6b1e7b89f243361244beb264).",
-  "05:04:51 INFO    Facebook: publicado (2243672726580890).",
-  "05:04:51 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Peuchen - The Flying Serpent of Mapuche Legend' (short, 59.3s). G:\\Mi unidad\\MythForge\\publicar\\The Peuchen - The Flying Serpent of Mapuche Legend",
-  "05:04:55 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "06:30:06 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "09:00:01 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
-  "12:30:18 INFO    Video alojado en Zernio.",
-  "12:30:26 INFO    TikTok: publicado (post 6b1ee4394680ff929fcd77a8).",
-  "12:30:33 INFO    Instagram: publicado (post 6b1ee440cce5ec9bf01835f6).",
-  "12:30:33 INFO    Parte publicada: La Sayona | Part 2/6: Born on the Endless Plains (tiktok=ok, instagram=ok)",
-  "12:30:49 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "18:30:09 INFO    Video alojado en Zernio.",
-  "18:30:16 INFO    TikTok: publicado (post 6b1f388db54cd924b32197f7).",
-  "18:30:20 INFO    Instagram: publicado (post 6b1f3892146deb4743aaec80).",
-  "18:30:20 INFO    Parte publicada: La Sayona | Part 3/6: The Wife Who Was Cursed (tiktok=ok, instagram=ok)"
- ]
+ "log_tail": []
 }

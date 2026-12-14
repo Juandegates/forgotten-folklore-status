@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-13T12:30:35",
+ "generated_at": "2026-12-13T18:30:21",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 17,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 820.4,
+  "disk_free_gb": 820.7,
   "topics_pending_short": 178,
   "topics_pending_long": 210,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-13T12:30:35",
+  "last_heartbeat": "2026-12-13T18:30:21",
   "last_success": "2026-12-13T05:04:51",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -901,7 +901,7 @@
  "youtube": {
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
-  "subscribers": 26,
+  "subscribers": 27,
   "views": 7422,
   "video_count": 54,
   "videos": [
@@ -909,8 +909,8 @@
     "id": "2RtInO4Aqoo",
     "title": "The Peuchen - The Flying Serpent of Mapuche Legend",
     "published": "2026-12-13T11:11:18Z",
-    "views": 17,
-    "likes": 0,
+    "views": 51,
+    "likes": 3,
     "comments": 0,
     "duration": "PT1M"
    },
@@ -918,7 +918,7 @@
     "id": "n1NbBm7qZ90",
     "title": "The Domovoi - The Slavic House Spirit Who Punishes Messy Homes",
     "published": "2026-12-12T11:15:37Z",
-    "views": 19,
+    "views": 20,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M13S"
@@ -936,7 +936,7 @@
     "id": "21HMewnNIuE",
     "title": "La Tatuana - The Guatemalan Witch Who Sailed Out of Her Cell",
     "published": "2026-12-11T11:19:05Z",
-    "views": 3,
+    "views": 4,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M16S"
@@ -954,8 +954,8 @@
     "id": "hShD-owjV5A",
     "title": "Jorogumo - The Japanese Spider That Becomes a Beautiful Woman",
     "published": "2026-12-09T11:14:58Z",
-    "views": 427,
-    "likes": 26,
+    "views": 428,
+    "likes": 27,
     "comments": 0,
     "duration": "PT1M13S"
    },
@@ -999,7 +999,7 @@
     "id": "0UQXjrU0lRw",
     "title": "Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It",
     "published": "2026-12-05T11:07:41Z",
-    "views": 28,
+    "views": 29,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M15S"
@@ -1080,7 +1080,7 @@
     "id": "HdIL7dPNFXo",
     "title": "La Tunda - The Mangrove Spirit Who Wears Your Mother's Face",
     "published": "2026-11-28T11:13:11Z",
-    "views": 44,
+    "views": 45,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M10S"
@@ -1131,15 +1131,21 @@
     "duration": "PT10M59S"
    }
   ],
-  "fetched": "2026-12-13T12:30:35"
+  "fetched": "2026-12-13T18:30:21"
  },
  "parts": {
-  "pending": 16,
-  "published_total": 50,
-  "published_today": 1,
+  "pending": 15,
+  "published_total": 51,
+  "published_today": 2,
   "per_day": 2,
-  "next": "La Sayona · parte 3/6",
+  "next": "La Sayona · parte 4/6",
   "recent": [
+   {
+    "title": "La Sayona · parte 3/6",
+    "when": "2026-12-13T18:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "La Sayona · parte 2/6",
     "when": "2026-12-13T12:30:03",
@@ -1167,12 +1173,6 @@
    {
     "title": "The Roc · parte 4/6",
     "when": "2026-12-11T12:31:55",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Roc · parte 3/6",
-    "when": "2026-12-10T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1296,6 +1296,11 @@
   "12:30:18 INFO    Video alojado en Zernio.",
   "12:30:26 INFO    TikTok: publicado (post 6b1ee4394680ff929fcd77a8).",
   "12:30:33 INFO    Instagram: publicado (post 6b1ee440cce5ec9bf01835f6).",
-  "12:30:33 INFO    Parte publicada: La Sayona | Part 2/6: Born on the Endless Plains (tiktok=ok, instagram=ok)"
+  "12:30:33 INFO    Parte publicada: La Sayona | Part 2/6: Born on the Endless Plains (tiktok=ok, instagram=ok)",
+  "12:30:49 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:09 INFO    Video alojado en Zernio.",
+  "18:30:16 INFO    TikTok: publicado (post 6b1f388db54cd924b32197f7).",
+  "18:30:20 INFO    Instagram: publicado (post 6b1f3892146deb4743aaec80).",
+  "18:30:20 INFO    Parte publicada: La Sayona | Part 3/6: The Wife Who Was Cursed (tiktok=ok, instagram=ok)"
  ]
 }

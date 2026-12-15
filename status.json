@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-15T06:31:55",
+ "generated_at": "2026-12-15T12:30:16",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -898,14 +898,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 20,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 817.0,
+  "disk_free_gb": 821.8,
   "topics_pending_short": 176,
   "topics_pending_long": 209,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-15T06:31:56",
+  "last_heartbeat": "2026-12-15T12:30:16",
   "last_success": "2026-12-15T06:26:43",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -917,9 +917,18 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 28,
-  "views": 7562,
-  "video_count": 56,
+  "views": 7583,
+  "video_count": 57,
   "videos": [
+   {
+    "id": "jTxQJJFXN7U",
+    "title": "Resurrection Mary - The Ghost in White on Archer Avenue",
+    "published": "2026-12-15T12:38:30Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "duration": "PT11M47S"
+   },
    {
     "id": "EvR7vwc2n_4",
     "title": "The Caleuche - Chile's Ghost Ship That Sails With the Drowned",
@@ -933,7 +942,7 @@
     "id": "RCkaKVgZyI8",
     "title": "The Island of the Dolls - The Haunted Canals of Xochimilco",
     "published": "2026-12-14T11:06:47Z",
-    "views": 12,
+    "views": 13,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M8S"
@@ -942,7 +951,7 @@
     "id": "2RtInO4Aqoo",
     "title": "The Peuchen - The Flying Serpent of Mapuche Legend",
     "published": "2026-12-13T11:11:18Z",
-    "views": 95,
+    "views": 97,
     "likes": 3,
     "comments": 0,
     "duration": "PT1M"
@@ -951,7 +960,7 @@
     "id": "n1NbBm7qZ90",
     "title": "The Domovoi - The Slavic House Spirit Who Punishes Messy Homes",
     "published": "2026-12-12T11:15:37Z",
-    "views": 21,
+    "views": 23,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M13S"
@@ -1014,7 +1023,7 @@
     "id": "-QNo1QRuVNw",
     "title": "The Mummies of Guanajuato - The Tax That Unburied the Dead",
     "published": "2026-12-07T11:18:06Z",
-    "views": 31,
+    "views": 32,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M10S"
@@ -1095,7 +1104,7 @@
     "id": "zgxpK-2jmos",
     "title": "The Lambton Worm - The Dragon That Grew in an English Well",
     "published": "2026-11-30T11:06:44Z",
-    "views": 12,
+    "views": 13,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M19S"
@@ -1135,23 +1144,14 @@
     "likes": 1,
     "comments": 0,
     "duration": "PT1M12S"
-   },
-   {
-    "id": "JPqGSGXYe60",
-    "title": "Yasy Yatere - The Golden Child Who Lures Children at Siesta",
-    "published": "2026-11-26T11:11:47Z",
-    "views": 9,
-    "likes": 1,
-    "comments": 0,
-    "duration": "PT1M9S"
    }
   ],
-  "fetched": "2026-12-15T06:31:55"
+  "fetched": "2026-12-15T12:30:16"
  },
  "parts": {
   "pending": 19,
   "published_total": 53,
-  "published_today": 0,
+  "published_today": 1,
   "per_day": 2,
   "next": "La Sayona · parte 6/6",
   "recent": [
@@ -1192,7 +1192,12 @@
     "instagram": "ok"
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "title": "La Sayona · parte 6",
+    "message": "creator-info falló (403): {\"error\":\"TikTok access token is invalid or expired. Please reconnect your TikTok account.\",\"type\":\"permission_error\",\"code\":\"reconnect_required\"}"
+   }
+  ]
  },
  "promos": [
   {
@@ -1257,13 +1262,6 @@
   }
  ],
  "log_tail": [
-  "06:21:29 INFO    Voz 27/44 (16.2s)",
-  "06:21:33 INFO    Voz 28/44 (18.7s)",
-  "06:21:35 INFO    Voz 29/44 (14.7s)",
-  "06:21:39 INFO    Voz 30/44 (21.6s)",
-  "06:21:43 INFO    Voz 31/44 (20.9s)",
-  "06:21:47 INFO    Voz 32/44 (17.6s)",
-  "06:21:50 INFO    Voz 33/44 (15.2s)",
   "06:21:53 INFO    Voz 34/44 (15.3s)",
   "06:21:56 INFO    Voz 35/44 (15.9s)",
   "06:21:59 INFO    Voz 36/44 (14.8s)",
@@ -1376,6 +1374,13 @@
   "06:30:57 INFO    Parte vertical 4/6 de 'Resurrection Mary - The Ghost in White on Archer Avenue' (352-476 s)",
   "06:31:17 INFO    Parte vertical 5/6 de 'Resurrection Mary - The Ghost in White on Archer Avenue' (476-595 s)",
   "06:31:37 INFO    Parte vertical 6/6 de 'Resurrection Mary - The Ghost in White on Archer Avenue' (595-706 s)",
-  "06:31:54 INFO    Partes listas: 6 de 'Resurrection Mary - The Ghost in White on Archer Avenue'"
+  "06:31:54 INFO    Partes listas: 6 de 'Resurrection Mary - The Ghost in White on Archer Avenue'",
+  "06:31:59 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "09:00:02 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
+  "10:00:01 INFO    Hoy ya hay un video 'long' exitoso; la corrida de respaldo no hace nada.",
+  "12:30:07 INFO    Video alojado en Zernio.",
+  "12:30:11 WARNING TikTok no se publicó: creator-info falló (403): {\"error\":\"TikTok access token is invalid or expired. Please reconnect your TikTok account.\",\"type\":\"permission_error\",\"code\":\"reconnect_required\"}",
+  "12:30:15 INFO    Instagram: publicado (post 6b218730bd2f73b3d03b0504).",
+  "12:30:15 INFO    Parte publicada: La Sayona | Part 6/6: The Warning That Never Fades (tiktok=error, instagram=ok)"
  ]
 }

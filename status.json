@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-14T12:30:20",
+ "generated_at": "2026-12-14T18:30:59",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 18,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 819.3,
+  "disk_free_gb": 817.1,
   "topics_pending_short": 177,
   "topics_pending_long": 210,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-14T12:30:20",
+  "last_heartbeat": "2026-12-14T18:30:59",
   "last_success": "2026-12-14T05:05:09",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -909,8 +909,8 @@
     "id": "RCkaKVgZyI8",
     "title": "The Island of the Dolls - The Haunted Canals of Xochimilco",
     "published": "2026-12-14T11:06:47Z",
-    "views": 7,
-    "likes": 0,
+    "views": 10,
+    "likes": 1,
     "comments": 0,
     "duration": "PT1M8S"
    },
@@ -918,7 +918,7 @@
     "id": "2RtInO4Aqoo",
     "title": "The Peuchen - The Flying Serpent of Mapuche Legend",
     "published": "2026-12-13T11:11:18Z",
-    "views": 88,
+    "views": 90,
     "likes": 3,
     "comments": 0,
     "duration": "PT1M"
@@ -981,7 +981,7 @@
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 66,
+    "views": 67,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M8S"
@@ -999,7 +999,7 @@
     "id": "kqE8bsabtkM",
     "title": "Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
     "published": "2026-12-06T11:08:17Z",
-    "views": 30,
+    "views": 31,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -1098,7 +1098,7 @@
     "id": "9FT7t58SexI",
     "title": "The Bell Witch - The Spirit That Spoke to a Tennessee Family",
     "published": "2026-11-27T12:45:02Z",
-    "views": 25,
+    "views": 27,
     "likes": 2,
     "comments": 0,
     "duration": "PT11M53S"
@@ -1107,7 +1107,7 @@
     "id": "lkCbXBV0lG8",
     "title": "The Chupacabra - The 1990s Panic That Spread From Puerto Rico",
     "published": "2026-11-27T11:04:29Z",
-    "views": 53,
+    "views": 54,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M12S"
@@ -1131,15 +1131,21 @@
     "duration": "PT1M15S"
    }
   ],
-  "fetched": "2026-12-14T12:30:20"
+  "fetched": "2026-12-14T18:30:59"
  },
  "parts": {
-  "pending": 14,
-  "published_total": 52,
-  "published_today": 1,
+  "pending": 13,
+  "published_total": 53,
+  "published_today": 2,
   "per_day": 2,
-  "next": "La Sayona · parte 5/6",
+  "next": "La Sayona · parte 6/6",
   "recent": [
+   {
+    "title": "La Sayona · parte 5/6",
+    "when": "2026-12-14T18:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "La Sayona · parte 4/6",
     "when": "2026-12-14T12:30:03",
@@ -1167,12 +1173,6 @@
    {
     "title": "The Roc · parte 6/6",
     "when": "2026-12-12T12:30:03",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Roc · parte 5/6",
-    "when": "2026-12-11T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1296,6 +1296,11 @@
   "12:30:07 INFO    Video alojado en Zernio.",
   "12:30:13 INFO    TikTok: publicado (post 6b2035ac9b2d9052e91e7129).",
   "12:30:19 INFO    Instagram: publicado (post 6b2035b1adcd3ff542b11b02).",
-  "12:30:19 INFO    Parte publicada: La Sayona | Part 4/6: Many Faces of La Sayona (tiktok=ok, instagram=ok)"
+  "12:30:19 INFO    Parte publicada: La Sayona | Part 4/6: Many Faces of La Sayona (tiktok=ok, instagram=ok)",
+  "12:30:24 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:39 INFO    Video alojado en Zernio.",
+  "18:30:53 INFO    TikTok: publicado (post 6b208a33f85d1537ca7b3065).",
+  "18:30:58 INFO    Instagram: publicado (post 6b208a37e7fed627dee1b784).",
+  "18:30:58 INFO    Parte publicada: La Sayona | Part 5/6: Guilt, Fear and the Dark (tiktok=ok, instagram=ok)"
  ]
 }

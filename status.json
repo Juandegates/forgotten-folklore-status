@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-15T12:30:16",
+ "generated_at": "2026-12-15T18:30:13",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -898,14 +898,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 20,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 821.8,
+  "disk_free_gb": 822.9,
   "topics_pending_short": 176,
   "topics_pending_long": 209,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-15T12:30:16",
+  "last_heartbeat": "2026-12-15T18:30:13",
   "last_success": "2026-12-15T06:26:43",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -933,7 +933,7 @@
     "id": "EvR7vwc2n_4",
     "title": "The Caleuche - Chile's Ghost Ship That Sails With the Drowned",
     "published": "2026-12-15T11:17:02Z",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M9S"
@@ -942,7 +942,7 @@
     "id": "RCkaKVgZyI8",
     "title": "The Island of the Dolls - The Haunted Canals of Xochimilco",
     "published": "2026-12-14T11:06:47Z",
-    "views": 13,
+    "views": 14,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1104,7 +1104,7 @@
     "id": "zgxpK-2jmos",
     "title": "The Lambton Worm - The Dragon That Grew in an English Well",
     "published": "2026-11-30T11:06:44Z",
-    "views": 13,
+    "views": 15,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M19S"
@@ -1113,7 +1113,7 @@
     "id": "-_qgHcX_yRE",
     "title": "The Alley of the Kiss - The Love Legend Hidden in Guanajuato",
     "published": "2026-11-29T11:06:41Z",
-    "views": 27,
+    "views": 28,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M12S"
@@ -1122,7 +1122,7 @@
     "id": "HdIL7dPNFXo",
     "title": "La Tunda - The Mangrove Spirit Who Wears Your Mother's Face",
     "published": "2026-11-28T11:13:11Z",
-    "views": 45,
+    "views": 46,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M10S"
@@ -1146,15 +1146,21 @@
     "duration": "PT1M12S"
    }
   ],
-  "fetched": "2026-12-15T12:30:16"
+  "fetched": "2026-12-15T18:30:13"
  },
  "parts": {
-  "pending": 19,
-  "published_total": 53,
-  "published_today": 1,
+  "pending": 18,
+  "published_total": 54,
+  "published_today": 2,
   "per_day": 2,
-  "next": "La Sayona · parte 6/6",
+  "next": "The Real Pied Piper · parte 1/6",
   "recent": [
+   {
+    "title": "La Sayona · parte 6/6",
+    "when": "2026-12-15T18:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "La Sayona · parte 5/6",
     "when": "2026-12-14T18:30:02",
@@ -1184,20 +1190,9 @@
     "when": "2026-12-12T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
-   },
-   {
-    "title": "The Roc · parte 6/6",
-    "when": "2026-12-12T12:30:03",
-    "tiktok": "ok",
-    "instagram": "ok"
    }
   ],
-  "errors": [
-   {
-    "title": "La Sayona · parte 6",
-    "message": "creator-info falló (403): {\"error\":\"TikTok access token is invalid or expired. Please reconnect your TikTok account.\",\"type\":\"permission_error\",\"code\":\"reconnect_required\"}"
-   }
-  ]
+  "errors": []
  },
  "promos": [
   {
@@ -1262,10 +1257,6 @@
   }
  ],
  "log_tail": [
-  "06:21:53 INFO    Voz 34/44 (15.3s)",
-  "06:21:56 INFO    Voz 35/44 (15.9s)",
-  "06:21:59 INFO    Voz 36/44 (14.8s)",
-  "06:22:02 INFO    Voz 37/44 (16.9s)",
   "06:22:05 INFO    Voz 38/44 (14.0s)",
   "06:22:07 INFO    Voz 39/44 (12.9s)",
   "06:22:11 INFO    Voz 40/44 (18.2s)",
@@ -1381,6 +1372,10 @@
   "12:30:07 INFO    Video alojado en Zernio.",
   "12:30:11 WARNING TikTok no se publicó: creator-info falló (403): {\"error\":\"TikTok access token is invalid or expired. Please reconnect your TikTok account.\",\"type\":\"permission_error\",\"code\":\"reconnect_required\"}",
   "12:30:15 INFO    Instagram: publicado (post 6b218730bd2f73b3d03b0504).",
-  "12:30:15 INFO    Parte publicada: La Sayona | Part 6/6: The Warning That Never Fades (tiktok=error, instagram=ok)"
+  "12:30:15 INFO    Parte publicada: La Sayona | Part 6/6: The Warning That Never Fades (tiktok=error, instagram=ok)",
+  "12:30:21 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:06 INFO    Video alojado en Zernio.",
+  "18:30:12 INFO    TikTok: publicado (post 6b21db8b5102428393d2aee4).",
+  "18:30:12 INFO    Parte publicada: La Sayona | Part 6/6: The Warning That Never Fades (tiktok=ok)"
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-15T18:30:13",
+ "generated_at": "2026-12-16T00:30:04",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -12,61 +12,24 @@
   "long": "martes y viernes 06:15 (respaldo 10:00)"
  },
  "today": {
-  "date": "2026-12-15",
-  "status": "ok",
-  "is_long_day": true,
-  "short": {
-   "status": "ok",
-   "title": "The Caleuche - Chile's Ghost Ship That Sails With the Drowned",
-   "topic": "The Caleuche, the ghost ship of Chiloe",
-   "format": "short",
-   "duration": 68.6,
-   "elapsed_minutes": 4.0,
-   "images": 9,
-   "created": "2026-12-15T05:03:59",
-   "work": "C:\\Mythforge\\output\\work\\20261215_the-caleuche-the-ghost-ship-of-chiloe_short",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\The Caleuche - Chile's Ghost Ship That Sails With the Drowned.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\The Caleuche - Chile's Ghost Ship That Sails With the Drowned.json",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\The Caleuche - Chile's Ghost Ship That Sails With the Drowned",
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok"
-  },
-  "long": {
-   "status": "ok",
-   "title": "Resurrection Mary - The Ghost in White on Archer Avenue",
-   "topic": "Resurrection Mary",
-   "format": "long",
-   "duration": 706.0,
-   "elapsed_minutes": 11.7,
-   "images": 44,
-   "created": "2026-12-15T06:26:43",
-   "work": "C:\\Mythforge\\output\\work\\20261215_resurrection-mary_long",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\Resurrection Mary - The Ghost in White on Archer Avenue.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\Resurrection Mary - The Ghost in White on Archer Avenue.json",
-   "thumbnail": "C:\\Mythforge\\output\\ready\\Resurrection Mary - The Ghost in White on Archer Avenue.jpg",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\Resurrection Mary - The Ghost in White on Archer Avenue",
-   "facebook": "ok"
-  }
+  "date": "2026-12-16",
+  "status": "pending",
+  "is_long_day": false,
+  "short": null,
+  "long": null
  },
  "next": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "format": "short",
    "title": "The Trauco of Chiloe",
    "region": "Chile"
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "format": "short",
    "title": "The Jersey Devil",
    "region": "USA"
-  },
-  {
-   "date": "2026-12-18",
-   "format": "short",
-   "title": "The Caiman Man of Plato",
-   "region": "Colombia"
   },
   {
    "date": "2026-12-18",
@@ -77,32 +40,38 @@
   {
    "date": "2026-12-19",
    "format": "short",
+   "title": "The Caiman Man of Plato",
+   "region": "Colombia"
+  },
+  {
+   "date": "2026-12-20",
+   "format": "short",
    "title": "Yggdrasil and the nine worlds",
    "region": "Norse"
   },
   {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "format": "short",
    "title": "The Min Min lights",
    "region": "Australia"
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "format": "short",
    "title": "The Menehune",
    "region": "Hawaii"
   },
   {
    "date": "2026-12-22",
-   "format": "short",
-   "title": "The Mary Celeste",
-   "region": "Atlantic"
-  },
-  {
-   "date": "2026-12-22",
    "format": "long",
    "title": "The Wild Hunt",
    "region": "Northern Europe"
+  },
+  {
+   "date": "2026-12-23",
+   "format": "short",
+   "title": "The Mary Celeste",
+   "region": "Atlantic"
   }
  ],
  "history": [
@@ -893,19 +862,19 @@
   }
  ],
  "quotas": {
-  "images_today": 53,
-  "cloudflare_neurons_estimate": 9740,
+  "images_today": 0,
+  "cloudflare_neurons_estimate": 0,
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 20,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 822.9,
+  "disk_free_gb": 825.2,
   "topics_pending_short": 176,
   "topics_pending_long": 209,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-15T18:30:13",
+  "last_heartbeat": "2026-12-16T00:30:04",
   "last_success": "2026-12-15T06:26:43",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -917,7 +886,7 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 28,
-  "views": 7583,
+  "views": 7591,
   "video_count": 57,
   "videos": [
    {
@@ -942,7 +911,7 @@
     "id": "RCkaKVgZyI8",
     "title": "The Island of the Dolls - The Haunted Canals of Xochimilco",
     "published": "2026-12-14T11:06:47Z",
-    "views": 14,
+    "views": 17,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1146,12 +1115,12 @@
     "duration": "PT1M12S"
    }
   ],
-  "fetched": "2026-12-15T18:30:13"
+  "fetched": "2026-12-16T00:30:04"
  },
  "parts": {
   "pending": 18,
   "published_total": 54,
-  "published_today": 2,
+  "published_today": 0,
   "per_day": 2,
   "next": "The Real Pied Piper · parte 1/6",
   "recent": [
@@ -1256,126 +1225,5 @@
    "error": null
   }
  ],
- "log_tail": [
-  "06:22:05 INFO    Voz 38/44 (14.0s)",
-  "06:22:07 INFO    Voz 39/44 (12.9s)",
-  "06:22:11 INFO    Voz 40/44 (18.2s)",
-  "06:22:14 INFO    Voz 41/44 (17.1s)",
-  "06:22:17 INFO    Voz 42/44 (14.7s)",
-  "06:22:20 INFO    Voz 43/44 (19.1s)",
-  "06:22:23 INFO    Voz 44/44 (12.0s)",
-  "06:22:23 INFO    Audio total: 706.0s",
-  "06:22:26 INFO    Imagen 1/44 lista",
-  "06:22:29 INFO    Imagen 2/44 lista",
-  "06:22:31 INFO    Imagen 3/44 lista",
-  "06:22:34 INFO    Imagen 4/44 lista",
-  "06:22:37 INFO    Imagen 5/44 lista",
-  "06:22:40 INFO    Imagen 6/44 lista",
-  "06:22:42 INFO    Imagen 7/44 lista",
-  "06:22:45 INFO    Imagen 8/44 lista",
-  "06:22:47 INFO    Imagen 9/44 lista",
-  "06:22:50 INFO    Imagen 10/44 lista",
-  "06:22:53 INFO    Imagen 11/44 lista",
-  "06:22:56 INFO    Imagen 12/44 lista",
-  "06:23:00 INFO    Imagen 13/44 lista",
-  "06:23:05 INFO    Imagen 14/44 lista",
-  "06:23:09 INFO    Imagen 15/44 lista",
-  "06:23:12 INFO    Imagen 16/44 lista",
-  "06:23:15 INFO    Imagen 17/44 lista",
-  "06:23:17 INFO    Imagen 18/44 lista",
-  "06:23:21 INFO    Imagen 19/44 lista",
-  "06:23:25 INFO    Imagen 20/44 lista",
-  "06:23:29 INFO    Imagen 21/44 lista",
-  "06:23:32 INFO    Imagen 22/44 lista",
-  "06:23:35 INFO    Imagen 23/44 lista",
-  "06:23:40 INFO    Imagen 24/44 lista",
-  "06:23:44 INFO    Imagen 25/44 lista",
-  "06:23:47 INFO    Imagen 26/44 lista",
-  "06:23:50 INFO    Imagen 27/44 lista",
-  "06:23:54 INFO    Imagen 28/44 lista",
-  "06:23:57 INFO    Imagen 29/44 lista",
-  "06:23:59 INFO    Imagen 30/44 lista",
-  "06:24:03 INFO    Imagen 31/44 lista",
-  "06:24:05 INFO    Imagen 32/44 lista",
-  "06:24:08 INFO    Imagen 33/44 lista",
-  "06:24:11 INFO    Imagen 34/44 lista",
-  "06:24:15 INFO    Imagen 35/44 lista",
-  "06:24:17 INFO    Imagen 36/44 lista",
-  "06:24:22 INFO    Imagen 37/44 lista",
-  "06:24:26 INFO    Imagen 38/44 lista",
-  "06:24:31 INFO    Imagen 39/44 lista",
-  "06:24:34 INFO    Imagen 40/44 lista",
-  "06:24:37 INFO    Imagen 41/44 lista",
-  "06:24:39 INFO    Imagen 42/44 lista",
-  "06:24:42 INFO    Imagen 43/44 lista",
-  "06:24:45 INFO    Imagen 44/44 lista",
-  "06:24:45 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
-  "06:24:51 INFO    Render escena 1/44 (14.0s)",
-  "06:24:53 INFO    Render escena 2/44 (15.5s)",
-  "06:24:55 INFO    Render escena 3/44 (14.9s)",
-  "06:24:57 INFO    Render escena 4/44 (13.7s)",
-  "06:24:58 INFO    Render escena 5/44 (13.4s)",
-  "06:25:00 INFO    Render escena 6/44 (14.7s)",
-  "06:25:02 INFO    Render escena 7/44 (13.3s)",
-  "06:25:03 INFO    Render escena 8/44 (18.4s)",
-  "06:25:05 INFO    Render escena 9/44 (18.2s)",
-  "06:25:08 INFO    Render escena 10/44 (19.8s)",
-  "06:25:10 INFO    Render escena 11/44 (17.3s)",
-  "06:25:12 INFO    Render escena 12/44 (16.6s)",
-  "06:25:14 INFO    Render escena 13/44 (15.8s)",
-  "06:25:16 INFO    Render escena 14/44 (20.4s)",
-  "06:25:18 INFO    Render escena 15/44 (14.1s)",
-  "06:25:20 INFO    Render escena 16/44 (15.0s)",
-  "06:25:21 INFO    Render escena 17/44 (13.3s)",
-  "06:25:23 INFO    Render escena 18/44 (14.3s)",
-  "06:25:25 INFO    Render escena 19/44 (15.4s)",
-  "06:25:27 INFO    Render escena 20/44 (14.4s)",
-  "06:25:28 INFO    Render escena 21/44 (15.4s)",
-  "06:25:30 INFO    Render escena 22/44 (11.9s)",
-  "06:25:32 INFO    Render escena 23/44 (12.6s)",
-  "06:25:33 INFO    Render escena 24/44 (17.5s)",
-  "06:25:35 INFO    Render escena 25/44 (13.4s)",
-  "06:25:37 INFO    Render escena 26/44 (20.4s)",
-  "06:25:39 INFO    Render escena 27/44 (16.5s)",
-  "06:25:41 INFO    Render escena 28/44 (19.1s)",
-  "06:25:43 INFO    Render escena 29/44 (15.0s)",
-  "06:25:45 INFO    Render escena 30/44 (21.9s)",
-  "06:25:48 INFO    Render escena 31/44 (21.3s)",
-  "06:25:50 INFO    Render escena 32/44 (17.9s)",
-  "06:25:52 INFO    Render escena 33/44 (15.6s)",
-  "06:25:54 INFO    Render escena 34/44 (15.6s)",
-  "06:25:56 INFO    Render escena 35/44 (16.2s)",
-  "06:25:58 INFO    Render escena 36/44 (15.1s)",
-  "06:25:59 INFO    Render escena 37/44 (17.2s)",
-  "06:26:01 INFO    Render escena 38/44 (14.4s)",
-  "06:26:03 INFO    Render escena 39/44 (13.3s)",
-  "06:26:05 INFO    Render escena 40/44 (18.5s)",
-  "06:26:07 INFO    Render escena 41/44 (17.4s)",
-  "06:26:09 INFO    Render escena 42/44 (15.0s)",
-  "06:26:11 INFO    Render escena 43/44 (19.5s)",
-  "06:26:13 INFO    Render escena 44/44 (12.3s)",
-  "06:26:31 INFO    Video armado: output.mp4 (49.2 MB)",
-  "06:26:32 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\Resurrection Mary - The Ghost in White on Archer Avenue",
-  "06:26:43 INFO    Facebook: publicado (1465756189054497).",
-  "06:26:43 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Resurrection Mary - The Ghost in White on Archer Avenue' (long, 706.0s). G:\\Mi unidad\\MythForge\\publicar\\Resurrection Mary - The Ghost in White on Archer Avenue",
-  "06:26:48 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "06:30:02 INFO    Parte vertical 1/6 de 'Resurrection Mary - The Ghost in White on Archer Avenue' (0-118 s)",
-  "06:30:20 INFO    Parte vertical 2/6 de 'Resurrection Mary - The Ghost in White on Archer Avenue' (118-240 s)",
-  "06:30:40 INFO    Parte vertical 3/6 de 'Resurrection Mary - The Ghost in White on Archer Avenue' (240-352 s)",
-  "06:30:57 INFO    Parte vertical 4/6 de 'Resurrection Mary - The Ghost in White on Archer Avenue' (352-476 s)",
-  "06:31:17 INFO    Parte vertical 5/6 de 'Resurrection Mary - The Ghost in White on Archer Avenue' (476-595 s)",
-  "06:31:37 INFO    Parte vertical 6/6 de 'Resurrection Mary - The Ghost in White on Archer Avenue' (595-706 s)",
-  "06:31:54 INFO    Partes listas: 6 de 'Resurrection Mary - The Ghost in White on Archer Avenue'",
-  "06:31:59 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "09:00:02 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
-  "10:00:01 INFO    Hoy ya hay un video 'long' exitoso; la corrida de respaldo no hace nada.",
-  "12:30:07 INFO    Video alojado en Zernio.",
-  "12:30:11 WARNING TikTok no se publicó: creator-info falló (403): {\"error\":\"TikTok access token is invalid or expired. Please reconnect your TikTok account.\",\"type\":\"permission_error\",\"code\":\"reconnect_required\"}",
-  "12:30:15 INFO    Instagram: publicado (post 6b218730bd2f73b3d03b0504).",
-  "12:30:15 INFO    Parte publicada: La Sayona | Part 6/6: The Warning That Never Fades (tiktok=error, instagram=ok)",
-  "12:30:21 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "18:30:06 INFO    Video alojado en Zernio.",
-  "18:30:12 INFO    TikTok: publicado (post 6b21db8b5102428393d2aee4).",
-  "18:30:12 INFO    Parte publicada: La Sayona | Part 6/6: The Warning That Never Fades (tiktok=ok)"
- ]
+ "log_tail": []
 }

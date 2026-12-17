@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T18:30:21",
+ "generated_at": "2026-12-17T00:30:03",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -12,40 +12,18 @@
   "long": "martes y viernes 06:15 (respaldo 10:00)"
  },
  "today": {
-  "date": "2026-12-16",
-  "status": "ok",
+  "date": "2026-12-17",
+  "status": "pending",
   "is_long_day": false,
-  "short": {
-   "status": "ok",
-   "title": "The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze",
-   "topic": "The Trauco of Chiloe",
-   "format": "short",
-   "duration": 70.2,
-   "elapsed_minutes": 4.2,
-   "images": 9,
-   "created": "2026-12-16T05:04:16",
-   "work": "C:\\Mythforge\\output\\work\\20261216_the-trauco-of-chiloe_short",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze.json",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze",
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok"
-  },
+  "short": null,
   "long": null
  },
  "next": [
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "format": "short",
    "title": "The Jersey Devil",
    "region": "USA"
-  },
-  {
-   "date": "2026-12-18",
-   "format": "short",
-   "title": "The Caiman Man of Plato",
-   "region": "Colombia"
   },
   {
    "date": "2026-12-18",
@@ -56,26 +34,26 @@
   {
    "date": "2026-12-19",
    "format": "short",
+   "title": "The Caiman Man of Plato",
+   "region": "Colombia"
+  },
+  {
+   "date": "2026-12-20",
+   "format": "short",
    "title": "Yggdrasil and the nine worlds",
    "region": "Norse"
   },
   {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "format": "short",
    "title": "The Min Min lights",
    "region": "Australia"
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "format": "short",
    "title": "The Menehune",
    "region": "Hawaii"
-  },
-  {
-   "date": "2026-12-22",
-   "format": "short",
-   "title": "The Mary Celeste",
-   "region": "Atlantic"
   },
   {
    "date": "2026-12-22",
@@ -85,6 +63,12 @@
   },
   {
    "date": "2026-12-23",
+   "format": "short",
+   "title": "The Mary Celeste",
+   "region": "Atlantic"
+  },
+  {
+   "date": "2026-12-24",
    "format": "short",
    "title": "Pandora's box was a jar",
    "region": "Greece"
@@ -878,19 +862,19 @@
   }
  ],
  "quotas": {
-  "images_today": 9,
-  "cloudflare_neurons_estimate": 2700,
+  "images_today": 0,
+  "cloudflare_neurons_estimate": 0,
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 21,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 822.1,
+  "disk_free_gb": 822.4,
   "topics_pending_short": 175,
   "topics_pending_long": 209,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-16T18:30:22",
+  "last_heartbeat": "2026-12-17T00:30:03",
   "last_success": "2026-12-16T05:04:16",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -902,14 +886,14 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 28,
-  "views": 7603,
+  "views": 7618,
   "video_count": 58,
   "videos": [
    {
     "id": "rGhSkerxDCI",
     "title": "The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze",
     "published": "2026-12-16T11:16:10Z",
-    "views": 7,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -990,7 +974,7 @@
     "id": "hShD-owjV5A",
     "title": "Jorogumo - The Japanese Spider That Becomes a Beautiful Woman",
     "published": "2026-12-09T11:14:58Z",
-    "views": 433,
+    "views": 434,
     "likes": 27,
     "comments": 0,
     "duration": "PT1M13S"
@@ -1131,12 +1115,12 @@
     "duration": "PT11M53S"
    }
   ],
-  "fetched": "2026-12-16T18:30:21"
+  "fetched": "2026-12-17T00:30:03"
  },
  "parts": {
   "pending": 16,
   "published_total": 56,
-  "published_today": 2,
+  "published_today": 0,
   "per_day": 2,
   "next": "The Real Pied Piper · parte 3/6",
   "recent": [
@@ -1241,63 +1225,5 @@
    "error": null
   }
  ],
- "log_tail": [
-  "00:30:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "05:00:01 INFO    === MythForge run: formato=short proveedores=config ===",
-  "05:00:01 INFO    Tema: The Trauco of Chiloe (Chile) [short]",
-  "05:00:01 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
-  "05:00:44 INFO    Cerebro (claude_code): generando revisión de calidad...",
-  "05:01:12 INFO    QA encontró 5 punto(s): Safety, sexual content by implication: the script puts a trance, women following a male creature into the woods, waking alone with no memory, and a pregnancy in a row. Together these clearly suggest a non-consensual encounter, which is not suitable for ages thirteen and up or for advertisers. I rewrote scenes six to eight and the description to talk about family secrets and scandal more vaguely and dropped the memory loss and pregnancy beats.; Description: 'pull a young woman into a dreamlike trance' is part of the same problem, so I softened it.; Honesty: scene six presents the effect on youn",
-  "05:01:12 INFO    QA aplicó correcciones al guion.",
-  "05:01:12 INFO    Guion listo: 'The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze' — 9 escenas, 166 palabras.",
-  "05:01:35 INFO    Cargando Kokoro (la primera vez descarga el modelo, ~330 MB)...",
-  "05:01:40 INFO    Voz 1/9 (6.1s)",
-  "05:01:41 INFO    Voz 2/9 (6.1s)",
-  "05:01:42 INFO    Voz 3/9 (5.3s)",
-  "05:01:44 INFO    Voz 4/9 (6.8s)",
-  "05:01:45 INFO    Voz 5/9 (6.5s)",
-  "05:01:47 INFO    Voz 6/9 (8.7s)",
-  "05:01:48 INFO    Voz 7/9 (7.3s)",
-  "05:01:50 INFO    Voz 8/9 (10.2s)",
-  "05:01:52 INFO    Voz 9/9 (10.1s)",
-  "05:01:52 INFO    Audio total: 70.2s",
-  "05:01:57 INFO    Imagen 1/9 lista",
-  "05:02:02 INFO    Imagen 2/9 lista",
-  "05:02:08 INFO    Imagen 3/9 lista",
-  "05:02:13 INFO    Imagen 4/9 lista",
-  "05:02:17 INFO    Imagen 5/9 lista",
-  "05:02:23 INFO    Imagen 6/9 lista",
-  "05:02:26 INFO    Imagen 7/9 lista",
-  "05:02:31 INFO    Imagen 8/9 lista",
-  "05:02:34 INFO    Imagen 9/9 lista",
-  "05:02:34 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
-  "05:02:35 INFO    Render escena 1/9 (6.4s)",
-  "05:02:41 INFO    Render escena 2/9 (6.4s)",
-  "05:02:42 INFO    Render escena 3/9 (5.7s)",
-  "05:02:43 INFO    Render escena 4/9 (7.1s)",
-  "05:02:44 INFO    Render escena 5/9 (6.8s)",
-  "05:02:45 INFO    Render escena 6/9 (9.0s)",
-  "05:02:46 INFO    Render escena 7/9 (7.6s)",
-  "05:02:47 INFO    Render escena 8/9 (10.5s)",
-  "05:02:48 INFO    Render escena 9/9 (10.5s)",
-  "05:03:02 INFO    Video armado: output.mp4 (10.9 MB)",
-  "05:03:02 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze",
-  "05:03:07 INFO    Video alojado en Zernio.",
-  "05:03:12 INFO    TikTok: publicado (post 6b226fea888417fe651e53a6).",
-  "05:03:17 INFO    Instagram: publicado (post 6b226fef6ed10099efeefa57).",
-  "05:04:16 INFO    Facebook: publicado (1664874771768574).",
-  "05:04:16 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze' (short, 70.2s). G:\\Mi unidad\\MythForge\\publicar\\The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze",
-  "05:04:21 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "06:30:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "09:00:03 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
-  "12:30:07 INFO    Video alojado en Zernio.",
-  "12:30:15 INFO    TikTok: publicado (post 6b22d8ad6c37f2ce566996de).",
-  "12:30:29 INFO    Instagram: publicado (post 6b22d8bcfb4a7103a2e1cde7).",
-  "12:30:29 INFO    Parte publicada: The Real Pied Piper | Part 1/6: The Street Without Music (tiktok=ok, instagram=ok)",
-  "12:30:34 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "18:30:06 INFO    Video alojado en Zernio.",
-  "18:30:14 INFO    TikTok: publicado (post 6b232d0bc57014332302720e).",
-  "18:30:20 INFO    Instagram: publicado (post 6b232d10dc5bf248bc902a03).",
-  "18:30:20 INFO    Parte publicada: The Real Pied Piper | Part 2/6: A Town on the Weser (tiktok=ok, instagram=ok)"
- ]
+ "log_tail": []
 }

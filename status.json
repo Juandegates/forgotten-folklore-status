@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T12:30:30",
+ "generated_at": "2026-12-16T18:30:21",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 21,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 822.9,
+  "disk_free_gb": 822.1,
   "topics_pending_short": 175,
   "topics_pending_long": 209,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-16T12:30:30",
+  "last_heartbeat": "2026-12-16T18:30:22",
   "last_success": "2026-12-16T05:04:16",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -902,14 +902,14 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 28,
-  "views": 7591,
+  "views": 7603,
   "video_count": 58,
   "videos": [
    {
     "id": "rGhSkerxDCI",
     "title": "The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze",
     "published": "2026-12-16T11:16:10Z",
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -1131,15 +1131,21 @@
     "duration": "PT11M53S"
    }
   ],
-  "fetched": "2026-12-16T12:30:30"
+  "fetched": "2026-12-16T18:30:21"
  },
  "parts": {
-  "pending": 17,
-  "published_total": 55,
-  "published_today": 1,
+  "pending": 16,
+  "published_total": 56,
+  "published_today": 2,
   "per_day": 2,
-  "next": "The Real Pied Piper · parte 2/6",
+  "next": "The Real Pied Piper · parte 3/6",
   "recent": [
+   {
+    "title": "The Real Pied Piper · parte 2/6",
+    "when": "2026-12-16T18:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Real Pied Piper · parte 1/6",
     "when": "2026-12-16T12:30:03",
@@ -1167,12 +1173,6 @@
    {
     "title": "La Sayona · parte 3/6",
     "when": "2026-12-13T18:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "La Sayona · parte 2/6",
-    "when": "2026-12-13T12:30:03",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1293,6 +1293,11 @@
   "12:30:07 INFO    Video alojado en Zernio.",
   "12:30:15 INFO    TikTok: publicado (post 6b22d8ad6c37f2ce566996de).",
   "12:30:29 INFO    Instagram: publicado (post 6b22d8bcfb4a7103a2e1cde7).",
-  "12:30:29 INFO    Parte publicada: The Real Pied Piper | Part 1/6: The Street Without Music (tiktok=ok, instagram=ok)"
+  "12:30:29 INFO    Parte publicada: The Real Pied Piper | Part 1/6: The Street Without Music (tiktok=ok, instagram=ok)",
+  "12:30:34 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:06 INFO    Video alojado en Zernio.",
+  "18:30:14 INFO    TikTok: publicado (post 6b232d0bc57014332302720e).",
+  "18:30:20 INFO    Instagram: publicado (post 6b232d10dc5bf248bc902a03).",
+  "18:30:20 INFO    Parte publicada: The Real Pied Piper | Part 2/6: A Town on the Weser (tiktok=ok, instagram=ok)"
  ]
 }

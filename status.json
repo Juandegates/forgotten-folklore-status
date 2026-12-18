@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T12:30:20",
+ "generated_at": "2026-12-17T18:30:25",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 22,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 821.1,
+  "disk_free_gb": 823.1,
   "topics_pending_short": 174,
   "topics_pending_long": 209,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-17T12:30:20",
+  "last_heartbeat": "2026-12-17T18:30:25",
   "last_success": "2026-12-17T05:04:17",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -918,7 +918,7 @@
     "id": "rGhSkerxDCI",
     "title": "The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze",
     "published": "2026-12-16T11:16:10Z",
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -990,7 +990,7 @@
     "id": "LL1SwENlzDQ",
     "title": "Why Argentina's President Is Godfather to Seventh Sons - The Lobizon",
     "published": "2026-12-10T11:08:48Z",
-    "views": 43,
+    "views": 44,
     "likes": 6,
     "comments": 0,
     "duration": "PT1M20S"
@@ -1131,15 +1131,21 @@
     "duration": "PT1M10S"
    }
   ],
-  "fetched": "2026-12-17T12:30:20"
+  "fetched": "2026-12-17T18:30:25"
  },
  "parts": {
-  "pending": 15,
-  "published_total": 57,
-  "published_today": 1,
+  "pending": 14,
+  "published_total": 58,
+  "published_today": 2,
   "per_day": 2,
-  "next": "The Real Pied Piper · parte 4/6",
+  "next": "The Real Pied Piper · parte 5/6",
   "recent": [
+   {
+    "title": "The Real Pied Piper · parte 4/6",
+    "when": "2026-12-17T18:30:03",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Real Pied Piper · parte 3/6",
     "when": "2026-12-17T12:30:03",
@@ -1167,12 +1173,6 @@
    {
     "title": "La Sayona · parte 5/6",
     "when": "2026-12-14T18:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "La Sayona · parte 4/6",
-    "when": "2026-12-14T12:30:03",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1293,6 +1293,11 @@
   "12:30:07 INFO    Video alojado en Zernio.",
   "12:30:13 INFO    TikTok: publicado (post 6b242a2e009da19ca01051f2).",
   "12:30:19 INFO    Instagram: publicado (post 6b242a3229150742723b630a).",
-  "12:30:19 INFO    Parte publicada: The Real Pied Piper | Part 3/6: The Man in Many Colors (tiktok=ok, instagram=ok)"
+  "12:30:19 INFO    Parte publicada: The Real Pied Piper | Part 3/6: The Man in Many Colors (tiktok=ok, instagram=ok)",
+  "12:30:24 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:10 INFO    Video alojado en Zernio.",
+  "18:30:20 INFO    TikTok: publicado (post 6b247e90bac054c959956c5c).",
+  "18:30:24 INFO    Instagram: publicado (post 6b247e98bac054c959956c79).",
+  "18:30:24 INFO    Parte publicada: The Real Pied Piper | Part 4/6: Rats, Poets and Lost Children (tiktok=ok, instagram=ok)"
  ]
 }

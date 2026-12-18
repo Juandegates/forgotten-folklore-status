@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T06:31:43",
+ "generated_at": "2026-12-18T12:30:23",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -898,14 +898,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 24,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 826.0,
+  "disk_free_gb": 824.2,
   "topics_pending_short": 173,
   "topics_pending_long": 208,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-18T06:31:43",
+  "last_heartbeat": "2026-12-18T12:30:23",
   "last_success": "2026-12-18T06:27:37",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -916,10 +916,19 @@
  "youtube": {
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
-  "subscribers": 28,
-  "views": 7651,
-  "video_count": 60,
+  "subscribers": 29,
+  "views": 7658,
+  "video_count": 61,
   "videos": [
+   {
+    "id": "5NUcG9eycww",
+    "title": "Taniwha - The Water Guardians That Still Bend New Zealand Roads",
+    "published": "2026-12-18T12:34:09Z",
+    "views": 7,
+    "likes": 1,
+    "comments": 0,
+    "duration": "PT11M23S"
+   },
    {
     "id": "QxogYnOx294",
     "title": "The Caiman Man of Plato - Colombia's Half Human River Legend",
@@ -933,7 +942,7 @@
     "id": "uvDdbjRWPkI",
     "title": "The Jersey Devil - The Cursed Thirteenth Child of the Pine Barrens",
     "published": "2026-12-17T11:09:52Z",
-    "views": 10,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M16S"
@@ -1032,7 +1041,7 @@
     "id": "QIZexERt_Sw",
     "title": "The Real Pied Piper - What Happened to Hamelin's 130 Lost Children",
     "published": "2026-12-08T18:58:27Z",
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "duration": "PT12M7S"
@@ -1122,7 +1131,7 @@
     "id": "tYXG5GUpSj8",
     "title": "The Kelpie - The Beautiful Scottish Horse That Drags You Under",
     "published": "2026-12-01T11:07:27Z",
-    "views": 72,
+    "views": 73,
     "likes": 5,
     "comments": 0,
     "duration": "PT1M7S"
@@ -1135,26 +1144,23 @@
     "likes": 1,
     "comments": 0,
     "duration": "PT1M19S"
-   },
-   {
-    "id": "-_qgHcX_yRE",
-    "title": "The Alley of the Kiss - The Love Legend Hidden in Guanajuato",
-    "published": "2026-11-29T11:06:41Z",
-    "views": 28,
-    "likes": 1,
-    "comments": 0,
-    "duration": "PT1M12S"
    }
   ],
-  "fetched": "2026-12-18T06:31:43"
+  "fetched": "2026-12-18T12:30:23"
  },
  "parts": {
-  "pending": 20,
-  "published_total": 58,
-  "published_today": 0,
+  "pending": 19,
+  "published_total": 59,
+  "published_today": 1,
   "per_day": 2,
-  "next": "The Real Pied Piper · parte 5/6",
+  "next": "The Real Pied Piper · parte 6/6",
   "recent": [
+   {
+    "title": "The Real Pied Piper · parte 5/6",
+    "when": "2026-12-18T12:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Real Pied Piper · parte 4/6",
     "when": "2026-12-17T18:30:03",
@@ -1182,12 +1188,6 @@
    {
     "title": "La Sayona · parte 6/6",
     "when": "2026-12-15T18:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "La Sayona · parte 5/6",
-    "when": "2026-12-14T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1257,13 +1257,6 @@
   }
  ],
  "log_tail": [
-  "06:21:31 INFO    Voz 24/43 (13.4s)",
-  "06:21:35 INFO    Voz 25/43 (17.0s)",
-  "06:21:38 INFO    Voz 26/43 (19.3s)",
-  "06:21:42 INFO    Voz 27/43 (17.6s)",
-  "06:21:45 INFO    Voz 28/43 (17.9s)",
-  "06:21:49 INFO    Voz 29/43 (18.8s)",
-  "06:21:52 INFO    Voz 30/43 (17.6s)",
   "06:21:54 INFO    Voz 31/43 (14.1s)",
   "06:21:58 INFO    Voz 32/43 (20.3s)",
   "06:22:02 INFO    Voz 33/43 (17.6s)",
@@ -1376,6 +1369,13 @@
   "06:30:51 INFO    Parte vertical 4/6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads' (337-462 s)",
   "06:31:10 INFO    Parte vertical 5/6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads' (462-578 s)",
   "06:31:27 INFO    Parte vertical 6/6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads' (578-683 s)",
-  "06:31:42 INFO    Partes listas: 6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads'"
+  "06:31:42 INFO    Partes listas: 6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads'",
+  "06:31:47 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "09:00:01 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
+  "10:00:01 INFO    Hoy ya hay un video 'long' exitoso; la corrida de respaldo no hace nada.",
+  "12:30:08 INFO    Video alojado en Zernio.",
+  "12:30:17 INFO    TikTok: publicado (post 6b257baff1e888deb642e8a4).",
+  "12:30:22 INFO    Instagram: publicado (post 6b257bb676b84772f4d0a403).",
+  "12:30:22 INFO    Parte publicada: The Real Pied Piper | Part 5/6: Where Did the Children Go (tiktok=ok, instagram=ok)"
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T18:30:17",
+ "generated_at": "2026-12-19T00:30:03",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -12,67 +12,30 @@
   "long": "martes y viernes 06:15 (respaldo 10:00)"
  },
  "today": {
-  "date": "2026-12-18",
-  "status": "ok",
-  "is_long_day": true,
-  "short": {
-   "status": "ok",
-   "title": "The Caiman Man of Plato - Colombia's Half Human River Legend",
-   "topic": "The Caiman Man of Plato",
-   "format": "short",
-   "duration": 71.6,
-   "elapsed_minutes": 3.9,
-   "images": 10,
-   "created": "2026-12-18T05:03:56",
-   "work": "C:\\Mythforge\\output\\work\\20261218_the-caiman-man-of-plato_short",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\The Caiman Man of Plato - Colombia's Half Human River Legend.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\The Caiman Man of Plato - Colombia's Half Human River Legend.json",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\The Caiman Man of Plato - Colombia's Half Human River Legend",
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok"
-  },
-  "long": {
-   "status": "ok",
-   "title": "Taniwha - The Water Guardians That Still Bend New Zealand Roads",
-   "topic": "Taniwha, guardians of the waters",
-   "format": "long",
-   "duration": 682.6,
-   "elapsed_minutes": 12.6,
-   "images": 43,
-   "created": "2026-12-18T06:27:37",
-   "work": "C:\\Mythforge\\output\\work\\20261218_taniwha-guardians-of-the-waters_long",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\Taniwha - The Water Guardians That Still Bend New Zealand Roads.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\Taniwha - The Water Guardians That Still Bend New Zealand Roads.json",
-   "thumbnail": "C:\\Mythforge\\output\\ready\\Taniwha - The Water Guardians That Still Bend New Zealand Roads.jpg",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\Taniwha - The Water Guardians That Still Bend New Zealand Roads",
-   "facebook": "ok"
-  }
+  "date": "2026-12-19",
+  "status": "pending",
+  "is_long_day": false,
+  "short": null,
+  "long": null
  },
  "next": [
   {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "format": "short",
    "title": "Yggdrasil and the nine worlds",
    "region": "Norse"
   },
   {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "format": "short",
    "title": "The Min Min lights",
    "region": "Australia"
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "format": "short",
    "title": "The Menehune",
    "region": "Hawaii"
-  },
-  {
-   "date": "2026-12-22",
-   "format": "short",
-   "title": "The Mary Celeste",
-   "region": "Atlantic"
   },
   {
    "date": "2026-12-22",
@@ -83,26 +46,32 @@
   {
    "date": "2026-12-23",
    "format": "short",
+   "title": "The Mary Celeste",
+   "region": "Atlantic"
+  },
+  {
+   "date": "2026-12-24",
+   "format": "short",
    "title": "Pandora's box was a jar",
    "region": "Greece"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "format": "short",
    "title": "Roanoke, the lost colony",
    "region": "USA"
   },
   {
    "date": "2026-12-25",
-   "format": "short",
-   "title": "The Devil's Footprints of Devon",
-   "region": "England"
-  },
-  {
-   "date": "2026-12-25",
    "format": "long",
    "title": "The nine levels of Mictlan",
    "region": "Mexico (Aztec)"
+  },
+  {
+   "date": "2026-12-26",
+   "format": "short",
+   "title": "The Devil's Footprints of Devon",
+   "region": "England"
   }
  ],
  "history": [
@@ -893,19 +862,19 @@
   }
  ],
  "quotas": {
-  "images_today": 53,
-  "cloudflare_neurons_estimate": 9880,
+  "images_today": 0,
+  "cloudflare_neurons_estimate": 0,
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 24,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 822.5,
+  "disk_free_gb": 822.4,
   "topics_pending_short": 173,
   "topics_pending_long": 208,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-18T18:30:17",
+  "last_heartbeat": "2026-12-19T00:30:03",
   "last_success": "2026-12-18T06:27:37",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -924,7 +893,7 @@
     "id": "5NUcG9eycww",
     "title": "Taniwha - The Water Guardians That Still Bend New Zealand Roads",
     "published": "2026-12-18T12:34:09Z",
-    "views": 19,
+    "views": 24,
     "likes": 2,
     "comments": 0,
     "duration": "PT11M23S"
@@ -1032,7 +1001,7 @@
     "id": "hShD-owjV5A",
     "title": "Jorogumo - The Japanese Spider That Becomes a Beautiful Woman",
     "published": "2026-12-09T11:14:58Z",
-    "views": 436,
+    "views": 437,
     "likes": 27,
     "comments": 0,
     "duration": "PT1M13S"
@@ -1077,7 +1046,7 @@
     "id": "0UQXjrU0lRw",
     "title": "Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It",
     "published": "2026-12-05T11:07:41Z",
-    "views": 29,
+    "views": 30,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M15S"
@@ -1146,12 +1115,12 @@
     "duration": "PT1M19S"
    }
   ],
-  "fetched": "2026-12-18T18:30:17"
+  "fetched": "2026-12-19T00:30:03"
  },
  "parts": {
   "pending": 19,
   "published_total": 59,
-  "published_today": 2,
+  "published_today": 0,
   "per_day": 2,
   "next": "The Real Pied Piper · parte 6/6",
   "recent": [
@@ -1261,126 +1230,5 @@
    "error": null
   }
  ],
- "log_tail": [
-  "06:22:10 INFO    Voz 36/43 (15.1s)",
-  "06:22:13 INFO    Voz 37/43 (13.9s)",
-  "06:22:15 INFO    Voz 38/43 (13.9s)",
-  "06:22:18 INFO    Voz 39/43 (12.8s)",
-  "06:22:21 INFO    Voz 40/43 (17.9s)",
-  "06:22:24 INFO    Voz 41/43 (15.0s)",
-  "06:22:27 INFO    Voz 42/43 (15.6s)",
-  "06:22:30 INFO    Voz 43/43 (12.3s)",
-  "06:22:30 INFO    Audio total: 682.6s",
-  "06:22:36 INFO    Imagen 1/43 lista",
-  "06:22:39 INFO    Imagen 2/43 lista",
-  "06:22:44 INFO    Imagen 3/43 lista",
-  "06:22:48 INFO    Imagen 4/43 lista",
-  "06:22:51 INFO    Imagen 5/43 lista",
-  "06:22:56 INFO    Imagen 6/43 lista",
-  "06:23:01 INFO    Imagen 7/43 lista",
-  "06:23:04 INFO    Imagen 8/43 lista",
-  "06:23:07 INFO    Imagen 9/43 lista",
-  "06:23:10 INFO    Imagen 10/43 lista",
-  "06:23:14 INFO    Imagen 11/43 lista",
-  "06:23:17 INFO    Imagen 12/43 lista",
-  "06:23:21 INFO    Imagen 13/43 lista",
-  "06:23:25 INFO    Imagen 14/43 lista",
-  "06:23:30 INFO    Imagen 15/43 lista",
-  "06:23:34 INFO    Imagen 16/43 lista",
-  "06:23:38 INFO    Imagen 17/43 lista",
-  "06:23:41 INFO    Imagen 18/43 lista",
-  "06:23:45 INFO    Imagen 19/43 lista",
-  "06:23:48 INFO    Imagen 20/43 lista",
-  "06:23:52 INFO    Imagen 21/43 lista",
-  "06:23:55 INFO    Imagen 22/43 lista",
-  "06:23:59 INFO    Imagen 23/43 lista",
-  "06:24:02 INFO    Imagen 24/43 lista",
-  "06:24:05 INFO    Imagen 25/43 lista",
-  "06:24:11 INFO    Imagen 26/43 lista",
-  "06:24:14 INFO    Imagen 27/43 lista",
-  "06:24:19 INFO    Imagen 28/43 lista",
-  "06:24:24 INFO    Imagen 29/43 lista",
-  "06:24:29 INFO    Imagen 30/43 lista",
-  "06:24:34 INFO    Imagen 31/43 lista",
-  "06:24:37 INFO    Imagen 32/43 lista",
-  "06:24:41 INFO    Imagen 33/43 lista",
-  "06:24:44 INFO    Imagen 34/43 lista",
-  "06:24:48 INFO    Imagen 35/43 lista",
-  "06:24:52 INFO    Imagen 36/43 lista",
-  "06:24:55 INFO    Imagen 37/43 lista",
-  "06:24:57 INFO    Imagen 38/43 lista",
-  "06:25:00 INFO    Imagen 39/43 lista",
-  "06:25:03 INFO    Imagen 40/43 lista",
-  "06:25:06 INFO    Imagen 41/43 lista",
-  "06:25:09 INFO    Imagen 42/43 lista",
-  "06:25:12 INFO    Imagen 43/43 lista",
-  "06:25:12 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
-  "06:25:22 INFO    Render escena 1/43 (16.9s)",
-  "06:25:33 INFO    Render escena 2/43 (15.0s)",
-  "06:25:38 INFO    Render escena 3/43 (15.0s)",
-  "06:25:47 INFO    Render escena 4/43 (16.1s)",
-  "06:25:55 INFO    Render escena 5/43 (15.8s)",
-  "06:25:57 INFO    Render escena 6/43 (13.7s)",
-  "06:25:59 INFO    Render escena 7/43 (14.5s)",
-  "06:26:01 INFO    Render escena 8/43 (19.0s)",
-  "06:26:03 INFO    Render escena 9/43 (17.1s)",
-  "06:26:05 INFO    Render escena 10/43 (14.1s)",
-  "06:26:07 INFO    Render escena 11/43 (16.8s)",
-  "06:26:09 INFO    Render escena 12/43 (15.7s)",
-  "06:26:10 INFO    Render escena 13/43 (14.2s)",
-  "06:26:12 INFO    Render escena 14/43 (17.3s)",
-  "06:26:15 INFO    Render escena 15/43 (14.0s)",
-  "06:26:16 INFO    Render escena 16/43 (15.2s)",
-  "06:26:18 INFO    Render escena 17/43 (15.2s)",
-  "06:26:20 INFO    Render escena 18/43 (14.6s)",
-  "06:26:22 INFO    Render escena 19/43 (14.0s)",
-  "06:26:24 INFO    Render escena 20/43 (13.4s)",
-  "06:26:25 INFO    Render escena 21/43 (12.9s)",
-  "06:26:27 INFO    Render escena 22/43 (16.8s)",
-  "06:26:29 INFO    Render escena 23/43 (18.6s)",
-  "06:26:31 INFO    Render escena 24/43 (13.8s)",
-  "06:26:33 INFO    Render escena 25/43 (17.4s)",
-  "06:26:35 INFO    Render escena 26/43 (19.6s)",
-  "06:26:38 INFO    Render escena 27/43 (17.9s)",
-  "06:26:40 INFO    Render escena 28/43 (18.3s)",
-  "06:26:42 INFO    Render escena 29/43 (19.2s)",
-  "06:26:44 INFO    Render escena 30/43 (17.9s)",
-  "06:26:46 INFO    Render escena 31/43 (14.5s)",
-  "06:26:48 INFO    Render escena 32/43 (20.6s)",
-  "06:26:50 INFO    Render escena 33/43 (18.0s)",
-  "06:26:53 INFO    Render escena 34/43 (14.7s)",
-  "06:26:55 INFO    Render escena 35/43 (15.5s)",
-  "06:26:56 INFO    Render escena 36/43 (15.4s)",
-  "06:26:58 INFO    Render escena 37/43 (14.2s)",
-  "06:27:00 INFO    Render escena 38/43 (14.2s)",
-  "06:27:02 INFO    Render escena 39/43 (13.1s)",
-  "06:27:03 INFO    Render escena 40/43 (18.3s)",
-  "06:27:05 INFO    Render escena 41/43 (15.3s)",
-  "06:27:07 INFO    Render escena 42/43 (16.0s)",
-  "06:27:09 INFO    Render escena 43/43 (12.7s)",
-  "06:27:28 INFO    Video armado: output.mp4 (52.7 MB)",
-  "06:27:28 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\Taniwha - The Water Guardians That Still Bend New Zealand Roads",
-  "06:27:37 INFO    Facebook: publicado (3114809062023072).",
-  "06:27:37 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Taniwha - The Water Guardians That Still Bend New Zealand Roads' (long, 682.6s). G:\\Mi unidad\\MythForge\\publicar\\Taniwha - The Water Guardians That Still Bend New Zealand Roads",
-  "06:27:42 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "06:30:02 INFO    Parte vertical 1/6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads' (0-107 s)",
-  "06:30:18 INFO    Parte vertical 2/6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads' (107-221 s)",
-  "06:30:35 INFO    Parte vertical 3/6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads' (221-337 s)",
-  "06:30:51 INFO    Parte vertical 4/6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads' (337-462 s)",
-  "06:31:10 INFO    Parte vertical 5/6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads' (462-578 s)",
-  "06:31:27 INFO    Parte vertical 6/6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads' (578-683 s)",
-  "06:31:42 INFO    Partes listas: 6 de 'Taniwha - The Water Guardians That Still Bend New Zealand Roads'",
-  "06:31:47 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "09:00:01 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
-  "10:00:01 INFO    Hoy ya hay un video 'long' exitoso; la corrida de respaldo no hace nada.",
-  "12:30:08 INFO    Video alojado en Zernio.",
-  "12:30:17 INFO    TikTok: publicado (post 6b257baff1e888deb642e8a4).",
-  "12:30:22 INFO    Instagram: publicado (post 6b257bb676b84772f4d0a403).",
-  "12:30:22 INFO    Parte publicada: The Real Pied Piper | Part 5/6: Where Did the Children Go (tiktok=ok, instagram=ok)",
-  "12:30:27 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "18:30:08 INFO    Video alojado en Zernio.",
-  "18:30:10 WARNING TikTok no se publicó: creator-info falló (403): {\"error\":\"TikTok access token is invalid or expired. Please reconnect your TikTok account.\",\"type\":\"permission_error\",\"code\":\"reconnect_required\"}",
-  "18:30:15 INFO    Instagram: publicado (post 6b25d00e3cf882b4775ed24e).",
-  "18:30:15 INFO    Parte publicada: The Real Pied Piper | Part 6/6: The Song That Never Ends (tiktok=error, instagram=ok)"
- ]
+ "log_tail": []
 }

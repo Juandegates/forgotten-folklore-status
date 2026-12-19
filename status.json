@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T12:30:23",
+ "generated_at": "2026-12-18T18:30:17",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -898,14 +898,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 24,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 824.2,
+  "disk_free_gb": 822.5,
   "topics_pending_short": 173,
   "topics_pending_long": 208,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-18T12:30:23",
+  "last_heartbeat": "2026-12-18T18:30:17",
   "last_success": "2026-12-18T06:27:37",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -924,8 +924,8 @@
     "id": "5NUcG9eycww",
     "title": "Taniwha - The Water Guardians That Still Bend New Zealand Roads",
     "published": "2026-12-18T12:34:09Z",
-    "views": 7,
-    "likes": 1,
+    "views": 19,
+    "likes": 2,
     "comments": 0,
     "duration": "PT11M23S"
    },
@@ -969,7 +969,7 @@
     "id": "EvR7vwc2n_4",
     "title": "The Caleuche - Chile's Ghost Ship That Sails With the Drowned",
     "published": "2026-12-15T11:17:02Z",
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M9S"
@@ -1095,8 +1095,8 @@
     "id": "Zwr2Y2X9T2o",
     "title": "Rusalka - The Drowned Maidens Who Haunt Slavic Rivers",
     "published": "2026-12-04T11:13:19Z",
-    "views": 257,
-    "likes": 12,
+    "views": 258,
+    "likes": 13,
     "comments": 0,
     "duration": "PT1M9S"
    },
@@ -1146,12 +1146,12 @@
     "duration": "PT1M19S"
    }
   ],
-  "fetched": "2026-12-18T12:30:23"
+  "fetched": "2026-12-18T18:30:17"
  },
  "parts": {
   "pending": 19,
   "published_total": 59,
-  "published_today": 1,
+  "published_today": 2,
   "per_day": 2,
   "next": "The Real Pied Piper · parte 6/6",
   "recent": [
@@ -1192,7 +1192,12 @@
     "instagram": "ok"
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "title": "The Real Pied Piper · parte 6",
+    "message": "creator-info falló (403): {\"error\":\"TikTok access token is invalid or expired. Please reconnect your TikTok account.\",\"type\":\"permission_error\",\"code\":\"reconnect_required\"}"
+   }
+  ]
  },
  "promos": [
   {
@@ -1257,11 +1262,6 @@
   }
  ],
  "log_tail": [
-  "06:21:54 INFO    Voz 31/43 (14.1s)",
-  "06:21:58 INFO    Voz 32/43 (20.3s)",
-  "06:22:02 INFO    Voz 33/43 (17.6s)",
-  "06:22:04 INFO    Voz 34/43 (14.3s)",
-  "06:22:07 INFO    Voz 35/43 (15.2s)",
   "06:22:10 INFO    Voz 36/43 (15.1s)",
   "06:22:13 INFO    Voz 37/43 (13.9s)",
   "06:22:15 INFO    Voz 38/43 (13.9s)",
@@ -1376,6 +1376,11 @@
   "12:30:08 INFO    Video alojado en Zernio.",
   "12:30:17 INFO    TikTok: publicado (post 6b257baff1e888deb642e8a4).",
   "12:30:22 INFO    Instagram: publicado (post 6b257bb676b84772f4d0a403).",
-  "12:30:22 INFO    Parte publicada: The Real Pied Piper | Part 5/6: Where Did the Children Go (tiktok=ok, instagram=ok)"
+  "12:30:22 INFO    Parte publicada: The Real Pied Piper | Part 5/6: Where Did the Children Go (tiktok=ok, instagram=ok)",
+  "12:30:27 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:08 INFO    Video alojado en Zernio.",
+  "18:30:10 WARNING TikTok no se publicó: creator-info falló (403): {\"error\":\"TikTok access token is invalid or expired. Please reconnect your TikTok account.\",\"type\":\"permission_error\",\"code\":\"reconnect_required\"}",
+  "18:30:15 INFO    Instagram: publicado (post 6b25d00e3cf882b4775ed24e).",
+  "18:30:15 INFO    Parte publicada: The Real Pied Piper | Part 6/6: The Song That Never Ends (tiktok=error, instagram=ok)"
  ]
 }

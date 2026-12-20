@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T00:30:03",
+ "generated_at": "2026-12-20T05:03:47",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -13,23 +13,39 @@
  },
  "today": {
   "date": "2026-12-20",
-  "status": "pending",
+  "status": "ok",
   "is_long_day": false,
-  "short": null,
+  "short": {
+   "status": "ok",
+   "title": "The Min Min Lights - The Outback Glow That Follows Cars",
+   "topic": "The Min Min lights",
+   "format": "short",
+   "duration": 70.3,
+   "elapsed_minutes": 3.7,
+   "images": 10,
+   "created": "2026-12-20T05:03:46",
+   "work": "C:\\Mythforge\\output\\work\\20261220_the-min-min-lights_short",
+   "ready_mp4": "C:\\Mythforge\\output\\ready\\The Min Min Lights - The Outback Glow That Follows Cars.mp4",
+   "meta": "C:\\Mythforge\\output\\ready\\The Min Min Lights - The Outback Glow That Follows Cars.json",
+   "published": "G:\\Mi unidad\\MythForge\\publicar\\The Min Min Lights - The Outback Glow That Follows Cars",
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok"
+  },
   "long": null
  },
  "next": [
   {
    "date": "2026-12-21",
    "format": "short",
-   "title": "The Min Min lights",
-   "region": "Australia"
+   "title": "The Menehune",
+   "region": "Hawaii"
   },
   {
    "date": "2026-12-22",
    "format": "short",
-   "title": "The Menehune",
-   "region": "Hawaii"
+   "title": "The Mary Celeste",
+   "region": "Atlantic"
   },
   {
    "date": "2026-12-22",
@@ -40,20 +56,20 @@
   {
    "date": "2026-12-23",
    "format": "short",
-   "title": "The Mary Celeste",
-   "region": "Atlantic"
-  },
-  {
-   "date": "2026-12-24",
-   "format": "short",
    "title": "Pandora's box was a jar",
    "region": "Greece"
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "format": "short",
    "title": "Roanoke, the lost colony",
    "region": "USA"
+  },
+  {
+   "date": "2026-12-25",
+   "format": "short",
+   "title": "The Devil's Footprints of Devon",
+   "region": "England"
   },
   {
    "date": "2026-12-25",
@@ -64,35 +80,17 @@
   {
    "date": "2026-12-26",
    "format": "short",
-   "title": "The Devil's Footprints of Devon",
-   "region": "England"
+   "title": "Rakshasa",
+   "region": "India"
   },
   {
    "date": "2026-12-27",
    "format": "short",
-   "title": "Rakshasa",
-   "region": "India"
+   "title": "The Voynich manuscript",
+   "region": "Europe"
   }
  ],
  "history": [
-  {
-   "created": "2026-11-23T05:06:20",
-   "format": "short",
-   "title": "Urashima Taro - The Fisherman Who Lost 300 Years Under the Sea",
-   "topic": "Urashima Taro",
-   "status": "ok",
-   "duration": 73.0,
-   "elapsed_minutes": 6.3,
-   "published": true,
-   "images": 10,
-   "error": null,
-   "tiktok": "ok",
-   "tiktok_error": null,
-   "instagram": "ok",
-   "instagram_error": null,
-   "facebook": "ok",
-   "facebook_error": null
-  },
   {
    "created": "2026-11-24T05:05:08",
    "format": "short",
@@ -794,6 +792,24 @@
    "instagram_error": null,
    "facebook": "ok",
    "facebook_error": null
+  },
+  {
+   "created": "2026-12-20T05:03:46",
+   "format": "short",
+   "title": "The Min Min Lights - The Outback Glow That Follows Cars",
+   "topic": "The Min Min lights",
+   "status": "ok",
+   "duration": 70.3,
+   "elapsed_minutes": 3.7,
+   "published": true,
+   "images": 10,
+   "error": null,
+   "tiktok": "ok",
+   "tiktok_error": null,
+   "instagram": "ok",
+   "instagram_error": null,
+   "facebook": "ok",
+   "facebook_error": null
   }
  ],
  "errors": [
@@ -862,20 +878,20 @@
   }
  ],
  "quotas": {
-  "images_today": 0,
-  "cloudflare_neurons_estimate": 0,
+  "images_today": 10,
+  "cloudflare_neurons_estimate": 3000,
   "cloudflare_neurons_limit": 10000,
-  "zapier_tasks_month_estimate": 25,
+  "zapier_tasks_month_estimate": 26,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 824.6,
-  "topics_pending_short": 172,
+  "disk_free_gb": 823.5,
+  "topics_pending_short": 171,
   "topics_pending_long": 208,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-20T00:30:03",
-  "last_success": "2026-12-19T05:04:25",
+  "last_heartbeat": "2026-12-20T05:03:47",
+  "last_success": "2026-12-20T05:03:46",
   "last_error": {
    "when": "2026-12-08T10:00:02",
    "error": "Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
@@ -893,7 +909,7 @@
     "id": "Q4JQ1ZiRBHc",
     "title": "Yggdrasil - The Norse World Tree a Dragon Is Slowly Eating",
     "published": "2026-12-19T11:10:10Z",
-    "views": 86,
+    "views": 92,
     "likes": 6,
     "comments": 0,
     "duration": "PT1M16S"
@@ -1028,7 +1044,7 @@
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 75,
+    "views": 76,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1115,7 +1131,7 @@
     "duration": "PT1M7S"
    }
   ],
-  "fetched": "2026-12-20T00:30:03"
+  "fetched": "2026-12-20T05:03:47"
  },
  "parts": {
   "pending": 17,
@@ -1225,5 +1241,54 @@
    "error": null
   }
  ],
- "log_tail": []
+ "log_tail": [
+  "00:30:06 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "05:00:01 INFO    === MythForge run: formato=short proveedores=config ===",
+  "05:00:01 INFO    Tema: The Min Min lights (Australia) [short]",
+  "05:00:01 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
+  "05:00:36 INFO    Cerebro (claude_code): generando revisión de calidad...",
+  "05:01:01 INFO    QA encontró 4 punto(s): Scene one states the light following the car as fact. Added 'travelers say' so it is framed as folklore.; Scene five's claim about older Aboriginal stories was given without attribution. Added 'According to many accounts' to frame it honestly.; Scene eight's image prompt showed an empty driver seat, which does not match the narration about a driver's cabin. Changed it to a silhouetted driver's hands on the wheel, with no real person shown.; Scene six reads like a historical claim. Reworded to 'Old drovers' tales' to keep it in folklore framing.",
+  "05:01:01 INFO    QA aplicó correcciones al guion.",
+  "05:01:01 INFO    Guion listo: 'The Min Min Lights - The Outback Glow That Follows Cars' — 10 escenas, 161 palabras.",
+  "05:01:22 INFO    Cargando Kokoro (la primera vez descarga el modelo, ~330 MB)...",
+  "05:01:28 INFO    Voz 1/10 (7.7s)",
+  "05:01:29 INFO    Voz 2/10 (5.9s)",
+  "05:01:31 INFO    Voz 3/10 (5.8s)",
+  "05:01:32 INFO    Voz 4/10 (5.2s)",
+  "05:01:33 INFO    Voz 5/10 (8.7s)",
+  "05:01:34 INFO    Voz 6/10 (5.6s)",
+  "05:01:36 INFO    Voz 7/10 (7.0s)",
+  "05:01:37 INFO    Voz 8/10 (6.1s)",
+  "05:01:38 INFO    Voz 9/10 (8.9s)",
+  "05:01:40 INFO    Voz 10/10 (5.9s)",
+  "05:01:40 INFO    Audio total: 70.3s",
+  "05:01:43 INFO    Imagen 1/10 lista",
+  "05:01:46 INFO    Imagen 2/10 lista",
+  "05:01:49 INFO    Imagen 3/10 lista",
+  "05:01:52 INFO    Imagen 4/10 lista",
+  "05:01:55 INFO    Imagen 5/10 lista",
+  "05:01:59 INFO    Imagen 6/10 lista",
+  "05:02:04 INFO    Imagen 7/10 lista",
+  "05:02:08 INFO    Imagen 8/10 lista",
+  "05:02:13 INFO    Imagen 9/10 lista",
+  "05:02:17 INFO    Imagen 10/10 lista",
+  "05:02:17 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
+  "05:02:17 INFO    Render escena 1/10 (8.0s)",
+  "05:02:19 INFO    Render escena 2/10 (6.3s)",
+  "05:02:20 INFO    Render escena 3/10 (6.1s)",
+  "05:02:20 INFO    Render escena 4/10 (5.5s)",
+  "05:02:21 INFO    Render escena 5/10 (9.0s)",
+  "05:02:22 INFO    Render escena 6/10 (6.0s)",
+  "05:02:23 INFO    Render escena 7/10 (7.3s)",
+  "05:02:24 INFO    Render escena 8/10 (6.4s)",
+  "05:02:25 INFO    Render escena 9/10 (9.3s)",
+  "05:02:26 INFO    Render escena 10/10 (6.2s)",
+  "05:02:34 INFO    Video armado: output.mp4 (10.1 MB)",
+  "05:02:35 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\The Min Min Lights - The Outback Glow That Follows Cars",
+  "05:02:38 INFO    Video alojado en Zernio.",
+  "05:02:44 INFO    TikTok: publicado (post 6b27b5cfa2b9a956c9e87643).",
+  "05:02:49 INFO    Instagram: publicado (post 6b27b5d3849c690f6a33a2d1).",
+  "05:03:46 INFO    Facebook: publicado (2711763889274559).",
+  "05:03:46 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Min Min Lights - The Outback Glow That Follows Cars' (short, 70.3s). G:\\Mi unidad\\MythForge\\publicar\\The Min Min Lights - The Outback Glow That Follows Cars"
+ ]
 }

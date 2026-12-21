@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T00:30:03",
+ "generated_at": "2026-12-21T05:03:49",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -13,17 +13,33 @@
  },
  "today": {
   "date": "2026-12-21",
-  "status": "pending",
+  "status": "ok",
   "is_long_day": false,
-  "short": null,
+  "short": {
+   "status": "ok",
+   "title": "The Menehune - Tiny Builders Who Made a Fishpond in One Night",
+   "topic": "The Menehune",
+   "format": "short",
+   "duration": 71.5,
+   "elapsed_minutes": 3.8,
+   "images": 10,
+   "created": "2026-12-21T05:03:48",
+   "work": "C:\\Mythforge\\output\\work\\20261221_the-menehune_short",
+   "ready_mp4": "C:\\Mythforge\\output\\ready\\The Menehune - Tiny Builders Who Made a Fishpond in One Night.mp4",
+   "meta": "C:\\Mythforge\\output\\ready\\The Menehune - Tiny Builders Who Made a Fishpond in One Night.json",
+   "published": "G:\\Mi unidad\\MythForge\\publicar\\The Menehune - Tiny Builders Who Made a Fishpond in One Night",
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok"
+  },
   "long": null
  },
  "next": [
   {
    "date": "2026-12-22",
    "format": "short",
-   "title": "The Menehune",
-   "region": "Hawaii"
+   "title": "The Mary Celeste",
+   "region": "Atlantic"
   },
   {
    "date": "2026-12-22",
@@ -34,20 +50,20 @@
   {
    "date": "2026-12-23",
    "format": "short",
-   "title": "The Mary Celeste",
-   "region": "Atlantic"
-  },
-  {
-   "date": "2026-12-24",
-   "format": "short",
    "title": "Pandora's box was a jar",
    "region": "Greece"
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "format": "short",
    "title": "Roanoke, the lost colony",
    "region": "USA"
+  },
+  {
+   "date": "2026-12-25",
+   "format": "short",
+   "title": "The Devil's Footprints of Devon",
+   "region": "England"
   },
   {
    "date": "2026-12-25",
@@ -58,41 +74,23 @@
   {
    "date": "2026-12-26",
    "format": "short",
-   "title": "The Devil's Footprints of Devon",
-   "region": "England"
-  },
-  {
-   "date": "2026-12-27",
-   "format": "short",
    "title": "Rakshasa",
    "region": "India"
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-27",
    "format": "short",
    "title": "The Voynich manuscript",
    "region": "Europe"
+  },
+  {
+   "date": "2026-12-28",
+   "format": "short",
+   "title": "La Llorona",
+   "region": "Mexico"
   }
  ],
  "history": [
-  {
-   "created": "2026-11-24T05:05:08",
-   "format": "short",
-   "title": "The Huldra - The Forest Woman With a Cow's Tail and a Hollow Back",
-   "topic": "The Huldra",
-   "status": "ok",
-   "duration": 65.9,
-   "elapsed_minutes": 5.1,
-   "published": true,
-   "images": 10,
-   "error": null,
-   "tiktok": "ok",
-   "tiktok_error": null,
-   "instagram": "ok",
-   "instagram_error": null,
-   "facebook": "ok",
-   "facebook_error": null
-  },
   {
    "created": "2026-11-24T06:31:09",
    "format": "long",
@@ -794,6 +792,24 @@
    "instagram_error": null,
    "facebook": "ok",
    "facebook_error": null
+  },
+  {
+   "created": "2026-12-21T05:03:48",
+   "format": "short",
+   "title": "The Menehune - Tiny Builders Who Made a Fishpond in One Night",
+   "topic": "The Menehune",
+   "status": "ok",
+   "duration": 71.5,
+   "elapsed_minutes": 3.8,
+   "published": true,
+   "images": 10,
+   "error": null,
+   "tiktok": "ok",
+   "tiktok_error": null,
+   "instagram": "ok",
+   "instagram_error": null,
+   "facebook": "ok",
+   "facebook_error": null
   }
  ],
  "errors": [
@@ -862,20 +878,20 @@
   }
  ],
  "quotas": {
-  "images_today": 0,
-  "cloudflare_neurons_estimate": 0,
+  "images_today": 10,
+  "cloudflare_neurons_estimate": 3000,
   "cloudflare_neurons_limit": 10000,
-  "zapier_tasks_month_estimate": 26,
+  "zapier_tasks_month_estimate": 27,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 819.8,
-  "topics_pending_short": 171,
+  "disk_free_gb": 821.5,
+  "topics_pending_short": 170,
   "topics_pending_long": 208,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-21T00:30:03",
-  "last_success": "2026-12-20T05:03:46",
+  "last_heartbeat": "2026-12-21T05:03:49",
+  "last_success": "2026-12-21T05:03:48",
   "last_error": {
    "when": "2026-12-08T10:00:02",
    "error": "Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
@@ -902,7 +918,7 @@
     "id": "Q4JQ1ZiRBHc",
     "title": "Yggdrasil - The Norse World Tree a Dragon Is Slowly Eating",
     "published": "2026-12-19T11:10:10Z",
-    "views": 112,
+    "views": 116,
     "likes": 6,
     "comments": 0,
     "duration": "PT1M16S"
@@ -1028,7 +1044,7 @@
     "id": "QIZexERt_Sw",
     "title": "The Real Pied Piper - What Happened to Hamelin's 130 Lost Children",
     "published": "2026-12-08T18:58:27Z",
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "duration": "PT12M7S"
@@ -1037,7 +1053,7 @@
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 77,
+    "views": 82,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1109,13 +1125,13 @@
     "id": "OLwA0V4J9FY",
     "title": "The Roc - The Giant Bird That Carried Elephants Over the Sea",
     "published": "2026-12-01T12:39:09Z",
-    "views": 106,
+    "views": 107,
     "likes": 1,
     "comments": 0,
     "duration": "PT11M20S"
    }
   ],
-  "fetched": "2026-12-21T00:30:03"
+  "fetched": "2026-12-21T05:03:49"
  },
  "parts": {
   "pending": 15,
@@ -1225,5 +1241,54 @@
    "error": null
   }
  ],
- "log_tail": []
+ "log_tail": [
+  "00:30:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "05:00:01 INFO    === MythForge run: formato=short proveedores=config ===",
+  "05:00:01 INFO    Tema: The Menehune (Hawaii) [short]",
+  "05:00:01 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
+  "05:00:38 INFO    Cerebro (claude_code): generando revisión de calidad...",
+  "05:01:02 INFO    QA encontró 4 punto(s): Honesty: hook_text 'NO HUMAN HANDS BUILT THIS WALL' states the legend as fact. Changed it to 'LEGEND SAYS NO HUMAN HANDS BUILT THIS'.; Consistency: scene five narration says 'thousands of small hands' but the image prompt shows 'dozens' of Menehune. Both now say hundreds.; Image consistency: scene three shows the Menehune only as glowing eyes. Added their standard description so the character looks the same across scenes.; Clarity: scene nine now says 'the word manahune' so text-to-speech and viewers read it as a word, not a name.",
+  "05:01:02 INFO    QA aplicó correcciones al guion.",
+  "05:01:02 INFO    Guion listo: 'The Menehune - Tiny Builders Who Made a Fishpond in One Night' — 10 escenas, 157 palabras.",
+  "05:01:25 INFO    Cargando Kokoro (la primera vez descarga el modelo, ~330 MB)...",
+  "05:01:30 INFO    Voz 1/10 (6.6s)",
+  "05:01:32 INFO    Voz 2/10 (7.1s)",
+  "05:01:33 INFO    Voz 3/10 (6.4s)",
+  "05:01:34 INFO    Voz 4/10 (6.3s)",
+  "05:01:35 INFO    Voz 5/10 (6.1s)",
+  "05:01:37 INFO    Voz 6/10 (6.1s)",
+  "05:01:38 INFO    Voz 7/10 (5.9s)",
+  "05:01:39 INFO    Voz 8/10 (6.7s)",
+  "05:01:41 INFO    Voz 9/10 (10.3s)",
+  "05:01:43 INFO    Voz 10/10 (6.4s)",
+  "05:01:43 INFO    Audio total: 71.5s",
+  "05:01:47 INFO    Imagen 1/10 lista",
+  "05:01:52 INFO    Imagen 2/10 lista",
+  "05:01:56 INFO    Imagen 3/10 lista",
+  "05:01:59 INFO    Imagen 4/10 lista",
+  "05:02:04 INFO    Imagen 5/10 lista",
+  "05:02:07 INFO    Imagen 6/10 lista",
+  "05:02:11 INFO    Imagen 7/10 lista",
+  "05:02:15 INFO    Imagen 8/10 lista",
+  "05:02:18 INFO    Imagen 9/10 lista",
+  "05:02:23 INFO    Imagen 10/10 lista",
+  "05:02:23 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
+  "05:02:24 INFO    Render escena 1/10 (7.0s)",
+  "05:02:26 INFO    Render escena 2/10 (7.5s)",
+  "05:02:27 INFO    Render escena 3/10 (6.7s)",
+  "05:02:27 INFO    Render escena 4/10 (6.7s)",
+  "05:02:28 INFO    Render escena 5/10 (6.4s)",
+  "05:02:29 INFO    Render escena 6/10 (6.5s)",
+  "05:02:30 INFO    Render escena 7/10 (6.2s)",
+  "05:02:31 INFO    Render escena 8/10 (7.0s)",
+  "05:02:32 INFO    Render escena 9/10 (10.6s)",
+  "05:02:33 INFO    Render escena 10/10 (6.8s)",
+  "05:02:42 INFO    Video armado: output.mp4 (12.4 MB)",
+  "05:02:43 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\The Menehune - Tiny Builders Who Made a Fishpond in One Night",
+  "05:02:47 INFO    Video alojado en Zernio.",
+  "05:02:53 INFO    TikTok: publicado (post 6b290758f0e4aac2c44c3c68).",
+  "05:02:57 INFO    Instagram: publicado (post 6b29075cf0e4aac2c44c3c7c).",
+  "05:03:48 INFO    Facebook: publicado (1171103915629908).",
+  "05:03:48 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Menehune - Tiny Builders Who Made a Fishpond in One Night' (short, 71.5s). G:\\Mi unidad\\MythForge\\publicar\\The Menehune - Tiny Builders Who Made a Fishpond in One Night"
+ ]
 }

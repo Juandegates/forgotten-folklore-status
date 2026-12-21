@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T12:30:27",
+ "generated_at": "2026-12-20T18:30:26",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 26,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 822.5,
+  "disk_free_gb": 823.1,
   "topics_pending_short": 171,
   "topics_pending_long": 208,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-20T12:30:27",
+  "last_heartbeat": "2026-12-20T18:30:26",
   "last_success": "2026-12-20T05:03:46",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -909,7 +909,7 @@
     "id": "Smdni_TyaEg",
     "title": "The Min Min Lights - The Outback Glow That Follows Cars",
     "published": "2026-12-20T11:16:02Z",
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -918,7 +918,7 @@
     "id": "Q4JQ1ZiRBHc",
     "title": "Yggdrasil - The Norse World Tree a Dragon Is Slowly Eating",
     "published": "2026-12-19T11:10:10Z",
-    "views": 108,
+    "views": 112,
     "likes": 6,
     "comments": 0,
     "duration": "PT1M16S"
@@ -1071,7 +1071,7 @@
     "id": "kqE8bsabtkM",
     "title": "Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
     "published": "2026-12-06T11:08:17Z",
-    "views": 32,
+    "views": 33,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -1098,7 +1098,7 @@
     "id": "Zwr2Y2X9T2o",
     "title": "Rusalka - The Drowned Maidens Who Haunt Slavic Rivers",
     "published": "2026-12-04T11:13:19Z",
-    "views": 259,
+    "views": 260,
     "likes": 13,
     "comments": 0,
     "duration": "PT1M9S"
@@ -1131,15 +1131,21 @@
     "duration": "PT11M20S"
    }
   ],
-  "fetched": "2026-12-20T12:30:27"
+  "fetched": "2026-12-20T18:30:26"
  },
  "parts": {
-  "pending": 16,
-  "published_total": 62,
-  "published_today": 1,
+  "pending": 15,
+  "published_total": 63,
+  "published_today": 2,
   "per_day": 2,
-  "next": "The Manananggal · parte 3/6",
+  "next": "The Manananggal · parte 4/6",
   "recent": [
+   {
+    "title": "The Manananggal · parte 3/6",
+    "when": "2026-12-20T18:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Manananggal · parte 2/6",
     "when": "2026-12-20T12:30:03",
@@ -1167,12 +1173,6 @@
    {
     "title": "The Real Pied Piper · parte 4/6",
     "when": "2026-12-17T18:30:03",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Real Pied Piper · parte 3/6",
-    "when": "2026-12-17T12:30:03",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1296,6 +1296,11 @@
   "12:30:08 INFO    Video alojado en Zernio.",
   "12:30:19 INFO    TikTok: publicado (post 6b281eb0f2dba7afddd3fa24).",
   "12:30:26 INFO    Instagram: publicado (post 6b281eb80c204957944074e8).",
-  "12:30:26 INFO    Parte publicada: The Manananggal | Part 2/6: Islands of Spirits and Priests (tiktok=ok, instagram=ok)"
+  "12:30:26 INFO    Parte publicada: The Manananggal | Part 2/6: Islands of Spirits and Priests (tiktok=ok, instagram=ok)",
+  "12:30:30 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:07 INFO    Video alojado en Zernio.",
+  "18:30:21 INFO    TikTok: publicado (post 6b2873146655e9591a8f781e).",
+  "18:30:25 INFO    Instagram: publicado (post 6b287318d2054a8d9b75ad00).",
+  "18:30:25 INFO    Parte publicada: The Manananggal | Part 3/6: The Woman Who Lives Twice (tiktok=ok, instagram=ok)"
  ]
 }

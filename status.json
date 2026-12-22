@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T00:30:04",
+ "generated_at": "2026-12-22T05:04:07",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -13,29 +13,45 @@
  },
  "today": {
   "date": "2026-12-22",
-  "status": "pending",
+  "status": "partial",
   "is_long_day": true,
-  "short": null,
+  "short": {
+   "status": "ok",
+   "title": "The Mary Celeste - The Ship Found Sailing With No One Aboard",
+   "topic": "The Mary Celeste",
+   "format": "short",
+   "duration": 72.0,
+   "elapsed_minutes": 4.1,
+   "images": 10,
+   "created": "2026-12-22T05:04:06",
+   "work": "C:\\Mythforge\\output\\work\\20261222_the-mary-celeste_short",
+   "ready_mp4": "C:\\Mythforge\\output\\ready\\The Mary Celeste - The Ship Found Sailing With No One Aboard.mp4",
+   "meta": "C:\\Mythforge\\output\\ready\\The Mary Celeste - The Ship Found Sailing With No One Aboard.json",
+   "published": "G:\\Mi unidad\\MythForge\\publicar\\The Mary Celeste - The Ship Found Sailing With No One Aboard",
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok"
+  },
   "long": null
  },
  "next": [
   {
    "date": "2026-12-23",
    "format": "short",
-   "title": "The Mary Celeste",
-   "region": "Atlantic"
-  },
-  {
-   "date": "2026-12-24",
-   "format": "short",
    "title": "Pandora's box was a jar",
    "region": "Greece"
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "format": "short",
    "title": "Roanoke, the lost colony",
    "region": "USA"
+  },
+  {
+   "date": "2026-12-25",
+   "format": "short",
+   "title": "The Devil's Footprints of Devon",
+   "region": "England"
   },
   {
    "date": "2026-12-25",
@@ -46,26 +62,26 @@
   {
    "date": "2026-12-26",
    "format": "short",
-   "title": "The Devil's Footprints of Devon",
-   "region": "England"
-  },
-  {
-   "date": "2026-12-27",
-   "format": "short",
    "title": "Rakshasa",
    "region": "India"
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-27",
    "format": "short",
    "title": "The Voynich manuscript",
    "region": "Europe"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-28",
    "format": "short",
    "title": "La Llorona",
    "region": "Mexico"
+  },
+  {
+   "date": "2026-12-29",
+   "format": "short",
+   "title": "The Pontianak",
+   "region": "Malaysia / Indonesia"
   },
   {
    "date": "2026-12-29",
@@ -75,24 +91,6 @@
   }
  ],
  "history": [
-  {
-   "created": "2026-11-24T06:31:09",
-   "format": "long",
-   "title": "The Puca - Ireland's Golden-Eyed Horse That Never Brings You Back the Same",
-   "topic": "The Puca",
-   "status": "ok",
-   "duration": 658.3,
-   "elapsed_minutes": 16.1,
-   "published": true,
-   "images": 43,
-   "error": null,
-   "tiktok": null,
-   "tiktok_error": null,
-   "instagram": null,
-   "instagram_error": null,
-   "facebook": "ok",
-   "facebook_error": null
-  },
   {
    "created": "2026-11-25T05:04:55",
    "format": "short",
@@ -794,6 +792,24 @@
    "instagram_error": null,
    "facebook": "ok",
    "facebook_error": null
+  },
+  {
+   "created": "2026-12-22T05:04:06",
+   "format": "short",
+   "title": "The Mary Celeste - The Ship Found Sailing With No One Aboard",
+   "topic": "The Mary Celeste",
+   "status": "ok",
+   "duration": 72.0,
+   "elapsed_minutes": 4.1,
+   "published": true,
+   "images": 10,
+   "error": null,
+   "tiktok": "ok",
+   "tiktok_error": null,
+   "instagram": "ok",
+   "instagram_error": null,
+   "facebook": "ok",
+   "facebook_error": null
   }
  ],
  "errors": [
@@ -862,20 +878,20 @@
   }
  ],
  "quotas": {
-  "images_today": 0,
-  "cloudflare_neurons_estimate": 0,
+  "images_today": 10,
+  "cloudflare_neurons_estimate": 3000,
   "cloudflare_neurons_limit": 10000,
-  "zapier_tasks_month_estimate": 27,
+  "zapier_tasks_month_estimate": 28,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 828.7,
-  "topics_pending_short": 170,
+  "disk_free_gb": 827.1,
+  "topics_pending_short": 169,
   "topics_pending_long": 208,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-22T00:30:05",
-  "last_success": "2026-12-21T05:03:48",
+  "last_heartbeat": "2026-12-22T05:04:07",
+  "last_success": "2026-12-22T05:04:06",
   "last_error": {
    "when": "2026-12-08T10:00:02",
    "error": "Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
@@ -886,14 +902,14 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 29,
-  "views": 7885,
+  "views": 7919,
   "video_count": 64,
   "videos": [
    {
     "id": "RshSCPlo4GY",
     "title": "The Menehune - Tiny Builders Who Made a Fishpond in One Night",
     "published": "2026-12-21T11:04:40Z",
-    "views": 22,
+    "views": 23,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M12S"
@@ -911,7 +927,7 @@
     "id": "Q4JQ1ZiRBHc",
     "title": "Yggdrasil - The Norse World Tree a Dragon Is Slowly Eating",
     "published": "2026-12-19T11:10:10Z",
-    "views": 119,
+    "views": 120,
     "likes": 6,
     "comments": 0,
     "duration": "PT1M16S"
@@ -1046,7 +1062,7 @@
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 87,
+    "views": 88,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1115,7 +1131,7 @@
     "duration": "PT1M8S"
    }
   ],
-  "fetched": "2026-12-22T00:30:04"
+  "fetched": "2026-12-22T05:04:07"
  },
  "parts": {
   "pending": 13,
@@ -1225,5 +1241,54 @@
    "error": null
   }
  ],
- "log_tail": []
+ "log_tail": [
+  "00:30:10 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "05:00:02 INFO    === MythForge run: formato=short proveedores=config ===",
+  "05:00:02 INFO    Tema: The Mary Celeste (Atlantic) [short]",
+  "05:00:02 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
+  "05:00:51 INFO    Cerebro (claude_code): generando revisión de calidad...",
+  "05:01:14 INFO    QA encontró 5 punto(s): Scene seven says the lifeboat was the only thing missing. The record also shows the navigation instruments and most of the ship's papers were gone, so the line overstates the mystery.; Scene six gives an exact-sounding cargo figure. The usual figure is one thousand seven hundred and one barrels, so 'about seventeen hundred' is more accurate and easier to hear.; Scene nine states the explosion theory too firmly and overstates the Conan Doyle link. Both are now framed as theories and attributions, not settled fact.; Scene nine's image prompt shows figures fleeing in a storm, but the scene is a t",
+  "05:01:14 INFO    QA aplicó correcciones al guion.",
+  "05:01:14 INFO    Guion listo: 'The Mary Celeste - The Ship Found Sailing With No One Aboard' — 10 escenas, 164 palabras.",
+  "05:01:36 INFO    Cargando Kokoro (la primera vez descarga el modelo, ~330 MB)...",
+  "05:01:41 INFO    Voz 1/10 (6.2s)",
+  "05:01:43 INFO    Voz 2/10 (7.9s)",
+  "05:01:44 INFO    Voz 3/10 (6.1s)",
+  "05:01:45 INFO    Voz 4/10 (6.1s)",
+  "05:01:46 INFO    Voz 5/10 (4.8s)",
+  "05:01:48 INFO    Voz 6/10 (6.1s)",
+  "05:01:49 INFO    Voz 7/10 (7.1s)",
+  "05:01:50 INFO    Voz 8/10 (6.4s)",
+  "05:01:52 INFO    Voz 9/10 (10.7s)",
+  "05:01:54 INFO    Voz 10/10 (7.1s)",
+  "05:01:54 INFO    Audio total: 72.0s",
+  "05:01:58 INFO    Imagen 1/10 lista",
+  "05:02:02 INFO    Imagen 2/10 lista",
+  "05:02:06 INFO    Imagen 3/10 lista",
+  "05:02:12 INFO    Imagen 4/10 lista",
+  "05:02:17 INFO    Imagen 5/10 lista",
+  "05:02:22 INFO    Imagen 6/10 lista",
+  "05:02:27 INFO    Imagen 7/10 lista",
+  "05:02:32 INFO    Imagen 8/10 lista",
+  "05:02:35 INFO    Imagen 9/10 lista",
+  "05:02:40 INFO    Imagen 10/10 lista",
+  "05:02:40 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
+  "05:02:41 INFO    Render escena 1/10 (6.5s)",
+  "05:02:42 INFO    Render escena 2/10 (8.3s)",
+  "05:02:43 INFO    Render escena 3/10 (6.4s)",
+  "05:02:44 INFO    Render escena 4/10 (6.5s)",
+  "05:02:45 INFO    Render escena 5/10 (5.1s)",
+  "05:02:46 INFO    Render escena 6/10 (6.4s)",
+  "05:02:47 INFO    Render escena 7/10 (7.5s)",
+  "05:02:48 INFO    Render escena 8/10 (6.8s)",
+  "05:02:48 INFO    Render escena 9/10 (11.0s)",
+  "05:02:50 INFO    Render escena 10/10 (7.5s)",
+  "05:02:59 INFO    Video armado: output.mp4 (10.7 MB)",
+  "05:02:59 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\The Mary Celeste - The Ship Found Sailing With No One Aboard",
+  "05:03:03 INFO    Video alojado en Zernio.",
+  "05:03:09 INFO    TikTok: publicado (post 6b2a58e9f535a3b3a3a59871).",
+  "05:03:14 INFO    Instagram: publicado (post 6b2a58ed666f266a89ac691f).",
+  "05:04:06 INFO    Facebook: publicado (1652365642831266).",
+  "05:04:06 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Mary Celeste - The Ship Found Sailing With No One Aboard' (short, 72.0s). G:\\Mi unidad\\MythForge\\publicar\\The Mary Celeste - The Ship Found Sailing With No One Aboard"
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T12:31:01",
+ "generated_at": "2026-12-21T18:30:20",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 27,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 830.0,
+  "disk_free_gb": 828.4,
   "topics_pending_short": 170,
   "topics_pending_long": 208,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-21T12:31:01",
+  "last_heartbeat": "2026-12-21T18:30:20",
   "last_success": "2026-12-21T05:03:48",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -927,7 +927,7 @@
     "id": "Q4JQ1ZiRBHc",
     "title": "Yggdrasil - The Norse World Tree a Dragon Is Slowly Eating",
     "published": "2026-12-19T11:10:10Z",
-    "views": 117,
+    "views": 118,
     "likes": 6,
     "comments": 0,
     "duration": "PT1M16S"
@@ -936,7 +936,7 @@
     "id": "5NUcG9eycww",
     "title": "Taniwha - The Water Guardians That Still Bend New Zealand Roads",
     "published": "2026-12-18T12:34:09Z",
-    "views": 29,
+    "views": 30,
     "likes": 2,
     "comments": 0,
     "duration": "PT11M23S"
@@ -1044,7 +1044,7 @@
     "id": "hShD-owjV5A",
     "title": "Jorogumo - The Japanese Spider That Becomes a Beautiful Woman",
     "published": "2026-12-09T11:14:58Z",
-    "views": 439,
+    "views": 440,
     "likes": 27,
     "comments": 0,
     "duration": "PT1M13S"
@@ -1062,7 +1062,7 @@
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 86,
+    "views": 87,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1080,7 +1080,7 @@
     "id": "kqE8bsabtkM",
     "title": "Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
     "published": "2026-12-06T11:08:17Z",
-    "views": 33,
+    "views": 34,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -1107,7 +1107,7 @@
     "id": "Zwr2Y2X9T2o",
     "title": "Rusalka - The Drowned Maidens Who Haunt Slavic Rivers",
     "published": "2026-12-04T11:13:19Z",
-    "views": 261,
+    "views": 262,
     "likes": 13,
     "comments": 0,
     "duration": "PT1M9S"
@@ -1131,15 +1131,21 @@
     "duration": "PT1M8S"
    }
   ],
-  "fetched": "2026-12-21T12:31:01"
+  "fetched": "2026-12-21T18:30:20"
  },
  "parts": {
-  "pending": 14,
-  "published_total": 64,
-  "published_today": 1,
+  "pending": 13,
+  "published_total": 65,
+  "published_today": 2,
   "per_day": 2,
-  "next": "The Manananggal · parte 5/6",
+  "next": "The Manananggal · parte 6/6",
   "recent": [
+   {
+    "title": "The Manananggal · parte 5/6",
+    "when": "2026-12-21T18:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Manananggal · parte 4/6",
     "when": "2026-12-21T12:30:02",
@@ -1167,12 +1173,6 @@
    {
     "title": "The Real Pied Piper · parte 6/6",
     "when": "2026-12-19T12:30:03",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Real Pied Piper · parte 5/6",
-    "when": "2026-12-18T12:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1296,6 +1296,11 @@
   "12:30:07 INFO    Video alojado en Zernio.",
   "12:30:53 INFO    TikTok: publicado (post 6b29704b823ac48851f4ac65).",
   "12:31:00 INFO    Instagram: publicado (post 6b29705a14e688a0c94d2940).",
-  "12:31:00 INFO    Parte publicada: The Manananggal | Part 4/6: Every Island Tells It Differently (tiktok=ok, instagram=ok)"
+  "12:31:00 INFO    Parte publicada: The Manananggal | Part 4/6: Every Island Tells It Differently (tiktok=ok, instagram=ok)",
+  "12:31:04 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:07 INFO    Video alojado en Zernio.",
+  "18:30:13 INFO    TikTok: publicado (post 6b29c48c973ba6ede25679ec).",
+  "18:30:19 INFO    Instagram: publicado (post 6b29c4908818dd81fc6d105e).",
+  "18:30:19 INFO    Parte publicada: The Manananggal | Part 5/6: What Hides Behind the Wings (tiktok=ok, instagram=ok)"
  ]
 }

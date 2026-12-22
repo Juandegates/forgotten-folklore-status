@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T06:31:50",
+ "generated_at": "2026-12-22T12:30:33",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -898,14 +898,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 29,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 826.9,
+  "disk_free_gb": 829.8,
   "topics_pending_short": 169,
   "topics_pending_long": 207,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-22T06:31:50",
+  "last_heartbeat": "2026-12-22T12:30:33",
   "last_success": "2026-12-22T06:27:49",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -917,14 +917,23 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 29,
-  "views": 7919,
-  "video_count": 65,
+  "views": 7945,
+  "video_count": 66,
   "videos": [
+   {
+    "id": "ojJAkuCqn94",
+    "title": "The Wild Hunt - The Ghost Riders of the Northern Winter Sky",
+    "published": "2026-12-22T12:37:53Z",
+    "views": 13,
+    "likes": 0,
+    "comments": 0,
+    "duration": "PT11M31S"
+   },
    {
     "id": "7QZcpRhate0",
     "title": "The Mary Celeste - The Ship Found Sailing With No One Aboard",
     "published": "2026-12-22T11:07:59Z",
-    "views": 1,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M13S"
@@ -933,7 +942,7 @@
     "id": "RshSCPlo4GY",
     "title": "The Menehune - Tiny Builders Who Made a Fishpond in One Night",
     "published": "2026-12-21T11:04:40Z",
-    "views": 23,
+    "views": 27,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M12S"
@@ -951,7 +960,7 @@
     "id": "Q4JQ1ZiRBHc",
     "title": "Yggdrasil - The Norse World Tree a Dragon Is Slowly Eating",
     "published": "2026-12-19T11:10:10Z",
-    "views": 120,
+    "views": 127,
     "likes": 6,
     "comments": 0,
     "duration": "PT1M16S"
@@ -960,7 +969,7 @@
     "id": "5NUcG9eycww",
     "title": "Taniwha - The Water Guardians That Still Bend New Zealand Roads",
     "published": "2026-12-18T12:34:09Z",
-    "views": 30,
+    "views": 33,
     "likes": 2,
     "comments": 0,
     "duration": "PT11M23S"
@@ -1005,7 +1014,7 @@
     "id": "EvR7vwc2n_4",
     "title": "The Caleuche - Chile's Ghost Ship That Sails With the Drowned",
     "published": "2026-12-15T11:17:02Z",
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M9S"
@@ -1077,7 +1086,7 @@
     "id": "QIZexERt_Sw",
     "title": "The Real Pied Piper - What Happened to Hamelin's 130 Lost Children",
     "published": "2026-12-08T18:58:27Z",
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "duration": "PT12M7S"
@@ -1086,7 +1095,7 @@
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 88,
+    "views": 89,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1135,26 +1144,23 @@
     "likes": 13,
     "comments": 0,
     "duration": "PT1M9S"
-   },
-   {
-    "id": "gj0YRwTJoeU",
-    "title": "Maui - The Trickster Who Fished Up Islands and Tried to Beat Death",
-    "published": "2026-12-03T11:05:00Z",
-    "views": 84,
-    "likes": 3,
-    "comments": 0,
-    "duration": "PT1M13S"
    }
   ],
-  "fetched": "2026-12-22T06:31:50"
+  "fetched": "2026-12-22T12:30:33"
  },
  "parts": {
-  "pending": 19,
-  "published_total": 65,
-  "published_today": 0,
+  "pending": 18,
+  "published_total": 66,
+  "published_today": 1,
   "per_day": 2,
-  "next": "The Manananggal · parte 6/6",
+  "next": "Resurrection Mary · parte 1/6",
   "recent": [
+   {
+    "title": "The Manananggal · parte 6/6",
+    "when": "2026-12-22T12:30:03",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Manananggal · parte 5/6",
     "when": "2026-12-21T18:30:02",
@@ -1182,12 +1188,6 @@
    {
     "title": "The Manananggal · parte 1/6",
     "when": "2026-12-19T18:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Real Pied Piper · parte 6/6",
-    "when": "2026-12-19T12:30:03",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1257,13 +1257,6 @@
   }
  ],
  "log_tail": [
-  "06:22:38 INFO    Voz 27/44 (14.4s)",
-  "06:22:42 INFO    Voz 28/44 (18.8s)",
-  "06:22:45 INFO    Voz 29/44 (18.5s)",
-  "06:22:48 INFO    Voz 30/44 (16.4s)",
-  "06:22:52 INFO    Voz 31/44 (17.5s)",
-  "06:22:54 INFO    Voz 32/44 (14.3s)",
-  "06:22:57 INFO    Voz 33/44 (15.9s)",
   "06:23:01 INFO    Voz 34/44 (17.8s)",
   "06:23:04 INFO    Voz 35/44 (15.6s)",
   "06:23:06 INFO    Voz 36/44 (13.4s)",
@@ -1376,6 +1369,13 @@
   "06:30:56 INFO    Parte vertical 4/6 de 'The Wild Hunt - The Ghost Riders of the Northern Winter Sky' (349-471 s)",
   "06:31:15 INFO    Parte vertical 5/6 de 'The Wild Hunt - The Ghost Riders of the Northern Winter Sky' (471-582 s)",
   "06:31:32 INFO    Parte vertical 6/6 de 'The Wild Hunt - The Ghost Riders of the Northern Winter Sky' (582-691 s)",
-  "06:31:49 INFO    Partes listas: 6 de 'The Wild Hunt - The Ghost Riders of the Northern Winter Sky'"
+  "06:31:49 INFO    Partes listas: 6 de 'The Wild Hunt - The Ghost Riders of the Northern Winter Sky'",
+  "06:31:54 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "09:00:03 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
+  "10:00:02 INFO    Hoy ya hay un video 'long' exitoso; la corrida de respaldo no hace nada.",
+  "12:30:08 INFO    Video alojado en Zernio.",
+  "12:30:27 INFO    TikTok: publicado (post 6b2ac1b7c12439ca2d9eb6ca).",
+  "12:30:32 INFO    Instagram: publicado (post 6b2ac1c077a21a805beaa7af).",
+  "12:30:32 INFO    Parte publicada: The Manananggal | Part 6/6: Why She Still Flies (tiktok=ok, instagram=ok)"
  ]
 }

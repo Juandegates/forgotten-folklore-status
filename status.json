@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T12:30:33",
+ "generated_at": "2026-12-22T18:30:22",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -898,14 +898,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 29,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 829.8,
+  "disk_free_gb": 825.8,
   "topics_pending_short": 169,
   "topics_pending_long": 207,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-22T12:30:33",
+  "last_heartbeat": "2026-12-22T18:30:22",
   "last_success": "2026-12-22T06:27:49",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -924,7 +924,7 @@
     "id": "ojJAkuCqn94",
     "title": "The Wild Hunt - The Ghost Riders of the Northern Winter Sky",
     "published": "2026-12-22T12:37:53Z",
-    "views": 13,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "duration": "PT11M31S"
@@ -933,7 +933,7 @@
     "id": "7QZcpRhate0",
     "title": "The Mary Celeste - The Ship Found Sailing With No One Aboard",
     "published": "2026-12-22T11:07:59Z",
-    "views": 13,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M13S"
@@ -942,7 +942,7 @@
     "id": "RshSCPlo4GY",
     "title": "The Menehune - Tiny Builders Who Made a Fishpond in One Night",
     "published": "2026-12-21T11:04:40Z",
-    "views": 27,
+    "views": 28,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M12S"
@@ -1140,21 +1140,27 @@
     "id": "Zwr2Y2X9T2o",
     "title": "Rusalka - The Drowned Maidens Who Haunt Slavic Rivers",
     "published": "2026-12-04T11:13:19Z",
-    "views": 262,
+    "views": 264,
     "likes": 13,
     "comments": 0,
     "duration": "PT1M9S"
    }
   ],
-  "fetched": "2026-12-22T12:30:33"
+  "fetched": "2026-12-22T18:30:22"
  },
  "parts": {
-  "pending": 18,
-  "published_total": 66,
-  "published_today": 1,
+  "pending": 17,
+  "published_total": 67,
+  "published_today": 2,
   "per_day": 2,
-  "next": "Resurrection Mary · parte 1/6",
+  "next": "Resurrection Mary · parte 2/6",
   "recent": [
+   {
+    "title": "Resurrection Mary · parte 1/6",
+    "when": "2026-12-22T18:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Manananggal · parte 6/6",
     "when": "2026-12-22T12:30:03",
@@ -1182,12 +1188,6 @@
    {
     "title": "The Manananggal · parte 2/6",
     "when": "2026-12-20T12:30:03",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Manananggal · parte 1/6",
-    "when": "2026-12-19T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1257,11 +1257,6 @@
   }
  ],
  "log_tail": [
-  "06:23:01 INFO    Voz 34/44 (17.8s)",
-  "06:23:04 INFO    Voz 35/44 (15.6s)",
-  "06:23:06 INFO    Voz 36/44 (13.4s)",
-  "06:23:09 INFO    Voz 37/44 (14.3s)",
-  "06:23:12 INFO    Voz 38/44 (17.0s)",
   "06:23:15 INFO    Voz 39/44 (13.5s)",
   "06:23:18 INFO    Voz 40/44 (14.7s)",
   "06:23:21 INFO    Voz 41/44 (17.1s)",
@@ -1376,6 +1371,11 @@
   "12:30:08 INFO    Video alojado en Zernio.",
   "12:30:27 INFO    TikTok: publicado (post 6b2ac1b7c12439ca2d9eb6ca).",
   "12:30:32 INFO    Instagram: publicado (post 6b2ac1c077a21a805beaa7af).",
-  "12:30:32 INFO    Parte publicada: The Manananggal | Part 6/6: Why She Still Flies (tiktok=ok, instagram=ok)"
+  "12:30:32 INFO    Parte publicada: The Manananggal | Part 6/6: Why She Still Flies (tiktok=ok, instagram=ok)",
+  "12:30:37 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:07 INFO    Video alojado en Zernio.",
+  "18:30:16 INFO    TikTok: publicado (post 6b2b160d5b5bc9d55354f35e).",
+  "18:30:21 INFO    Instagram: publicado (post 6b2b1614225c6ec7760b7e26).",
+  "18:30:21 INFO    Parte publicada: Resurrection Mary | Part 1/6: A Stranger on Archer Avenue (tiktok=ok, instagram=ok)"
  ]
 }

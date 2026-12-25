@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T00:30:04",
+ "generated_at": "2026-12-25T05:03:57",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -13,35 +13,51 @@
  },
  "today": {
   "date": "2026-12-25",
-  "status": "pending",
+  "status": "partial",
   "is_long_day": true,
-  "short": null,
+  "short": {
+   "status": "ok",
+   "title": "The Devil's Footprints - Hoof Prints That Crossed Devon in 1855",
+   "topic": "The Devil's Footprints of Devon",
+   "format": "short",
+   "duration": 71.7,
+   "elapsed_minutes": 3.9,
+   "images": 10,
+   "created": "2026-12-25T05:03:56",
+   "work": "C:\\Mythforge\\output\\work\\20261225_the-devil-s-footprints-of-devon_short",
+   "ready_mp4": "C:\\Mythforge\\output\\ready\\The Devil's Footprints - Hoof Prints That Crossed Devon in 1855.mp4",
+   "meta": "C:\\Mythforge\\output\\ready\\The Devil's Footprints - Hoof Prints That Crossed Devon in 1855.json",
+   "published": "G:\\Mi unidad\\MythForge\\publicar\\The Devil's Footprints - Hoof Prints That Crossed Devon in 1855",
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok"
+  },
   "long": null
  },
  "next": [
   {
    "date": "2026-12-26",
    "format": "short",
-   "title": "The Devil's Footprints of Devon",
-   "region": "England"
-  },
-  {
-   "date": "2026-12-27",
-   "format": "short",
    "title": "Rakshasa",
    "region": "India"
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-27",
    "format": "short",
    "title": "The Voynich manuscript",
    "region": "Europe"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-28",
    "format": "short",
    "title": "La Llorona",
    "region": "Mexico"
+  },
+  {
+   "date": "2026-12-29",
+   "format": "short",
+   "title": "The Pontianak",
+   "region": "Malaysia / Indonesia"
   },
   {
    "date": "2026-12-29",
@@ -52,20 +68,20 @@
   {
    "date": "2026-12-30",
    "format": "short",
-   "title": "The Pontianak",
-   "region": "Malaysia / Indonesia"
-  },
-  {
-   "date": "2026-12-31",
-   "format": "short",
    "title": "Pukwudgies",
    "region": "USA (Wampanoag)"
   },
   {
-   "date": "2027-01-01",
+   "date": "2026-12-31",
    "format": "short",
    "title": "Kuchisake-onna, the slit-mouthed woman",
    "region": "Japan"
+  },
+  {
+   "date": "2027-01-01",
+   "format": "short",
+   "title": "El Familiar, the devil's dog of the sugar mills",
+   "region": "Argentina"
   },
   {
    "date": "2027-01-01",
@@ -75,24 +91,6 @@
   }
  ],
  "history": [
-  {
-   "created": "2026-11-27T06:32:02",
-   "format": "long",
-   "title": "The Bell Witch - The Spirit That Spoke to a Tennessee Family",
-   "topic": "The Bell Witch",
-   "status": "ok",
-   "duration": 711.8,
-   "elapsed_minutes": 17.0,
-   "published": true,
-   "images": 45,
-   "error": null,
-   "tiktok": null,
-   "tiktok_error": null,
-   "instagram": null,
-   "instagram_error": null,
-   "facebook": "ok",
-   "facebook_error": null
-  },
   {
    "created": "2026-11-28T05:04:57",
    "format": "short",
@@ -794,6 +792,24 @@
    "instagram_error": null,
    "facebook": "ok",
    "facebook_error": null
+  },
+  {
+   "created": "2026-12-25T05:03:56",
+   "format": "short",
+   "title": "The Devil's Footprints - Hoof Prints That Crossed Devon in 1855",
+   "topic": "The Devil's Footprints of Devon",
+   "status": "ok",
+   "duration": 71.7,
+   "elapsed_minutes": 3.9,
+   "published": true,
+   "images": 10,
+   "error": null,
+   "tiktok": "ok",
+   "tiktok_error": null,
+   "instagram": "ok",
+   "instagram_error": null,
+   "facebook": "ok",
+   "facebook_error": null
   }
  ],
  "errors": [
@@ -862,20 +878,20 @@
   }
  ],
  "quotas": {
-  "images_today": 0,
-  "cloudflare_neurons_estimate": 0,
+  "images_today": 10,
+  "cloudflare_neurons_estimate": 3000,
   "cloudflare_neurons_limit": 10000,
-  "zapier_tasks_month_estimate": 31,
+  "zapier_tasks_month_estimate": 32,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 825.2,
-  "topics_pending_short": 167,
+  "disk_free_gb": 824.4,
+  "topics_pending_short": 166,
   "topics_pending_long": 207,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-25T00:30:04",
-  "last_success": "2026-12-24T05:04:03",
+  "last_heartbeat": "2026-12-25T05:03:57",
+  "last_success": "2026-12-25T05:03:56",
   "last_error": {
    "when": "2026-12-08T10:00:02",
    "error": "Claude Code devolvió error: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs",
@@ -887,13 +903,22 @@
   "title": "Forgotten Folklore Daily",
   "subscribers": 29,
   "views": 8084,
-  "video_count": 68,
+  "video_count": 69,
   "videos": [
+   {
+    "id": "IJmKGyxMT7g",
+    "title": "The Devil's Footprints - Hoof Prints That Crossed Devon in 1855",
+    "published": "2026-12-25T11:03:46Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "duration": "PT1M12S"
+   },
    {
     "id": "9dB9Qdj5LWI",
     "title": "Roanoke - The Lost Colony That Left One Word Behind",
     "published": "2026-12-24T11:12:31Z",
-    "views": 28,
+    "views": 31,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M16S"
@@ -1100,22 +1125,13 @@
     "id": "kqE8bsabtkM",
     "title": "Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
     "published": "2026-12-06T11:08:17Z",
-    "views": 36,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
-   },
-   {
-    "id": "0UQXjrU0lRw",
-    "title": "Ogopogo - The Lake Serpent of Canada and the Spirit That Came Before It",
-    "published": "2026-12-05T11:07:41Z",
-    "views": 31,
-    "likes": 2,
-    "comments": 0,
-    "duration": "PT1M15S"
    }
   ],
-  "fetched": "2026-12-25T00:30:04"
+  "fetched": "2026-12-25T05:03:57"
  },
  "parts": {
   "pending": 13,
@@ -1225,5 +1241,54 @@
    "error": null
   }
  ],
- "log_tail": []
+ "log_tail": [
+  "00:30:08 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "05:00:02 INFO    === MythForge run: formato=short proveedores=config ===",
+  "05:00:02 INFO    Tema: The Devil's Footprints of Devon (England) [short]",
+  "05:00:02 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
+  "05:00:43 INFO    Cerebro (claude_code): generando revisión de calidad...",
+  "05:01:06 INFO    QA encontró 5 punto(s): Scene one says as fact that something with hooves walked over the rooftops. Reworded to credit the old reports.; Scene four says the prints sat one in front of the other as fact. Reworded so it is what people said they saw.; Scene nine says historians blamed mice, badgers, donkeys and a balloon. These ideas came from many people, not only historians, so it now says 'over the years, people have blamed'.; 'river Exe' should be 'River Exe' because it is a proper name, in the narration and in the tag.; The last line says 'that night', which makes it sound like one known night. Changed to 'that win",
+  "05:01:06 INFO    QA aplicó correcciones al guion.",
+  "05:01:06 INFO    Guion listo: 'The Devil's Footprints - Hoof Prints That Crossed Devon in 1855' — 10 escenas, 158 palabras.",
+  "05:01:28 INFO    Cargando Kokoro (la primera vez descarga el modelo, ~330 MB)...",
+  "05:01:34 INFO    Voz 1/10 (8.8s)",
+  "05:01:35 INFO    Voz 2/10 (5.5s)",
+  "05:01:36 INFO    Voz 3/10 (6.5s)",
+  "05:01:37 INFO    Voz 4/10 (6.8s)",
+  "05:01:38 INFO    Voz 5/10 (6.5s)",
+  "05:01:40 INFO    Voz 6/10 (6.7s)",
+  "05:01:41 INFO    Voz 7/10 (4.4s)",
+  "05:01:42 INFO    Voz 8/10 (8.1s)",
+  "05:01:44 INFO    Voz 9/10 (8.0s)",
+  "05:01:45 INFO    Voz 10/10 (6.8s)",
+  "05:01:45 INFO    Audio total: 71.7s",
+  "05:01:49 INFO    Imagen 1/10 lista",
+  "05:01:53 INFO    Imagen 2/10 lista",
+  "05:01:57 INFO    Imagen 3/10 lista",
+  "05:02:01 INFO    Imagen 4/10 lista",
+  "05:02:06 INFO    Imagen 5/10 lista",
+  "05:02:10 INFO    Imagen 6/10 lista",
+  "05:02:14 INFO    Imagen 7/10 lista",
+  "05:02:17 INFO    Imagen 8/10 lista",
+  "05:02:20 INFO    Imagen 9/10 lista",
+  "05:02:24 INFO    Imagen 10/10 lista",
+  "05:02:24 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
+  "05:02:25 INFO    Render escena 1/10 (9.2s)",
+  "05:02:27 INFO    Render escena 2/10 (5.9s)",
+  "05:02:28 INFO    Render escena 3/10 (6.8s)",
+  "05:02:29 INFO    Render escena 4/10 (7.1s)",
+  "05:02:30 INFO    Render escena 5/10 (6.9s)",
+  "05:02:31 INFO    Render escena 6/10 (7.1s)",
+  "05:02:32 INFO    Render escena 7/10 (4.8s)",
+  "05:02:32 INFO    Render escena 8/10 (8.4s)",
+  "05:02:33 INFO    Render escena 9/10 (8.4s)",
+  "05:02:34 INFO    Render escena 10/10 (7.1s)",
+  "05:02:44 INFO    Video armado: output.mp4 (12.5 MB)",
+  "05:02:44 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\The Devil's Footprints - Hoof Prints That Crossed Devon in 1855",
+  "05:02:48 INFO    Video alojado en Zernio.",
+  "05:02:55 INFO    TikTok: publicado (post 6b2e4d599a46a375b1a86ece).",
+  "05:03:00 INFO    Instagram: publicado (post 6b2e4d5fc24558a6b106114f).",
+  "05:03:56 INFO    Facebook: publicado (29906567195640186).",
+  "05:03:56 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Devil's Footprints - Hoof Prints That Crossed Devon in 1855' (short, 71.7s). G:\\Mi unidad\\MythForge\\publicar\\The Devil's Footprints - Hoof Prints That Crossed Devon in 1855"
+ ]
 }

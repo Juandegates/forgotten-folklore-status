@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T06:28:38",
+ "generated_at": "2026-12-25T06:32:00",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -898,14 +898,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 33,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 823.8,
+  "disk_free_gb": 824.0,
   "topics_pending_short": 166,
   "topics_pending_long": 206,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-25T06:28:38",
+  "last_heartbeat": "2026-12-25T06:32:00",
   "last_success": "2026-12-25T06:28:36",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -1146,10 +1146,10 @@
     "duration": "PT1M11S"
    }
   ],
-  "fetched": "2026-12-25T06:28:38"
+  "fetched": "2026-12-25T06:32:00"
  },
  "parts": {
-  "pending": 13,
+  "pending": 19,
   "published_total": 71,
   "published_today": 0,
   "per_day": 2,
@@ -1257,14 +1257,6 @@
   }
  ],
  "log_tail": [
-  "06:23:25 INFO    Voz 25/46 (17.2s)",
-  "06:23:28 INFO    Voz 26/46 (18.0s)",
-  "06:23:31 INFO    Voz 27/46 (15.0s)",
-  "06:23:34 INFO    Voz 28/46 (17.7s)",
-  "06:23:37 INFO    Voz 29/46 (15.7s)",
-  "06:23:40 INFO    Voz 30/46 (14.6s)",
-  "06:23:43 INFO    Voz 31/46 (16.0s)",
-  "06:23:45 INFO    Voz 32/46 (14.5s)",
   "06:23:48 INFO    Voz 33/46 (15.9s)",
   "06:23:51 INFO    Voz 34/46 (18.5s)",
   "06:23:54 INFO    Voz 35/46 (17.3s)",
@@ -1376,6 +1368,14 @@
   "06:28:28 INFO    Video armado: output.mp4 (52.8 MB)",
   "06:28:28 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\The Nine Levels of Mictlan - The Aztec Journey of the Dead (2)",
   "06:28:36 INFO    Facebook: publicado (1103012349413203).",
-  "06:28:36 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Nine Levels of Mictlan - The Aztec Journey of the Dead' (long, 712.9s). G:\\Mi unidad\\MythForge\\publicar\\The Nine Levels of Mictlan - The Aztec Journey of the Dead (2)"
+  "06:28:36 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'The Nine Levels of Mictlan - The Aztec Journey of the Dead' (long, 712.9s). G:\\Mi unidad\\MythForge\\publicar\\The Nine Levels of Mictlan - The Aztec Journey of the Dead (2)",
+  "06:28:41 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "06:30:02 INFO    Parte vertical 1/6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead' (0-111 s)",
+  "06:30:20 INFO    Parte vertical 2/6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead' (111-233 s)",
+  "06:30:40 INFO    Parte vertical 3/6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead' (233-351 s)",
+  "06:30:59 INFO    Parte vertical 4/6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead' (351-468 s)",
+  "06:31:19 INFO    Parte vertical 5/6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead' (468-588 s)",
+  "06:31:39 INFO    Parte vertical 6/6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead' (588-713 s)",
+  "06:31:59 INFO    Partes listas: 6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead'"
  ]
 }

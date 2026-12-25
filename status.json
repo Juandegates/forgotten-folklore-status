@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-25T06:32:00",
+ "generated_at": "2026-12-25T12:30:23",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -898,14 +898,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 33,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 824.0,
+  "disk_free_gb": 821.1,
   "topics_pending_short": 166,
   "topics_pending_long": 206,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-25T06:32:00",
+  "last_heartbeat": "2026-12-25T12:30:24",
   "last_success": "2026-12-25T06:28:36",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -917,14 +917,23 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 29,
-  "views": 8084,
-  "video_count": 69,
+  "views": 8098,
+  "video_count": 70,
   "videos": [
+   {
+    "id": "95BEJb2HeK4",
+    "title": "The Nine Levels of Mictlan - The Aztec Journey of the Dead (2)",
+    "published": "2026-12-25T12:34:26Z",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "duration": "PT11M54S"
+   },
    {
     "id": "IJmKGyxMT7g",
     "title": "The Devil's Footprints - Hoof Prints That Crossed Devon in 1855",
     "published": "2026-12-25T11:03:46Z",
-    "views": 0,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M12S"
@@ -933,7 +942,7 @@
     "id": "9dB9Qdj5LWI",
     "title": "Roanoke - The Lost Colony That Left One Word Behind",
     "published": "2026-12-24T11:12:31Z",
-    "views": 31,
+    "views": 33,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M16S"
@@ -1104,7 +1113,7 @@
     "id": "hShD-owjV5A",
     "title": "Jorogumo - The Japanese Spider That Becomes a Beautiful Woman",
     "published": "2026-12-09T11:14:58Z",
-    "views": 440,
+    "views": 441,
     "likes": 27,
     "comments": 0,
     "duration": "PT1M13S"
@@ -1122,7 +1131,7 @@
     "id": "jIP1fMWcSt8",
     "title": "Mazu - The Silent Girl Who Became Goddess of the Sea",
     "published": "2026-12-08T18:44:11Z",
-    "views": 91,
+    "views": 93,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1135,26 +1144,23 @@
     "likes": 1,
     "comments": 0,
     "duration": "PT1M10S"
-   },
-   {
-    "id": "kqE8bsabtkM",
-    "title": "Mokele-mbembe - The Congo River Legend Explorers Still Hunt",
-    "published": "2026-12-06T11:08:17Z",
-    "views": 38,
-    "likes": 0,
-    "comments": 0,
-    "duration": "PT1M11S"
    }
   ],
-  "fetched": "2026-12-25T06:32:00"
+  "fetched": "2026-12-25T12:30:23"
  },
  "parts": {
-  "pending": 19,
-  "published_total": 71,
-  "published_today": 0,
+  "pending": 18,
+  "published_total": 72,
+  "published_today": 1,
   "per_day": 2,
-  "next": "Resurrection Mary · parte 6/6",
+  "next": "Taniwha · parte 1/6",
   "recent": [
+   {
+    "title": "Resurrection Mary · parte 6/6",
+    "when": "2026-12-25T12:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "Resurrection Mary · parte 5/6",
     "when": "2026-12-24T18:30:02",
@@ -1182,12 +1188,6 @@
    {
     "title": "Resurrection Mary · parte 1/6",
     "when": "2026-12-22T18:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Manananggal · parte 6/6",
-    "when": "2026-12-22T12:30:03",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1257,13 +1257,6 @@
   }
  ],
  "log_tail": [
-  "06:23:48 INFO    Voz 33/46 (15.9s)",
-  "06:23:51 INFO    Voz 34/46 (18.5s)",
-  "06:23:54 INFO    Voz 35/46 (17.3s)",
-  "06:23:58 INFO    Voz 36/46 (18.7s)",
-  "06:24:01 INFO    Voz 37/46 (17.3s)",
-  "06:24:04 INFO    Voz 38/46 (15.1s)",
-  "06:24:06 INFO    Voz 39/46 (14.6s)",
   "06:24:09 INFO    Voz 40/46 (17.1s)",
   "06:24:12 INFO    Voz 41/46 (12.7s)",
   "06:24:15 INFO    Voz 42/46 (16.5s)",
@@ -1376,6 +1369,13 @@
   "06:30:59 INFO    Parte vertical 4/6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead' (351-468 s)",
   "06:31:19 INFO    Parte vertical 5/6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead' (468-588 s)",
   "06:31:39 INFO    Parte vertical 6/6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead' (588-713 s)",
-  "06:31:59 INFO    Partes listas: 6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead'"
+  "06:31:59 INFO    Partes listas: 6 de 'The Nine Levels of Mictlan - The Aztec Journey of the Dead'",
+  "06:32:04 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "09:00:03 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
+  "10:00:02 INFO    Hoy ya hay un video 'long' exitoso; la corrida de respaldo no hace nada.",
+  "12:30:07 INFO    Video alojado en Zernio.",
+  "12:30:17 INFO    TikTok: publicado (post 6b2eb62fb6a3fe340806b697).",
+  "12:30:22 INFO    Instagram: publicado (post 6b2eb636b6a3fe340806b6b7).",
+  "12:30:22 INFO    Parte publicada: Resurrection Mary | Part 6/6: The Girl Who Never Gets Home (tiktok=ok, instagram=ok)"
  ]
 }

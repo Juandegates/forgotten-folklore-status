@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T18:30:19",
+ "generated_at": "2026-12-25T00:30:04",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -12,82 +12,66 @@
   "long": "martes y viernes 06:15 (respaldo 10:00)"
  },
  "today": {
-  "date": "2026-12-24",
-  "status": "ok",
-  "is_long_day": false,
-  "short": {
-   "status": "ok",
-   "title": "Roanoke - The Lost Colony That Left One Word Behind",
-   "topic": "Roanoke, the lost colony",
-   "format": "short",
-   "duration": 75.7,
-   "elapsed_minutes": 4.0,
-   "images": 10,
-   "created": "2026-12-24T05:04:03",
-   "work": "C:\\Mythforge\\output\\work\\20261224_roanoke-the-lost-colony_short",
-   "ready_mp4": "C:\\Mythforge\\output\\ready\\Roanoke - The Lost Colony That Left One Word Behind.mp4",
-   "meta": "C:\\Mythforge\\output\\ready\\Roanoke - The Lost Colony That Left One Word Behind.json",
-   "published": "G:\\Mi unidad\\MythForge\\publicar\\Roanoke - The Lost Colony That Left One Word Behind",
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok"
-  },
+  "date": "2026-12-25",
+  "status": "pending",
+  "is_long_day": true,
+  "short": null,
   "long": null
  },
  "next": [
   {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "format": "short",
    "title": "The Devil's Footprints of Devon",
    "region": "England"
   },
   {
-   "date": "2026-12-25",
-   "format": "long",
-   "title": "The nine levels of Mictlan",
-   "region": "Mexico (Aztec)"
-  },
-  {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "format": "short",
    "title": "Rakshasa",
    "region": "India"
   },
   {
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "format": "short",
    "title": "The Voynich manuscript",
    "region": "Europe"
   },
   {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "format": "short",
    "title": "La Llorona",
    "region": "Mexico"
   },
   {
    "date": "2026-12-29",
+   "format": "long",
+   "title": "The nine levels of Mictlan",
+   "region": "Mexico (Aztec)"
+  },
+  {
+   "date": "2026-12-30",
    "format": "short",
    "title": "The Pontianak",
    "region": "Malaysia / Indonesia"
   },
   {
-   "date": "2026-12-29",
-   "format": "long",
-   "title": "Tuatha De Danann, the people of the goddess Danu",
-   "region": "Ireland"
-  },
-  {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "format": "short",
    "title": "Pukwudgies",
    "region": "USA (Wampanoag)"
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "format": "short",
    "title": "Kuchisake-onna, the slit-mouthed woman",
    "region": "Japan"
+  },
+  {
+   "date": "2027-01-01",
+   "format": "long",
+   "title": "Tuatha De Danann, the people of the goddess Danu",
+   "region": "Ireland"
   }
  ],
  "history": [
@@ -878,19 +862,19 @@
   }
  ],
  "quotas": {
-  "images_today": 10,
-  "cloudflare_neurons_estimate": 3000,
+  "images_today": 0,
+  "cloudflare_neurons_estimate": 0,
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 31,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 824.1,
+  "disk_free_gb": 825.2,
   "topics_pending_short": 167,
   "topics_pending_long": 207,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-24T18:30:19",
+  "last_heartbeat": "2026-12-25T00:30:04",
   "last_success": "2026-12-24T05:04:03",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -902,7 +886,7 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 29,
-  "views": 8047,
+  "views": 8084,
   "video_count": 68,
   "videos": [
    {
@@ -910,7 +894,7 @@
     "title": "Roanoke - The Lost Colony That Left One Word Behind",
     "published": "2026-12-24T11:12:31Z",
     "views": 28,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "duration": "PT1M16S"
    },
@@ -963,7 +947,7 @@
     "id": "Q4JQ1ZiRBHc",
     "title": "Yggdrasil - The Norse World Tree a Dragon Is Slowly Eating",
     "published": "2026-12-19T11:10:10Z",
-    "views": 133,
+    "views": 134,
     "likes": 6,
     "comments": 0,
     "duration": "PT1M16S"
@@ -972,7 +956,7 @@
     "id": "5NUcG9eycww",
     "title": "Taniwha - The Water Guardians That Still Bend New Zealand Roads",
     "published": "2026-12-18T12:34:09Z",
-    "views": 37,
+    "views": 38,
     "likes": 2,
     "comments": 0,
     "duration": "PT11M23S"
@@ -1131,12 +1115,12 @@
     "duration": "PT1M15S"
    }
   ],
-  "fetched": "2026-12-24T18:30:19"
+  "fetched": "2026-12-25T00:30:04"
  },
  "parts": {
   "pending": 13,
   "published_total": 71,
-  "published_today": 2,
+  "published_today": 0,
   "per_day": 2,
   "next": "Resurrection Mary · parte 6/6",
   "recent": [
@@ -1241,66 +1225,5 @@
    "error": null
   }
  ],
- "log_tail": [
-  "00:30:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "05:00:02 INFO    === MythForge run: formato=short proveedores=config ===",
-  "05:00:02 INFO    Tema: Roanoke, the lost colony (USA) [short]",
-  "05:00:02 INFO    Cerebro (claude_code): generando guion corto (intento 1)...",
-  "05:00:47 INFO    Cerebro (claude_code): generando revisión de calidad...",
-  "05:01:11 INFO    QA encontró 3 punto(s): Text-to-speech: the years 1587 and 1590 were written as numerals in the narration. Some voices read them as 'one thousand five hundred eighty-seven', so they are now spelled out as 'fifteen eighty-seven' and 'fifteen ninety'.; Text-to-speech: 'C R O' could be read as one run-together sound. It now reads 'the letters C, R, O' so each letter is spoken clearly.; Honesty: sources give slightly different headcounts for the colony, around one hundred fifteen. The opening line now says 'About one hundred fifteen people' instead of stating an exact figure.",
-  "05:01:11 INFO    QA aplicó correcciones al guion.",
-  "05:01:11 INFO    Guion listo: 'Roanoke - The Lost Colony That Left One Word Behind' — 10 escenas, 159 palabras.",
-  "05:01:34 INFO    Cargando Kokoro (la primera vez descarga el modelo, ~330 MB)...",
-  "05:01:39 INFO    Voz 1/10 (7.0s)",
-  "05:01:41 INFO    Voz 2/10 (7.7s)",
-  "05:01:42 INFO    Voz 3/10 (7.1s)",
-  "05:01:44 INFO    Voz 4/10 (6.4s)",
-  "05:01:45 INFO    Voz 5/10 (4.9s)",
-  "05:01:46 INFO    Voz 6/10 (7.5s)",
-  "05:01:48 INFO    Voz 7/10 (7.4s)",
-  "05:01:49 INFO    Voz 8/10 (7.1s)",
-  "05:01:51 INFO    Voz 9/10 (10.1s)",
-  "05:01:52 INFO    Voz 10/10 (6.8s)",
-  "05:01:52 INFO    Audio total: 75.7s",
-  "05:01:58 INFO    Imagen 1/10 lista",
-  "05:02:03 INFO    Imagen 2/10 lista",
-  "05:02:06 INFO    Imagen 3/10 lista",
-  "05:02:11 INFO    Imagen 4/10 lista",
-  "05:02:15 INFO    Imagen 5/10 lista",
-  "05:02:19 INFO    Imagen 6/10 lista",
-  "05:02:23 INFO    Imagen 7/10 lista",
-  "05:02:29 INFO    Imagen 8/10 lista",
-  "05:02:33 INFO    Imagen 9/10 lista",
-  "05:02:36 INFO    Imagen 10/10 lista",
-  "05:02:36 INFO    Sin archivos en assets/music: se genera un ambiente procedural.",
-  "05:02:37 INFO    Render escena 1/10 (7.4s)",
-  "05:02:39 INFO    Render escena 2/10 (8.1s)",
-  "05:02:40 INFO    Render escena 3/10 (7.5s)",
-  "05:02:41 INFO    Render escena 4/10 (6.8s)",
-  "05:02:42 INFO    Render escena 5/10 (5.2s)",
-  "05:02:42 INFO    Render escena 6/10 (7.8s)",
-  "05:02:43 INFO    Render escena 7/10 (7.8s)",
-  "05:02:44 INFO    Render escena 8/10 (7.5s)",
-  "05:02:45 INFO    Render escena 9/10 (10.4s)",
-  "05:02:47 INFO    Render escena 10/10 (7.2s)",
-  "05:02:56 INFO    Video armado: output.mp4 (13.0 MB)",
-  "05:02:57 INFO    Video entregado a la carpeta de publicación: G:\\Mi unidad\\MythForge\\publicar\\Roanoke - The Lost Colony That Left One Word Behind",
-  "05:03:01 INFO    Video alojado en Zernio.",
-  "05:03:08 INFO    TikTok: publicado (post 6b2cfbe775f8d14ad6f7bdef).",
-  "05:03:12 INFO    Instagram: publicado (post 6b2cfbec75b7a40caa51c645).",
-  "05:04:03 INFO    Facebook: publicado (2125542188087667).",
-  "05:04:03 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Roanoke - The Lost Colony That Left One Word Behind' (short, 75.7s). G:\\Mi unidad\\MythForge\\publicar\\Roanoke - The Lost Colony That Left One Word Behind",
-  "05:04:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "06:30:06 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "09:00:03 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
-  "12:30:07 INFO    Video alojado en Zernio.",
-  "12:30:16 INFO    TikTok: publicado (post 6b2d64ae0aa96853be6f051b).",
-  "12:30:21 INFO    Instagram: publicado (post 6b2d64b68fc596b245c20248).",
-  "12:30:21 INFO    Parte publicada: Resurrection Mary | Part 4/6: Many Marys, Many Nights (tiktok=ok, instagram=ok)",
-  "12:30:25 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
-  "18:30:07 INFO    Video alojado en Zernio.",
-  "18:30:13 INFO    TikTok: publicado (post 6b2db90cf1268a7e22057030).",
-  "18:30:18 INFO    Instagram: publicado (post 6b2db911a2b5d32dbb1d9b23).",
-  "18:30:18 INFO    Parte publicada: Resurrection Mary | Part 5/6: Believers, Skeptics, and Folklorists (tiktok=ok, instagram=ok)"
- ]
+ "log_tail": []
 }

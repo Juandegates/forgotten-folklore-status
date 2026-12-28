@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T12:30:29",
+ "generated_at": "2026-12-27T18:30:22",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -890,7 +890,7 @@
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-27T12:30:29",
+  "last_heartbeat": "2026-12-27T18:30:22",
   "last_success": "2026-12-27T05:04:04",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -909,7 +909,7 @@
     "id": "QtxnpjTmDgs",
     "title": "The Voynich Manuscript - A 600 Year Old Book No One Can Read",
     "published": "2026-12-27T11:14:59Z",
-    "views": 28,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M14S"
@@ -999,7 +999,7 @@
     "id": "Q4JQ1ZiRBHc",
     "title": "Yggdrasil - The Norse World Tree a Dragon Is Slowly Eating",
     "published": "2026-12-19T11:10:10Z",
-    "views": 139,
+    "views": 141,
     "likes": 7,
     "comments": 0,
     "duration": "PT1M16S"
@@ -1017,7 +1017,7 @@
     "id": "QxogYnOx294",
     "title": "The Caiman Man of Plato - Colombia's Half Human River Legend",
     "published": "2026-12-18T11:03:47Z",
-    "views": 3,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M12S"
@@ -1131,15 +1131,21 @@
     "duration": "PT12M7S"
    }
   ],
-  "fetched": "2026-12-27T12:30:29"
+  "fetched": "2026-12-27T18:30:22"
  },
  "parts": {
-  "pending": 14,
-  "published_total": 76,
-  "published_today": 1,
+  "pending": 13,
+  "published_total": 77,
+  "published_today": 2,
   "per_day": 2,
-  "next": "Taniwha · parte 5/6",
+  "next": "Taniwha · parte 6/6",
   "recent": [
+   {
+    "title": "Taniwha · parte 5/6",
+    "when": "2026-12-27T18:30:02",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "Taniwha · parte 4/6",
     "when": "2026-12-27T12:30:03",
@@ -1167,12 +1173,6 @@
    {
     "title": "Resurrection Mary · parte 6/6",
     "when": "2026-12-25T12:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "Resurrection Mary · parte 5/6",
-    "when": "2026-12-24T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1296,6 +1296,11 @@
   "12:30:08 INFO    Video alojado en Zernio.",
   "12:30:21 INFO    TikTok: publicado (post 6b315934dd35af8d692c8f3e).",
   "12:30:27 INFO    Instagram: publicado (post 6b31593a1d476830342e91c0).",
-  "12:30:27 INFO    Parte publicada: Taniwha | Part 4/6: A Taniwha at Every Bend (tiktok=ok, instagram=ok)"
+  "12:30:27 INFO    Parte publicada: Taniwha | Part 4/6: A Taniwha at Every Bend (tiktok=ok, instagram=ok)",
+  "12:30:32 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:07 INFO    Video alojado en Zernio.",
+  "18:30:16 INFO    TikTok: publicado (post 6b31ad8dea5013e163d99188).",
+  "18:30:21 INFO    Instagram: publicado (post 6b31ad9341009c736f30a093).",
+  "18:30:21 INFO    Parte publicada: Taniwha | Part 5/6: Monsters, Memory or Law (tiktok=ok, instagram=ok)"
  ]
 }

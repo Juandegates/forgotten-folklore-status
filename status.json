@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T06:30:04",
+ "generated_at": "2026-12-30T12:30:23",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 39,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 826.2,
+  "disk_free_gb": 827.9,
   "topics_pending_short": 161,
   "topics_pending_long": 205,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-30T06:30:04",
+  "last_heartbeat": "2026-12-30T12:30:23",
   "last_success": "2026-12-30T05:04:03",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -901,16 +901,16 @@
  "youtube": {
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
-  "subscribers": 29,
-  "views": 8369,
+  "subscribers": 30,
+  "views": 8396,
   "video_count": 76,
   "videos": [
    {
     "id": "d_ASYeAa9KQ",
     "title": "Pukwudgies - The Vanishing Forest Tricksters of Wampanoag Legend",
     "published": "2026-12-30T11:04:31Z",
-    "views": 12,
-    "likes": 1,
+    "views": 65,
+    "likes": 2,
     "comments": 0,
     "duration": "PT1M11S"
    },
@@ -918,7 +918,7 @@
     "id": "D5FNWEvClmA",
     "title": "The Tuatha De Danann - Irish Gods Who Vanished Into the Hills",
     "published": "2026-12-29T12:32:03Z",
-    "views": 29,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "duration": "PT11M37S"
@@ -945,7 +945,7 @@
     "id": "QtxnpjTmDgs",
     "title": "The Voynich Manuscript - A 600 Year Old Book No One Can Read",
     "published": "2026-12-27T11:14:59Z",
-    "views": 30,
+    "views": 31,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M14S"
@@ -954,7 +954,7 @@
     "id": "IIGw48LzBgI",
     "title": "Rakshasa - The Shapeshifting Demons Who Fight on Both Sides",
     "published": "2026-12-26T11:06:50Z",
-    "views": 55,
+    "views": 59,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1044,7 +1044,7 @@
     "id": "5NUcG9eycww",
     "title": "Taniwha - The Water Guardians That Still Bend New Zealand Roads",
     "published": "2026-12-18T12:34:09Z",
-    "views": 57,
+    "views": 58,
     "likes": 4,
     "comments": 0,
     "duration": "PT11M23S"
@@ -1131,15 +1131,21 @@
     "duration": "PT11M34S"
    }
   ],
-  "fetched": "2026-12-30T06:30:04"
+  "fetched": "2026-12-30T12:30:23"
  },
  "parts": {
-  "pending": 15,
-  "published_total": 81,
-  "published_today": 0,
+  "pending": 14,
+  "published_total": 82,
+  "published_today": 1,
   "per_day": 2,
-  "next": "The Wild Hunt · parte 4/6",
+  "next": "The Wild Hunt · parte 5/6",
   "recent": [
+   {
+    "title": "The Wild Hunt · parte 4/6",
+    "when": "2026-12-30T12:30:03",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Wild Hunt · parte 3/6",
     "when": "2026-12-29T18:30:02",
@@ -1167,12 +1173,6 @@
    {
     "title": "Taniwha · parte 5/6",
     "when": "2026-12-27T18:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "Taniwha · parte 4/6",
-    "when": "2026-12-27T12:30:03",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1290,6 +1290,12 @@
   "05:03:12 INFO    Instagram: publicado (post 6b34e4ea5291608fad57f6d5).",
   "05:04:03 INFO    Facebook: publicado (2480692219402940).",
   "05:04:03 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Pukwudgies - The Vanishing Forest Tricksters of Wampanoag Legend' (short, 70.5s). G:\\Mi unidad\\MythForge\\publicar\\Pukwudgies - The Vanishing Forest Tricksters of Wampanoag Legend",
-  "05:04:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/"
+  "05:04:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "06:30:07 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "09:00:02 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
+  "12:30:09 INFO    Video alojado en Zernio.",
+  "12:30:17 INFO    TikTok: publicado (post 6b354db2dc9f77f80fd67f4e).",
+  "12:30:22 INFO    Instagram: publicado (post 6b354db836970d586af47f06).",
+  "12:30:22 INFO    Parte publicada: The Wild Hunt | Part 4/6: Many Leaders, Many Skies (tiktok=ok, instagram=ok)"
  ]
 }

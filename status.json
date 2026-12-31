@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T05:04:02",
+ "generated_at": "2026-12-31T06:30:03",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 40,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 827.8,
+  "disk_free_gb": 827.9,
   "topics_pending_short": 160,
   "topics_pending_long": 205,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-31T05:04:02",
+  "last_heartbeat": "2026-12-31T06:30:03",
   "last_success": "2026-12-31T05:04:00",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -901,10 +901,19 @@
  "youtube": {
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
-  "subscribers": 30,
+  "subscribers": 31,
   "views": 8478,
-  "video_count": 76,
+  "video_count": 77,
   "videos": [
+   {
+    "id": "cKz2eIiZk4M",
+    "title": "Kuchisake-onna - The Masked Woman Who Terrified Japan in 1979",
+    "published": "2026-12-31T11:19:18Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "duration": "PT1M14S"
+   },
    {
     "id": "d_ASYeAa9KQ",
     "title": "Pukwudgies - The Vanishing Forest Tricksters of Wampanoag Legend",
@@ -1120,18 +1129,9 @@
     "likes": 1,
     "comments": 0,
     "duration": "PT1M13S"
-   },
-   {
-    "id": "mFaQgXRBIZU",
-    "title": "The Manananggal - The Philippine Legend That Splits in Two at Night",
-    "published": "2026-12-11T12:45:58Z",
-    "views": 3,
-    "likes": 0,
-    "comments": 0,
-    "duration": "PT11M34S"
    }
   ],
-  "fetched": "2026-12-31T05:04:02"
+  "fetched": "2026-12-31T06:30:03"
  },
  "parts": {
   "pending": 13,
@@ -1286,6 +1286,7 @@
   "05:03:04 INFO    TikTok: publicado (post 6b363662f750778e3884b367).",
   "05:03:10 INFO    Instagram: publicado (post 6b3636676140c0760b53fe08).",
   "05:04:00 INFO    Facebook: publicado (1010923885120281).",
-  "05:04:00 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Kuchisake-onna - The Masked Woman Who Terrified Japan in 1979' (short, 73.1s). G:\\Mi unidad\\MythForge\\publicar\\Kuchisake-onna - The Masked Woman Who Terrified Japan in 1979"
+  "05:04:00 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Kuchisake-onna - The Masked Woman Who Terrified Japan in 1979' (short, 73.1s). G:\\Mi unidad\\MythForge\\publicar\\Kuchisake-onna - The Masked Woman Who Terrified Japan in 1979",
+  "05:04:05 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/"
  ]
 }

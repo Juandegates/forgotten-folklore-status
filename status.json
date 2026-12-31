@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T12:30:23",
+ "generated_at": "2026-12-30T18:30:21",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -890,7 +890,7 @@
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-30T12:30:23",
+  "last_heartbeat": "2026-12-30T18:30:21",
   "last_success": "2026-12-30T05:04:03",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -909,7 +909,7 @@
     "id": "d_ASYeAa9KQ",
     "title": "Pukwudgies - The Vanishing Forest Tricksters of Wampanoag Legend",
     "published": "2026-12-30T11:04:31Z",
-    "views": 65,
+    "views": 66,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M11S"
@@ -1044,7 +1044,7 @@
     "id": "5NUcG9eycww",
     "title": "Taniwha - The Water Guardians That Still Bend New Zealand Roads",
     "published": "2026-12-18T12:34:09Z",
-    "views": 58,
+    "views": 59,
     "likes": 4,
     "comments": 0,
     "duration": "PT11M23S"
@@ -1098,7 +1098,7 @@
     "id": "RCkaKVgZyI8",
     "title": "The Island of the Dolls - The Haunted Canals of Xochimilco",
     "published": "2026-12-14T11:06:47Z",
-    "views": 17,
+    "views": 19,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1131,15 +1131,21 @@
     "duration": "PT11M34S"
    }
   ],
-  "fetched": "2026-12-30T12:30:23"
+  "fetched": "2026-12-30T18:30:21"
  },
  "parts": {
-  "pending": 14,
-  "published_total": 82,
-  "published_today": 1,
+  "pending": 13,
+  "published_total": 83,
+  "published_today": 2,
   "per_day": 2,
-  "next": "The Wild Hunt · parte 5/6",
+  "next": "The Wild Hunt · parte 6/6",
   "recent": [
+   {
+    "title": "The Wild Hunt · parte 5/6",
+    "when": "2026-12-30T18:30:03",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Wild Hunt · parte 4/6",
     "when": "2026-12-30T12:30:03",
@@ -1167,12 +1173,6 @@
    {
     "title": "Taniwha · parte 6/6",
     "when": "2026-12-28T12:30:03",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "Taniwha · parte 5/6",
-    "when": "2026-12-27T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1296,6 +1296,11 @@
   "12:30:09 INFO    Video alojado en Zernio.",
   "12:30:17 INFO    TikTok: publicado (post 6b354db2dc9f77f80fd67f4e).",
   "12:30:22 INFO    Instagram: publicado (post 6b354db836970d586af47f06).",
-  "12:30:22 INFO    Parte publicada: The Wild Hunt | Part 4/6: Many Leaders, Many Skies (tiktok=ok, instagram=ok)"
+  "12:30:22 INFO    Parte publicada: The Wild Hunt | Part 4/6: Many Leaders, Many Skies (tiktok=ok, instagram=ok)",
+  "12:30:27 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:07 INFO    Video alojado en Zernio.",
+  "18:30:15 INFO    TikTok: publicado (post 6b35a20e6a672bf44a37c528).",
+  "18:30:20 INFO    Instagram: publicado (post 6b35a2146a672bf44a37c553).",
+  "18:30:20 INFO    Parte publicada: The Wild Hunt | Part 5/6: Storms, Geese and Fear (tiktok=ok, instagram=ok)"
  ]
 }

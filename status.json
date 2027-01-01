@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T12:30:23",
+ "generated_at": "2026-12-31T18:30:21",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -883,14 +883,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 40,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 826.9,
+  "disk_free_gb": 826.6,
   "topics_pending_short": 160,
   "topics_pending_long": 205,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2026-12-31T12:30:23",
+  "last_heartbeat": "2026-12-31T18:30:21",
   "last_success": "2026-12-31T05:04:00",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -909,7 +909,7 @@
     "id": "cKz2eIiZk4M",
     "title": "Kuchisake-onna - The Masked Woman Who Terrified Japan in 1979",
     "published": "2026-12-31T11:19:18Z",
-    "views": 9,
+    "views": 13,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M14S"
@@ -927,7 +927,7 @@
     "id": "D5FNWEvClmA",
     "title": "The Tuatha De Danann - Irish Gods Who Vanished Into the Hills",
     "published": "2026-12-29T12:32:03Z",
-    "views": 30,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "duration": "PT11M37S"
@@ -963,7 +963,7 @@
     "id": "IIGw48LzBgI",
     "title": "Rakshasa - The Shapeshifting Demons Who Fight on Both Sides",
     "published": "2026-12-26T11:06:50Z",
-    "views": 60,
+    "views": 62,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1044,7 +1044,7 @@
     "id": "Q4JQ1ZiRBHc",
     "title": "Yggdrasil - The Norse World Tree a Dragon Is Slowly Eating",
     "published": "2026-12-19T11:10:10Z",
-    "views": 147,
+    "views": 149,
     "likes": 7,
     "comments": 0,
     "duration": "PT1M16S"
@@ -1053,7 +1053,7 @@
     "id": "5NUcG9eycww",
     "title": "Taniwha - The Water Guardians That Still Bend New Zealand Roads",
     "published": "2026-12-18T12:34:09Z",
-    "views": 62,
+    "views": 63,
     "likes": 5,
     "comments": 0,
     "duration": "PT11M23S"
@@ -1131,15 +1131,21 @@
     "duration": "PT1M13S"
    }
   ],
-  "fetched": "2026-12-31T12:30:23"
+  "fetched": "2026-12-31T18:30:21"
  },
  "parts": {
-  "pending": 12,
-  "published_total": 84,
-  "published_today": 1,
+  "pending": 11,
+  "published_total": 85,
+  "published_today": 2,
   "per_day": 2,
-  "next": "The Nine Levels of Mictlan · parte 1/6",
+  "next": "The Nine Levels of Mictlan · parte 2/6",
   "recent": [
+   {
+    "title": "The Nine Levels of Mictlan · parte 1/6",
+    "when": "2026-12-31T18:30:01",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Wild Hunt · parte 6/6",
     "when": "2026-12-31T12:30:03",
@@ -1167,12 +1173,6 @@
    {
     "title": "The Wild Hunt · parte 2/6",
     "when": "2026-12-29T12:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Wild Hunt · parte 1/6",
-    "when": "2026-12-28T18:30:03",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1293,6 +1293,11 @@
   "12:30:07 INFO    Video alojado en Zernio.",
   "12:30:16 INFO    TikTok: publicado (post 6b369f301b74679b9265e857).",
   "12:30:22 INFO    Instagram: publicado (post 6b369f36f239e8b4319ad7f4).",
-  "12:30:22 INFO    Parte publicada: The Wild Hunt | Part 6/6: Why We Still Listen (tiktok=ok, instagram=ok)"
+  "12:30:22 INFO    Parte publicada: The Wild Hunt | Part 6/6: Why We Still Listen (tiktok=ok, instagram=ok)",
+  "12:30:26 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:06 INFO    Video alojado en Zernio.",
+  "18:30:14 INFO    TikTok: publicado (post 6b36f38b74a78405c4126fd1).",
+  "18:30:19 INFO    Instagram: publicado (post 6b36f3912d1f0d7f28141a83).",
+  "18:30:20 INFO    Parte publicada: The Nine Levels of Mictlan | Part 1/6: The Dog at the Graveside (tiktok=ok, instagram=ok)"
  ]
 }

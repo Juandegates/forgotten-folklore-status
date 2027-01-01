@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T06:31:46",
+ "generated_at": "2027-01-01T12:30:22",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -898,14 +898,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 2,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 826.0,
+  "disk_free_gb": 828.4,
   "topics_pending_short": 159,
   "topics_pending_long": 204,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2027-01-01T06:31:46",
+  "last_heartbeat": "2027-01-01T12:30:22",
   "last_success": "2027-01-01T06:28:08",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -917,14 +917,23 @@
   "channel_id": "UCHaadVDcJeoyZNfqkxPT3Ug",
   "title": "Forgotten Folklore Daily",
   "subscribers": 33,
-  "views": 8522,
-  "video_count": 78,
+  "views": 8535,
+  "video_count": 79,
   "videos": [
+   {
+    "id": "MO8yf2zE4V0",
+    "title": "Mami Wata - The Water Spirit Who Crossed the Atlantic (2)",
+    "published": "2027-01-01T12:39:50Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "duration": "PT11M44S"
+   },
    {
     "id": "XzfgLExy4C8",
     "title": "El Familiar - The Devil's Dog of Argentina's Sugar Mills",
     "published": "2027-01-01T11:10:26Z",
-    "views": 4,
+    "views": 8,
     "likes": 2,
     "comments": 0,
     "duration": "PT1M14S"
@@ -933,7 +942,7 @@
     "id": "cKz2eIiZk4M",
     "title": "Kuchisake-onna - The Masked Woman Who Terrified Japan in 1979",
     "published": "2026-12-31T11:19:18Z",
-    "views": 16,
+    "views": 18,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M14S"
@@ -951,7 +960,7 @@
     "id": "D5FNWEvClmA",
     "title": "The Tuatha De Danann - Irish Gods Who Vanished Into the Hills",
     "published": "2026-12-29T12:32:03Z",
-    "views": 36,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "duration": "PT11M37S"
@@ -987,7 +996,7 @@
     "id": "IIGw48LzBgI",
     "title": "Rakshasa - The Shapeshifting Demons Who Fight on Both Sides",
     "published": "2026-12-26T11:06:50Z",
-    "views": 63,
+    "views": 65,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M8S"
@@ -1077,7 +1086,7 @@
     "id": "5NUcG9eycww",
     "title": "Taniwha - The Water Guardians That Still Bend New Zealand Roads",
     "published": "2026-12-18T12:34:09Z",
-    "views": 63,
+    "views": 64,
     "likes": 5,
     "comments": 0,
     "duration": "PT11M23S"
@@ -1135,26 +1144,23 @@
     "likes": 1,
     "comments": 0,
     "duration": "PT1M8S"
-   },
-   {
-    "id": "2RtInO4Aqoo",
-    "title": "The Peuchen - The Flying Serpent of Mapuche Legend",
-    "published": "2026-12-13T11:11:18Z",
-    "views": 98,
-    "likes": 3,
-    "comments": 0,
-    "duration": "PT1M"
    }
   ],
-  "fetched": "2027-01-01T06:31:46"
+  "fetched": "2027-01-01T12:30:22"
  },
  "parts": {
-  "pending": 17,
-  "published_total": 85,
-  "published_today": 0,
+  "pending": 16,
+  "published_total": 86,
+  "published_today": 1,
   "per_day": 2,
-  "next": "The Nine Levels of Mictlan · parte 2/6",
+  "next": "The Nine Levels of Mictlan · parte 3/6",
   "recent": [
+   {
+    "title": "The Nine Levels of Mictlan · parte 2/6",
+    "when": "2027-01-01T12:30:03",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Nine Levels of Mictlan · parte 1/6",
     "when": "2026-12-31T18:30:01",
@@ -1182,12 +1188,6 @@
    {
     "title": "The Wild Hunt · parte 3/6",
     "when": "2026-12-29T18:30:02",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Wild Hunt · parte 2/6",
-    "when": "2026-12-29T12:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1257,13 +1257,6 @@
   }
  ],
  "log_tail": [
-  "06:23:13 INFO    Voz 27/44 (20.7s)",
-  "06:23:16 INFO    Voz 28/44 (16.3s)",
-  "06:23:18 INFO    Voz 29/44 (14.5s)",
-  "06:23:21 INFO    Voz 30/44 (16.2s)",
-  "06:23:24 INFO    Voz 31/44 (18.2s)",
-  "06:23:27 INFO    Voz 32/44 (15.1s)",
-  "06:23:30 INFO    Voz 33/44 (16.5s)",
   "06:23:33 INFO    Voz 34/44 (15.5s)",
   "06:23:36 INFO    Voz 35/44 (16.9s)",
   "06:23:39 INFO    Voz 36/44 (17.0s)",
@@ -1376,6 +1369,13 @@
   "06:30:50 INFO    Parte vertical 4/6 de 'Mami Wata - The Water Spirit Who Crossed the Atlantic' (335-454 s)",
   "06:31:08 INFO    Parte vertical 5/6 de 'Mami Wata - The Water Spirit Who Crossed the Atlantic' (454-603 s)",
   "06:31:30 INFO    Parte vertical 6/6 de 'Mami Wata - The Water Spirit Who Crossed the Atlantic' (603-704 s)",
-  "06:31:44 INFO    Partes listas: 6 de 'Mami Wata - The Water Spirit Who Crossed the Atlantic'"
+  "06:31:44 INFO    Partes listas: 6 de 'Mami Wata - The Water Spirit Who Crossed the Atlantic'",
+  "06:31:49 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "09:00:02 INFO    Hoy ya hay un video 'short' exitoso; la corrida de respaldo no hace nada.",
+  "10:00:00 INFO    Hoy ya hay un video 'long' exitoso; la corrida de respaldo no hace nada.",
+  "12:30:07 INFO    Video alojado en Zernio.",
+  "12:30:15 INFO    TikTok: publicado (post 6b37f0af6879343d0324aae0).",
+  "12:30:21 INFO    Instagram: publicado (post 6b37f0b5a9b58779d17300da).",
+  "12:30:21 INFO    Parte publicada: The Nine Levels of Mictlan | Part 2/6: A City Built on Death (tiktok=ok, instagram=ok)"
  ]
 }

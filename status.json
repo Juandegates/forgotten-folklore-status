@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-02T05:04:14",
+ "generated_at": "2027-01-02T06:30:03",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -890,7 +890,7 @@
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2027-01-02T05:04:14",
+  "last_heartbeat": "2027-01-02T06:30:03",
   "last_success": "2027-01-02T05:04:13",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -905,6 +905,15 @@
   "views": 8562,
   "video_count": 79,
   "videos": [
+   {
+    "id": "NZ3_-DfInis",
+    "title": "Zahhak - The Persian King With Serpents on His Shoulders",
+    "published": "2027-01-02T11:13:14Z",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "duration": "PT1M17S"
+   },
    {
     "id": "MO8yf2zE4V0",
     "title": "Mami Wata - The Water Spirit Who Crossed the Atlantic (2)",
@@ -1120,18 +1129,9 @@
     "likes": 0,
     "comments": 0,
     "duration": "PT1M9S"
-   },
-   {
-    "id": "RCkaKVgZyI8",
-    "title": "The Island of the Dolls - The Haunted Canals of Xochimilco",
-    "published": "2026-12-14T11:06:47Z",
-    "views": 19,
-    "likes": 1,
-    "comments": 0,
-    "duration": "PT1M8S"
    }
   ],
-  "fetched": "2027-01-02T05:04:14"
+  "fetched": "2027-01-02T06:30:03"
  },
  "parts": {
   "pending": 15,
@@ -1289,6 +1289,7 @@
   "05:03:15 INFO    TikTok: publicado (post 6b38d96eae06a073cc7988c4).",
   "05:03:22 INFO    Instagram: publicado (post 6b38d9727accb4a43d6fed01).",
   "05:04:13 INFO    Facebook: publicado (1673922684777706).",
-  "05:04:13 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Zahhak - The Persian King With Serpents on His Shoulders' (short, 76.0s). G:\\Mi unidad\\MythForge\\publicar\\Zahhak - The Persian King With Serpents on His Shoulders"
+  "05:04:13 INFO    AVISO: ✅ Forgotten Folklore Daily: listo 'Zahhak - The Persian King With Serpents on His Shoulders' (short, 76.0s). G:\\Mi unidad\\MythForge\\publicar\\Zahhak - The Persian King With Serpents on His Shoulders",
+  "05:04:17 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/"
  ]
 }

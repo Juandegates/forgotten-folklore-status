@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T12:30:22",
+ "generated_at": "2027-01-01T18:30:22",
  "timezone": "America/Mexico_City",
  "channel": {
   "name": "Forgotten Folklore Daily",
@@ -898,14 +898,14 @@
   "cloudflare_neurons_limit": 10000,
   "zapier_tasks_month_estimate": 2,
   "zapier_tasks_limit": 100,
-  "disk_free_gb": 828.4,
+  "disk_free_gb": 828.1,
   "topics_pending_short": 159,
   "topics_pending_long": 204,
   "topics_total": 221
  },
  "system": {
   "hostname": "DESKTOP-3D2HAHF",
-  "last_heartbeat": "2027-01-01T12:30:22",
+  "last_heartbeat": "2027-01-01T18:30:22",
   "last_success": "2027-01-01T06:28:08",
   "last_error": {
    "when": "2026-12-08T10:00:02",
@@ -924,7 +924,7 @@
     "id": "MO8yf2zE4V0",
     "title": "Mami Wata - The Water Spirit Who Crossed the Atlantic (2)",
     "published": "2027-01-01T12:39:50Z",
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "duration": "PT11M44S"
@@ -942,7 +942,7 @@
     "id": "cKz2eIiZk4M",
     "title": "Kuchisake-onna - The Masked Woman Who Terrified Japan in 1979",
     "published": "2026-12-31T11:19:18Z",
-    "views": 18,
+    "views": 17,
     "likes": 1,
     "comments": 0,
     "duration": "PT1M14S"
@@ -1113,7 +1113,7 @@
     "id": "rGhSkerxDCI",
     "title": "The Trauco - Chile's Forest Dwarf With a Bone-Twisting Gaze",
     "published": "2026-12-16T11:16:10Z",
-    "views": 23,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "duration": "PT1M11S"
@@ -1146,15 +1146,21 @@
     "duration": "PT1M8S"
    }
   ],
-  "fetched": "2027-01-01T12:30:22"
+  "fetched": "2027-01-01T18:30:22"
  },
  "parts": {
-  "pending": 16,
-  "published_total": 86,
-  "published_today": 1,
+  "pending": 15,
+  "published_total": 87,
+  "published_today": 2,
   "per_day": 2,
-  "next": "The Nine Levels of Mictlan · parte 3/6",
+  "next": "The Nine Levels of Mictlan · parte 4/6",
   "recent": [
+   {
+    "title": "The Nine Levels of Mictlan · parte 3/6",
+    "when": "2027-01-01T18:30:01",
+    "tiktok": "ok",
+    "instagram": "ok"
+   },
    {
     "title": "The Nine Levels of Mictlan · parte 2/6",
     "when": "2027-01-01T12:30:03",
@@ -1182,12 +1188,6 @@
    {
     "title": "The Wild Hunt · parte 4/6",
     "when": "2026-12-30T12:30:03",
-    "tiktok": "ok",
-    "instagram": "ok"
-   },
-   {
-    "title": "The Wild Hunt · parte 3/6",
-    "when": "2026-12-29T18:30:02",
     "tiktok": "ok",
     "instagram": "ok"
    }
@@ -1257,11 +1257,6 @@
   }
  ],
  "log_tail": [
-  "06:23:33 INFO    Voz 34/44 (15.5s)",
-  "06:23:36 INFO    Voz 35/44 (16.9s)",
-  "06:23:39 INFO    Voz 36/44 (17.0s)",
-  "06:23:41 INFO    Voz 37/44 (14.2s)",
-  "06:23:44 INFO    Voz 38/44 (16.7s)",
   "06:23:47 INFO    Voz 39/44 (16.0s)",
   "06:23:50 INFO    Voz 40/44 (16.3s)",
   "06:23:53 INFO    Voz 41/44 (15.3s)",
@@ -1376,6 +1371,11 @@
   "12:30:07 INFO    Video alojado en Zernio.",
   "12:30:15 INFO    TikTok: publicado (post 6b37f0af6879343d0324aae0).",
   "12:30:21 INFO    Instagram: publicado (post 6b37f0b5a9b58779d17300da).",
-  "12:30:21 INFO    Parte publicada: The Nine Levels of Mictlan | Part 2/6: A City Built on Death (tiktok=ok, instagram=ok)"
+  "12:30:21 INFO    Parte publicada: The Nine Levels of Mictlan | Part 2/6: A City Built on Death (tiktok=ok, instagram=ok)",
+  "12:30:26 INFO    Estado publicado para el panel: https://juandegates.github.io/forgotten-folklore-status/",
+  "18:30:06 INFO    Video alojado en Zernio.",
+  "18:30:15 INFO    TikTok: publicado (post 6b38450cf15e8f19b666fb0f).",
+  "18:30:20 INFO    Instagram: publicado (post 6b3845121d9ae223946f18a7).",
+  "18:30:20 INFO    Parte publicada: The Nine Levels of Mictlan | Part 3/6: Into the Nine Levels (tiktok=ok, instagram=ok)"
  ]
 }
